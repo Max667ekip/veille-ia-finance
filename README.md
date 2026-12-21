@@ -1,0 +1,35 @@
+# Veille IA & Finance
+
+Page web de veille d'actualités **100 % automatique**, sans API d'IA payante, hébergée sur **GitHub Pages** et mise à jour par **GitHub Actions**.
+
+## Contenu
+
+- **3 catégories** : `IA`, `Bourse & ETF`, `Finance & Macro`
+- **2 langues** : `FR` et `EN`
+- **12 flux RSS officiels et gratuits** nettoyés, dédoublonnés et limités aux 100 derniers articles dans `data.json`
+- **Interface web sombre et responsive** (`index.html`, `style.css`, `app.js`) avec filtres instantanés par catégorie, langue et recherche plein texte
+
+## Mise à jour automatique
+
+Le workflow `.github/workflows/update.yml` exécute `update_news.py` :
+- automatiquement toutes les 3 heures (`0 */3 * * *`),
+- manuellement depuis l'onglet **Actions** (`workflow_dispatch`).
+
+`data.json` n'est commité et poussé sur `main` que lorsqu'il contient des changements.
+
+## Déploiement GitHub Pages
+
+1. Aller dans **Settings → Pages** du dépôt GitHub.
+2. Choisir **Deploy from a branch**.
+3. Sélectionner la branche `main` et le dossier `/ (root)`, puis enregistrer.
+
+## Exécution locale
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # Windows : .\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python update_news.py
+```
+
+Ouvrir ensuite la page via un petit serveur local (par exemple `python -m http.server`) afin que le navigateur puisse charger `data.json`.
