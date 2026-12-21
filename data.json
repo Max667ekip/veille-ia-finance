@@ -1,6 +1,33 @@
 {
-  "last_updated": "2026-12-21T12:01:39Z",
+  "last_updated": "2026-12-21T12:17:24Z",
   "articles": [
+    {
+      "title": "« Le feu brûle déjà » : le patron de Microsoft admet que l’IA a offert un boulevard aux hackers et réclame une cyberdéfense au prix coûtant",
+      "link": "https://www.numerama.com/cyberguerre/2405301-le-feu-brule-deja-le-patron-de-microsoft-admet-que-lia-a-offert-un-boulevard-aux-hackers-et-reclame-une-cyberdefense-au-prix-coutant.html",
+      "summary": "Satya Nadella met en garde contre un déséquilibre croissant entre attaquants et défenseurs à l'ère de l'IA. Le patron de Microsoft appelle l'industrie à repenser en profondeur la sécurité des systèmes numériques.",
+      "source": "Numerama Tech",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-21T12:15:00Z"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "source": "MarketWatch",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-21T12:15:00Z"
+    },
+    {
+      "title": "Cyberattaque visant Crédit Mutuel Arkéa: neuf personnes mises en examen",
+      "link": "https://www.lefigaro.fr/societes/un-braquage-d-un-genre-nouveau-le-prejudice-du-piratage-de-credit-mutuel-arkea-estime-a-220-millions-d-euros-plus-du-double-de-l-estimation-initiale-20261220",
+      "summary": "Le montant du préjudice, estimé à 220 millions d’euros, n’est «pas certain à ce stade», le préjudice définitif ne pouvant être déterminé «en l’état».",
+      "source": "Le Figaro Économie",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-21T12:14:39Z"
+    },
     {
       "title": "Assurance-vie : les produits structurés, une martingale coûteuse",
       "link": "https://www.lemonde.fr/argent/article/2026/12/21/assurance-vie-les-produits-structures-une-martingale-couteuse_6824076_1657007.html",
@@ -16,6 +43,15 @@
       "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine…",
       "source": "The Verge AI",
       "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-21T12:00:00Z"
+    },
+    {
+      "title": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
+      "link": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
+      "summary": "Starting an investment account for your child at a young age, and making monthly contributions, can help ease the transition into adult financial responsibilities.",
+      "source": "MarketWatch",
+      "category": "Bourse & ETF",
       "lang": "EN",
       "published_at": "2026-12-21T12:00:00Z"
     },
@@ -308,15 +344,6 @@
       "published_at": "2026-12-21T08:59:33Z"
     },
     {
-      "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
-      "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-      "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
-      "source": "MarketWatch",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-21T08:26:00Z"
-    },
-    {
       "title": "Colis de Noël des seniors : cette nouvelle querelle entre «boomers» et jeunes actifs qui embrase les réseaux sociaux",
       "link": "https://www.lefigaro.fr/social/colis-de-noel-des-seniors-cette-nouvelle-querelle-entre-boomers-et-jeunes-actifs-qui-embrase-les-reseaux-sociaux-20261220",
       "summary": "Des retraités furieux, des jeunes exaspérés, et des communes sous contrainte : une simple boîte de gourmandises suffit à rouvrir la question qui fâche, celle de la répartition de l’effort entre les âges.",
@@ -389,15 +416,6 @@
       "published_at": "2026-12-21T05:00:14Z"
     },
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "source": "MarketWatch",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-21T04:30:00Z"
-    },
-    {
       "title": "« L’un des grands défis de l’IA devrait être d’apprendre à faire mieux avec moins »",
       "link": "https://www.lemonde.fr/idees/article/2026/12/21/l-un-des-grands-defis-de-l-ia-devrait-etre-d-apprendre-a-faire-mieux-avec-moins_6823909_3232.html",
       "summary": "L’intelligence artificielle engloutit des sommes considérables, alors que la transition écologique peine à se financer. Elle réclame toujours plus d’énergie et d’eau, tandis que l’urgence climatique impose davantage de…",
@@ -468,15 +486,6 @@
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2026-12-20T21:32:46Z"
-    },
-    {
-      "title": "Cyberattaque visant Crédit Mutuel Arkéa: neuf personnes mises en examen",
-      "link": "https://www.lefigaro.fr/societes/un-braquage-d-un-genre-nouveau-le-prejudice-du-piratage-de-credit-mutuel-arkea-estime-a-220-millions-d-euros-plus-du-double-de-l-estimation-initiale-20261220",
-      "summary": "Le montant du préjudice, estimé à 220 millions d’euros, n’est «pas certain à ce stade», le préjudice définitif ne pouvant être déterminé «en l’état».",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T21:32:44Z"
     },
     {
       "title": "US Senate passes new chip export controls",
@@ -828,15 +837,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-19T08:55:31Z"
-    },
-    {
-      "title": "ChatGPT peut désormais écouter, parler et voir en même temps : avec GPT-Live-1.2, il analyse ce que vous filmez en temps réel et intervient de lui-même",
-      "link": "https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html",
-      "summary": "OpenAI a dévoilé ce 18 décembre GPT-Live-1.2, un nouveau modèle d’intelligence artificielle capable de traiter simultanément le son et la vidéo. De quoi permettre à ChatGPT d’intervenir spontanément en fonction de ce…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-19T08:02:43Z"
     },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
