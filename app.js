@@ -2,7 +2,9 @@
   "use strict";
 
   const state = {
+    view: "articles",
     articles: [],
+    media: [],
     category: "Tout",
     lang: "Toutes",
     query: "",
@@ -10,13 +12,16 @@
 
   const els = {
     lastUpdated: document.getElementById("last-updated"),
+    countLabel: document.getElementById("count-label"),
     articleCount: document.getElementById("article-count"),
+    langFilter: document.getElementById("lang-filter"),
     statusBanner: document.getElementById("status-banner"),
     articlesGrid: document.getElementById("articles-grid"),
     emptyState: document.getElementById("empty-state"),
     searchInput: document.getElementById("search-input"),
     searchClear: document.getElementById("search-clear"),
     resetFilters: document.getElementById("reset-filters"),
+    viewButtons: Array.from(document.querySelectorAll(".view-btn")),
     categoryButtons: Array.from(document.querySelectorAll(".tab-btn")),
     langButtons: Array.from(document.querySelectorAll(".lang-btn")),
   };
@@ -153,8 +158,96 @@
     return card;
   }
 
-  function getFilteredArticles() {
+  function createMediaCard(item) {
+    const safeUrl = isSafeHttpUrl(item.link) ? item.link : "#";
+    const card = document.createElement("a");
+    card.className = "article-card media-card";
+    card.href = safeUrl;
+    card.target = "_blank";
+    card.rel = "noopener noreferrer";
+
+    const thumbWrap = document.createElement("div");
+    thumbWrap.className = "media-thumb-wrap";
+
+    if (isSafeHttpUrl(item.thumbnail)) {
+      const img = document.createElement("img");
+      img.className = "media-thumb";
+      img.src = item.thumbnail;
+      img.alt = item.title || "Miniature vidéo";
+      img.loading = "lazy";
+      img.decoding = "async";
+      thumbWrap.append(img);
+    }
+
+    const playBadge = document.createElement("span");
+    playBadge.className = "play-badge";
+    playBadge.setAttribute("aria-hidden", "true");
+    playBadge.textContent = "▶";
+    thumbWrap.append(playBadge);
+
+    const body = document.createElement("div");
+    body.className = "media-body";
+
+    const badgesRow = document.createElement("div");
+    badgesRow.className = "card-badges";
+
+    const catBadge = document.createElement("span");
+    catBadge.className = `badge ${getCategoryClass(item.category)}`;
+    catBadge.textContent = item.category;
+
+    const timeEl = document.createElement("time");
+    timeEl.className = "card-time";
+    timeEl.dateTime = item.published_at || "";
+    const rel = formatRelativeDate(item.published_at);
+    timeEl.textContent = rel.label;
+    if (rel.title) {
+      timeEl.title = rel.title;
+    }
+
+    badgesRow.append(catBadge, timeEl);
+
+    const titleEl = document.createElement("h2");
+    titleEl.className = "card-title";
+    titleEl.textContent = item.title;
+
+    const footer = document.createElement("div");
+    footer.className = "card-footer";
+
+    const channelEl = document.createElement("span");
+    channelEl.className = "card-source";
+    channelEl.textContent = item.channel;
+
+    const hintEl = document.createElement("span");
+    hintEl.className = "card-link-hint";
+    hintEl.textContent = "Regarder →";
+
+    footer.append(channelEl, hintEl);
+    body.append(badgesRow, titleEl, footer);
+    card.append(thumbWrap, body);
+
+    return card;
+  }
+
+  function getFilteredItems() {
     const query = normalizeForSearch(state.query.trim());
+
+    if (state.view === "media") {
+      return state.media.filter((item) => {
+        if (state.category !== "Tout" && item.category !== state.category) {
+          return false;
+        }
+        if (query) {
+          const haystack = normalizeForSearch(
+            `${item.title} ${item.channel} ${item.category}`
+          );
+          if (!haystack.includes(query)) {
+            return false;
+          }
+        }
+        return true;
+      });
+    }
+
     return state.articles.filter((article) => {
       if (state.category !== "Tout" && article.category !== state.category) {
         return false;
@@ -175,7 +268,7 @@
   }
 
   function render() {
-    const filtered = getFilteredArticles();
+    const filtered = getFilteredItems();
     els.articleCount.textContent = String(filtered.length);
     els.articlesGrid.replaceChildren();
 
@@ -186,12 +279,26 @@
     }
 
     const fragment = document.createDocumentFragment();
-    for (const article of filtered) {
-      fragment.append(createArticleCard(article));
+    const builder = state.view === "media" ? createMediaCard : createArticleCard;
+    for (const item of filtered) {
+      fragment.append(builder(item));
     }
     els.articlesGrid.append(fragment);
     els.emptyState.hidden = true;
     els.articlesGrid.hidden = false;
+  }
+
+  function setView(view) {
+    state.view = view === "media" ? "media" : "articles";
+    for (const btn of els.viewButtons) {
+      const isActive = btn.dataset.view === state.view;
+      btn.classList.toggle("active", isActive);
+      btn.setAttribute("aria-selected", String(isActive));
+    }
+    els.langFilter.hidden = state.view === "media";
+    els.countLabel.textContent =
+      state.view === "media" ? "Vidéos & Podcasts" : "Articles affichés";
+    render();
   }
 
   function setCategory(category) {
@@ -223,6 +330,12 @@
   }
 
   function bindEvents() {
+    for (const btn of els.viewButtons) {
+      btn.addEventListener("click", () => {
+        setView(btn.dataset.view || "articles");
+      });
+    }
+
     for (const btn of els.categoryButtons) {
       btn.addEventListener("click", () => {
         setCategory(btn.dataset.category || "Tout");
@@ -254,7 +367,9 @@
 
   async function loadData() {
     try {
-      const response = await fetch("data.json", { cache: "no-cache" });
+      const response = await fetch("data.json?t=" + Date.now(), {
+        cache: "no-store",
+      });
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}`);
       }
@@ -272,6 +387,7 @@
       }
 
       state.articles = Array.isArray(data.articles) ? data.articles : [];
+      state.media = Array.isArray(data.media) ? data.media : [];
       els.statusBanner.hidden = true;
       render();
     } catch (error) {

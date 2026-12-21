@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Agrégateur de veille d'actualités IA, Bourse & ETF, Finance & Macro (FR & EN).
+"""Agrégateur de veille V2 : articles (FR & EN, sans cookie-wall) + vidéos YouTube (FR).
 
-Récupère des flux RSS officiels gratuits, nettoie et dédoublonne les articles,
-affine leur catégorie par mots-clés sans API d'IA, puis écrit `data.json`.
+Récupère des flux RSS officiels gratuits et les flux YouTube Atom officiels,
+nettoie et dédoublonne les contenus, affine les catégories par mots-clés sans IA,
+puis écrit `data.json`.
 """
 
 from __future__ import annotations
@@ -24,9 +25,11 @@ import requests
 
 CATEGORIES = ("IA", "Bourse & ETF", "Finance & Macro")
 MAX_ARTICLES = 100
-MAX_PER_FEED = 18
-TIMEOUT_SECONDS = 10
-SUMMARY_MAX_LEN = 220
+MAX_PER_FEED = 15
+MAX_MEDIA = 75
+MAX_PER_CHANNEL = 8
+TIMEOUT_SECONDS = 12
+SUMMARY_MAX_LEN = 420
 OUTPUT_PATH = Path(__file__).resolve().parent / "data.json"
 
 HEADERS = {
@@ -39,6 +42,7 @@ HEADERS = {
     "Accept-Language": "fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7",
 }
 
+# Sources d'articles propres, ouvertes et sans cookie-wall bloquant
 FEEDS: list[dict[str, Any]] = [
     # --- FR / IA ---
     {
@@ -49,86 +53,175 @@ FEEDS: list[dict[str, Any]] = [
         "generalist": False,
     },
     {
-        "source": "Numerama Tech",
-        "url": "https://www.numerama.com/tech/feed/",
+        "source": "Korben",
+        "url": "https://korben.info/feed",
+        "lang": "FR",
+        "default_category": "IA",
+        "generalist": True,
+    },
+    {
+        "source": "Siècle Digital",
+        "url": "https://siecledigital.fr/feed/",
         "lang": "FR",
         "default_category": "IA",
         "generalist": True,
     },
     # --- FR / Bourse & ETF ---
     {
-        "source": "Investing.com FR",
-        "url": "https://fr.investing.com/rss/news_25.rss",
+        "source": "Café de la Bourse",
+        "url": "https://www.cafedelabourse.com/feed",
         "lang": "FR",
         "default_category": "Bourse & ETF",
         "generalist": False,
     },
     {
-        "source": "La Tribune Bourse",
-        "url": "https://www.latribune.fr/rss/rubriques/bourse.html",
+        "source": "Avenue des Investisseurs",
+        "url": "https://avenuedesinvestisseurs.fr/feed/",
         "lang": "FR",
         "default_category": "Bourse & ETF",
         "generalist": True,
     },
     # --- FR / Finance & Macro ---
     {
-        "source": "Le Figaro Économie",
-        "url": "https://www.lefigaro.fr/rss/figaro_economie.xml",
+        "source": "The Conversation Éco",
+        "url": "https://theconversation.com/fr/economie/articles.atom",
         "lang": "FR",
         "default_category": "Finance & Macro",
         "generalist": True,
     },
     {
-        "source": "Le Monde Économie",
-        "url": "https://www.lemonde.fr/economie/rss_full.xml",
+        "source": "FIPECO",
+        "url": "https://www.fipeco.fr/rss.xml",
         "lang": "FR",
         "default_category": "Finance & Macro",
         "generalist": True,
     },
     # --- EN / IA ---
     {
-        "source": "TechCrunch AI",
-        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "source": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml",
         "lang": "EN",
         "default_category": "IA",
         "generalist": False,
     },
     {
-        "source": "The Verge AI",
-        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/rss.xml",
         "lang": "EN",
         "default_category": "IA",
         "generalist": False,
     },
     # --- EN / Bourse & ETF ---
     {
-        "source": "CNBC Investing",
-        "url": "https://www.cnbc.com/id/15839069/device/rss/rss.html",
+        "source": "ETF Trends",
+        "url": "https://www.etftrends.com/feed/",
         "lang": "EN",
         "default_category": "Bourse & ETF",
-        "generalist": True,
+        "generalist": False,
     },
     {
-        "source": "MarketWatch",
-        "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+        "source": "A Wealth of Common Sense",
+        "url": "https://awealthofcommonsense.com/feed/",
         "lang": "EN",
         "default_category": "Bourse & ETF",
         "generalist": True,
     },
     # --- EN / Finance & Macro ---
     {
-        "source": "CNBC Economy",
-        "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+        "source": "BCE (ECB Press)",
+        "url": "https://www.ecb.europa.eu/rss/press.html",
         "lang": "EN",
         "default_category": "Finance & Macro",
-        "generalist": True,
+        "generalist": False,
     },
     {
-        "source": "BBC Business",
-        "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "lang": "EN",
         "default_category": "Finance & Macro",
-        "generalist": True,
+        "generalist": False,
+    },
+]
+
+# 15 chaînes YouTube francophones (flux RSS/Atom officiels vérifiés)
+YOUTUBE_CHANNELS: list[dict[str, str]] = [
+    # --- IA ---
+    {
+        "channel": "Defend Intelligence",
+        "channel_id": "UCnEHCrot2HkySxMTmDPhZyg",
+        "category": "IA",
+    },
+    {
+        "channel": "Underscore_",
+        "channel_id": "UCWedHS9qKebauVIK2J7383g",
+        "category": "IA",
+    },
+    {
+        "channel": "Ludovic Salenne",
+        "channel_id": "UCnnYqSNKKygemgmxC9PyLTw",
+        "category": "IA",
+    },
+    {
+        "channel": "Shubham Sharma",
+        "channel_id": "UCLKx4-_XO5sR0AO0j8ye7zQ",
+        "category": "IA",
+    },
+    {
+        "channel": "Benjamin Code",
+        "channel_id": "UCLOAPb7ATQUs_nDs9ViLcMw",
+        "category": "IA",
+    },
+    # --- Bourse & ETF ---
+    {
+        "channel": "Xavier Delmas",
+        "channel_id": "UCpqxWAAu4VyZ7X3VwHbtZtQ",
+        "category": "Bourse & ETF",
+    },
+    {
+        "channel": "S'investir (Matthieu Louvet)",
+        "channel_id": "UCjKvFMbYVKOnBDarCtXfEww",
+        "category": "Bourse & ETF",
+    },
+    {
+        "channel": "Finary",
+        "channel_id": "UCRCCAnVyzDTcqNYh0pDcq7Q",
+        "category": "Bourse & ETF",
+    },
+    {
+        "channel": "Zonebourse",
+        "channel_id": "UCttrZYux2uArhx0SJ79vSfg",
+        "category": "Bourse & ETF",
+    },
+    {
+        "channel": "Nicolas Chéron",
+        "channel_id": "UCq0ziDwwrbypsReqS44bfJw",
+        "category": "Bourse & ETF",
+    },
+    # --- Finance & Macro ---
+    {
+        "channel": "Heu?reka",
+        "channel_id": "UC7sXGI8p8PvKosLWagkK9wQ",
+        "category": "Finance & Macro",
+    },
+    {
+        "channel": "Grand Angle",
+        "channel_id": "UCWtD8JN9hkxL5TJL_ktaNZA",
+        "category": "Finance & Macro",
+    },
+    {
+        "channel": "Stupid Economics",
+        "channel_id": "UCyJDHgrsUKuWLe05GvC2lng",
+        "category": "Finance & Macro",
+    },
+    {
+        "channel": "La Martingale",
+        "channel_id": "UCb8KDnmjQ_qpeLtFVSpLP1g",
+        "category": "Finance & Macro",
+    },
+    {
+        "channel": "Marc Fiorentino (Meilleurtaux)",
+        "channel_id": "UCt2GVK8Qy7UGTkgssSTWHcQ",
+        "category": "Finance & Macro",
     },
 ]
 
@@ -209,6 +302,7 @@ CATEGORY_PATTERNS: dict[str, list[re.Pattern[str]]] = {
             r"\bblackrock\b",
             r"\bamundi\b",
             r"\bishares\b",
+            r"assurance-vie",
         )
     ],
     "Finance & Macro": [
@@ -378,7 +472,7 @@ def classify_article(
 
 
 def fetch_feed(feed: dict[str, Any], now_utc: datetime) -> list[dict[str, str]]:
-    """Télécharge et parse un flux RSS/Atom avec timeout et gestion d'erreurs isolée."""
+    """Télécharge et parse un flux RSS/Atom d'articles avec timeout et try/except isolé."""
     source = feed["source"]
     url = feed["url"]
     lang = feed["lang"]
@@ -431,26 +525,82 @@ def fetch_feed(feed: dict[str, Any], now_utc: datetime) -> list[dict[str, str]]:
         return []
 
 
-def deduplicate_and_sort(articles: list[dict[str, str]]) -> list[dict[str, str]]:
-    """Trie du plus récent au plus ancien, dédoublonne par URL/titre et limite à 100."""
-    sorted_articles = sorted(
-        articles, key=lambda item: item["published_at"], reverse=True
-    )
+def fetch_youtube_channel(
+    ch: dict[str, str], now_utc: datetime
+) -> list[dict[str, str]]:
+    """Télécharge et parse le flux RSS/Atom officiel d'une chaîne YouTube francophone."""
+    channel = ch["channel"]
+    channel_id = ch["channel_id"]
+    category = ch["category"]
+    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
+
+    try:
+        response = requests.get(url, headers=HEADERS, timeout=TIMEOUT_SECONDS)
+        response.raise_for_status()
+        parsed = feedparser.parse(response.content)
+
+        if parsed.bozo and not parsed.entries:
+            print(f"[WARN] [YT] {channel} ({category}) : flux invalide ({parsed.bozo_exception})")
+            return []
+
+        videos: list[dict[str, str]] = []
+        for entry in parsed.entries[:MAX_PER_CHANNEL]:
+            title = clean_text(entry.get("title"))
+            link = (entry.get("link") or "").strip()
+            if not title or not link or not link.startswith(("http://", "https://")):
+                continue
+
+            video_id = (entry.get("yt_videoid") or "").strip()
+            thumbnail = ""
+            if video_id:
+                thumbnail = f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
+            elif entry.get("media_thumbnail"):
+                thumbnail = (entry["media_thumbnail"][0].get("url") or "").strip()
+
+            published_at = parse_published(entry, now_utc)
+
+            videos.append(
+                {
+                    "title": title,
+                    "link": link,
+                    "channel": channel,
+                    "category": category,
+                    "lang": "FR",
+                    "published_at": published_at,
+                    "thumbnail": thumbnail,
+                }
+            )
+
+        if videos:
+            print(f"[OK] [YT] {channel} ({category}) : {len(videos)} vidéos")
+        else:
+            print(f"[WARN] [YT] {channel} ({category}) : 0 vidéo récupérée")
+        return videos
+    except Exception as exc:
+        print(f"[ERROR] [YT] {channel} ({category}) : {exc}")
+        return []
+
+
+def deduplicate_and_sort(
+    items: list[dict[str, str]], max_items: int
+) -> list[dict[str, str]]:
+    """Trie du plus récent au plus ancien, dédoublonne par URL/titre et tronque."""
+    sorted_items = sorted(items, key=lambda item: item["published_at"], reverse=True)
 
     seen_urls: set[str] = set()
     seen_titles: set[str] = set()
     unique: list[dict[str, str]] = []
 
-    for article in sorted_articles:
-        norm_url = normalize_url(article["link"])
-        norm_title = normalize_title(article["title"])
+    for item in sorted_items:
+        norm_url = normalize_url(item["link"])
+        norm_title = normalize_title(item["title"])
         if norm_url in seen_urls or (norm_title and norm_title in seen_titles):
             continue
         seen_urls.add(norm_url)
         if norm_title:
             seen_titles.add(norm_title)
-        unique.append(article)
-        if len(unique) >= MAX_ARTICLES:
+        unique.append(item)
+        if len(unique) >= max_items:
             break
 
     return unique
@@ -458,16 +608,23 @@ def deduplicate_and_sort(articles: list[dict[str, str]]) -> list[dict[str, str]]
 
 def main() -> None:
     now_utc = datetime.now(timezone.utc)
-    collected: list[dict[str, str]] = []
 
+    print("=== Flux RSS Articles (FR & EN) ===")
+    collected_articles: list[dict[str, str]] = []
     for feed in FEEDS:
-        collected.extend(fetch_feed(feed, now_utc))
+        collected_articles.extend(fetch_feed(feed, now_utc))
+    articles = deduplicate_and_sort(collected_articles, MAX_ARTICLES)
 
-    articles = deduplicate_and_sort(collected)
+    print("\n=== Chaînes YouTube FR (Vidéos & Podcasts) ===")
+    collected_media: list[dict[str, str]] = []
+    for channel in YOUTUBE_CHANNELS:
+        collected_media.extend(fetch_youtube_channel(channel, now_utc))
+    media = deduplicate_and_sort(collected_media, MAX_MEDIA)
 
     payload = {
         "last_updated": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "articles": articles,
+        "media": media,
     }
 
     OUTPUT_PATH.write_text(
@@ -475,13 +632,19 @@ def main() -> None:
         encoding="utf-8",
     )
 
-    counts = Counter((item["category"], item["lang"]) for item in articles)
-    print("\nRépartition finale :")
+    art_counts = Counter((item["category"], item["lang"]) for item in articles)
+    media_counts = Counter(item["category"] for item in media)
+    print("\nRépartition Articles :")
     for category in CATEGORIES:
-        fr_count = counts[(category, "FR")]
-        en_count = counts[(category, "EN")]
-        print(f"  - {category}: FR={fr_count}, EN={en_count}")
-    print(f"Total écrit dans {OUTPUT_PATH.name} : {len(articles)} articles")
+        print(
+            f"  - {category}: FR={art_counts[(category, 'FR')]}, EN={art_counts[(category, 'EN')]}"
+        )
+    print("Répartition Vidéos & Podcasts (FR) :")
+    for category in CATEGORIES:
+        print(f"  - {category}: FR={media_counts[category]}")
+    print(
+        f"Total écrit dans {OUTPUT_PATH.name} : {len(articles)} articles, {len(media)} vidéos"
+    )
 
 
 if __name__ == "__main__":

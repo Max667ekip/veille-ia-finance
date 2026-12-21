@@ -41,5 +41,6 @@ jobs:
             echo "Aucun changement dans data.json."
           else
             git commit -m "chore: mise à jour automatique des actualités"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi

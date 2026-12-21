@@ -1,905 +1,1582 @@
 {
-  "last_updated": "2026-12-21T12:17:24Z",
+  "last_updated": "2026-12-21T12:27:25Z",
   "articles": [
     {
-      "title": "« Le feu brûle déjà » : le patron de Microsoft admet que l’IA a offert un boulevard aux hackers et réclame une cyberdéfense au prix coûtant",
-      "link": "https://www.numerama.com/cyberguerre/2405301-le-feu-brule-deja-le-patron-de-microsoft-admet-que-lia-a-offert-un-boulevard-aux-hackers-et-reclame-une-cyberdefense-au-prix-coutant.html",
-      "summary": "Satya Nadella met en garde contre un déséquilibre croissant entre attaquants et défenseurs à l'ère de l'IA. Le patron de Microsoft appelle l'industrie à repenser en profondeur la sécurité des systèmes numériques.",
-      "source": "Numerama Tech",
-      "category": "IA",
+      "title": "Locataire à Paris, propriétaire à Clichy : comment franchir le pas dans le neuf ?",
+      "link": "https://www.cafedelabourse.com/evenements-partenariats/locataire-proprietaire-franchir-pas-neuf",
+      "summary": "Locataire à Paris ? Découvrez comment acheter un appartement neuf à Clichy, près du 17e arrondissement, et préparer votre premier achat immobilier.",
+      "source": "Café de la Bourse",
+      "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-21T12:15:00Z"
+      "published_at": "2026-12-21T12:16:28Z"
     },
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "source": "MarketWatch",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-21T12:15:00Z"
-    },
-    {
-      "title": "Cyberattaque visant Crédit Mutuel Arkéa: neuf personnes mises en examen",
-      "link": "https://www.lefigaro.fr/societes/un-braquage-d-un-genre-nouveau-le-prejudice-du-piratage-de-credit-mutuel-arkea-estime-a-220-millions-d-euros-plus-du-double-de-l-estimation-initiale-20261220",
-      "summary": "Le montant du préjudice, estimé à 220 millions d’euros, n’est «pas certain à ce stade», le préjudice définitif ne pouvant être déterminé «en l’état».",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T12:14:39Z"
-    },
-    {
-      "title": "Assurance-vie : les produits structurés, une martingale coûteuse",
-      "link": "https://www.lemonde.fr/argent/article/2026/12/21/assurance-vie-les-produits-structures-une-martingale-couteuse_6824076_1657007.html",
-      "summary": "Profitant d’un contexte financier qui leur est particulièrement favorable, les produits structurés font miroiter d’alléchantes promesses de gains tout en limitant la prise de risque. Leurs formules n’ayant rien de…",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T12:00:05Z"
-    },
-    {
-      "title": "When we look at AI all we see is ourselves",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine…",
-      "source": "The Verge AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-21T12:00:00Z"
-    },
-    {
-      "title": "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
-      "link": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
-      "summary": "Starting an investment account for your child at a young age, and making monthly contributions, can help ease the transition into adult financial responsibilities.",
-      "source": "MarketWatch",
+      "title": "2026 ETF Year in Review: Launches, Dividends & Derivative Income Articles",
+      "link": "https://www.etftrends.com/equity-ettf-content-hub/2026-etf-year-review-launches-dividends-derivative-income-articles/",
+      "summary": "As 2026 draws to a close in a record-setting year for ETFs, three themes stood out among my most-read articles on ETFDb. A relentless wave of product launches, the resurgence of dividend-paying stocks, and steady advisor demand for options-based income. Key Takeaways Record Wave of ETF Launches: More than 1,300 new ETFs launched as of early [...] The post 2026 ETF Year in Review: Launches, Dividends & Derivative…",
+      "source": "ETF Trends",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-21T12:00:00Z"
+      "published_at": "2026-12-21T12:00:20Z"
     },
     {
-      "title": "Le secteur financier plus que jamais exposé au risque de cyberattaques, alertent Bercy et la Banque de France",
-      "link": "https://www.lefigaro.fr/conjoncture/le-secteur-financier-plus-que-jamais-expose-au-risque-de-cyberattaques-alertent-bercy-et-la-banque-de-france-20261221",
-      "summary": "La multiplication des incidents au cours des dernières semaines appelle à une «vigilance accrue» de la part de l’ensemble des acteurs du système financier, estime le Haut Conseil de stabilité financière.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T11:50:57Z"
-    },
-    {
-      "title": "Dette : après l’adoption du budget, les marchés accordent un répit à la France mais restent sur leurs gardes",
-      "link": "https://www.lefigaro.fr/conjoncture/dette-apres-l-adoption-du-budget-les-marches-accordent-un-repit-a-la-france-mais-restent-sur-leurs-gardes-20261221",
-      "summary": "Les taux à dix ans ont reflué depuis leur pic d’octobre, mais le coût de l’endettement reste élevé et les investisseurs attendent des garanties sur la réduction du déficit.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T11:49:14Z"
-    },
-    {
-      "title": "Pourquoi l’action Vistra bondit-elle aujourd’hui ?",
-      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-vistra-bonditelle-aujourdhui--93CH-3742805",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
       "summary": "",
-      "source": "Investing.com FR",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-21T11:42:30Z"
+      "source": "BCE (ECB Press)",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-21T11:00:00Z"
     },
     {
-      "title": "Pourquoi l’action X Energy s’envole-t-elle aujourd’hui ?",
-      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-x-energy-senvoletelle-aujourdhui--93CH-3742806",
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
       "summary": "",
-      "source": "Investing.com FR",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-21T11:42:30Z"
+      "source": "BCE (ECB Press)",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-21T11:00:00Z"
     },
     {
-      "title": "Pourquoi l’action Logista progresse-t-elle aujourd’hui ?",
-      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-logista-progressetelle-aujourdhui--93CH-3742783",
+      "title": "Génération Z au travail : les malentendus viennent des codes appris, pas des valeurs",
+      "link": "https://theconversation.com/generation-z-au-travail-les-malentendus-viennent-des-codes-appris-pas-des-valeurs-298945",
+      "summary": "Aux États-Unis, les jeunes travailleurs partagent souvent les valeurs de leurs collègues plus âgés, mais ils ont appris les codes du travail dans un environnement différent.",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-21T10:21:16Z"
+    },
+    {
+      "title": "Crise du sens au travail : ce que les salariés défendent en désobéissant",
+      "link": "https://theconversation.com/crise-du-sens-au-travail-ce-que-les-salaries-defendent-en-desobeissant-295889",
+      "summary": "Certains salariés décident de ne pas appliquer les consignes de leur employeur. Pour mieux assurer la mission assignée à leur poste, affirment-ils.",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-21T10:21:04Z"
+    },
+    {
+      "title": "Avis IG : ce qu’il faut savoir avant de se lancer",
+      "link": "https://www.cafedelabourse.com/fiches-courtiers/ig",
+      "summary": "Découvrez dans cet article tout ce qu’il faut savoir concernant l’offre d’IG. Nous avons testé les solutions proposées par le courtier en Bourse IG et nous partageons avec vous notre avis sur IG : plateformes de trading, formations, tarifs et produits financiers disponibles.",
+      "source": "Café de la Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-21T09:10:18Z"
+    },
+    {
+      "title": "Investissement : les grandes tendances qui ont marqué 2026",
+      "link": "https://www.cafedelabourse.com/devenir-rentier/investissement-grandes-tendances",
+      "summary": "Découvrez les 5 articles les plus lus de Café de la Bourse, Café du Patrimoine, Café du Trading et les grandes tendances de l'investissement en 2026.",
+      "source": "Café de la Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-21T08:07:35Z"
+    },
+    {
+      "title": "Saarbar - Le chien de garde de vos dépendances, chez vous",
+      "link": "https://korben.info/saarbar-veille-vulnerabilites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "J’ai fait passer Saarbar sur le code de mon nouveau projet : installation depuis les sources, accès en lecture seule au dépôt, sept avis remontés, et ce qu’il apporte face à npm audit et Dependabot.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-21T08:00:00Z"
+    },
+    {
+      "title": "How Long Does it Take to Double Your Money in the Stock Market?",
+      "link": "https://awealthofcommonsense.com/2026/12/how-long-does-it-take-to-double-your-money-in-the-stock-market/",
+      "summary": "The rule of 72 versus the stock market. The post How Long Does it Take to Double Your Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
+      "source": "A Wealth of Common Sense",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-21T03:36:06Z"
+    },
+    {
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
       "summary": "",
-      "source": "Investing.com FR",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-21T11:39:42Z"
+      "source": "BCE (ECB Press)",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-21T00:00:00Z"
     },
     {
-      "title": "Transports en Île-de-France : vers une «nouvelle journée de grève massive» sur la ligne L le 4 janvier",
-      "link": "https://www.lefigaro.fr/social/transports-en-ile-de-france-vers-une-nouvelle-journee-de-greve-massive-sur-la-ligne-l-le-4-janvier-20261221",
-      "summary": "Le mouvement en cours depuis plusieurs jours sur cet axe de l’Ouest parisien «se poursuivra aussi longtemps qu’il le faudra», mettent en garde les syndicats.",
-      "source": "Le Figaro Économie",
+      "title": "Qu'est-ce que je fais en ce moment ?",
+      "link": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Dernière mise à jour : 20 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. NOËL APPROCHE ! (non pas lui) Et ici on a dû annuler tous nos plans pour cause de Covid... Ouin. Bref, cette semaine, comme y'aura pas de moment en famille et tout le toutim, ce sera donc comme d'hab, à savoir boulot-boulot mais aussi GTA VI puisque je suis devenu accro ^^. Hé oui, tous les jours un petit…",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-20T19:25:22Z"
+    },
+    {
+      "title": "Un patch pour détecter la nourriture avariée mieux que ne le ferait votre nez",
+      "link": "https://korben.info/capteur-aliments-avaries.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Des chercheurs de Caltech ont conçu un patch qui évalue en labo l'altération d'un aliment par simple contact. Sa capacité à repérer les pathogènes n'est pas démontrée : au réveillon, ce sont encore la DLC et la conservation au froid qui comptent.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-20T16:57:58Z"
+    },
+    {
+      "title": "Yuri's Revenge - Le jeu refait à l'octet près grâce à l'IA",
+      "link": "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Pas un code officiel d'EA : une décompilation menée avec des agents Claude, fonction par fonction. L'exécutable identique exige les ressources de votre copie.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-20T16:32:40Z"
+    },
+    {
+      "title": "SpannerCG ou CodeGraph - Quel graphe de code pour vos agents ?",
+      "link": "https://korben.info/google-code-graph-agents-tokens.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Google annonce jusqu'à 50 % de tokens en moins pour les agents de code avec SpannerCG, qui partage l'index d'une équipe dans Spanner, un service payant. En solo, CodeGraph a indexé et servi le même petit projet lors de notre essai.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-20T16:00:31Z"
+    },
+    {
+      "title": "Bield - Pour gérer au même endroit vos machines Tailscale ou Headscale",
+      "link": "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Bield réunit l'état, la santé, le terminal et Docker de vos machines Tailscale ou Headscale. En échange, ses admins ont un shell sur chaque machine qu'il joint en SSH.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-20T15:43:49Z"
+    },
+    {
+      "title": "OpenBattlenet - Un Battle.net libre sous Linux, à vos risques et périls",
+      "link": "https://korben.info/openbattlenet-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Le créateur de GE-Proton publie un launcher Battle.net libre pour Linux. Il se passe de l'appli officielle, mais Blizzard ne l'autorise pas et votre compte reste exposé.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-20T15:11:22Z"
+    },
+    {
+      "title": "The Muni Brief: The Jones Act of 1920, Who Knew?",
+      "link": "https://www.etftrends.com/equity-etf-content-hub/muni-brief-jones-act-1920-who-knew/",
+      "summary": "The 1920 Jones Act has long burdened Puerto Rico and other remote U.S. states and territories. A temporary waiver eases fuel costs, but municipal credit implications are little changed. Key Takeaways The Jones Act limits cargo between U.S. points to U.S.-built, -owned, -flagged and -crewed ships. With the U.S. holding just 5 large ocean-going ships on [...] The post The Muni Brief: The Jones Act of 1920, Who Knew?…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-20T12:00:49Z"
+    },
+    {
+      "title": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
+      "link": "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Une refonte HD du Mortal Kombat d'arcade de 1992, faite par des fans, est sur GitHub avec Reptile jouable. Ce sont des exécutables en preview, sans code source ni licence déclarée, et le paquet Linux embarque déjà graphismes et sons.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-20T11:40:06Z"
+    },
+    {
+      "title": "1Password - Un réglage pour ne pas faire fuiter vos adresses e-mails",
+      "link": "https://korben.info/1password-extension-emails-sites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Selon Terra, une page web peut encore reconstituer vos adresses e-mail via le menu de l'extension 1Password. Voici le réglage à couper, et la réserve qui va avec.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-20T11:21:30Z"
+    },
+    {
+      "title": "Pourquoi les publicités de Noël générées par l’IA laissent généralement le public de marbre",
+      "link": "https://theconversation.com/pourquoi-les-publicites-de-noel-generees-par-lia-laissent-generalement-le-public-de-marbre-299021",
+      "summary": "Les marques recourent de plus en plus à l’intelligence artificielle pour leurs publicités de Noël. Mais ces images, souvent étranges, érodent la confiance du public.",
+      "source": "The Conversation Éco",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-20T07:35:45Z"
+    },
+    {
+      "title": "Comment les gains de Trump en cryptomonnaies ont sapé la campagne du secteur pour une réglementation plus souple",
+      "link": "https://theconversation.com/comment-les-gains-de-trump-en-cryptomonnaies-ont-sape-la-campagne-du-secteur-pour-une-reglementation-plus-souple-298947",
+      "summary": "Aux États-Unis, les gains de Donald Trump en cryptomonnaies ont coûté au secteur sa grande victoire législative. Le projet de loi Clarity, qui aurait assoupli la réglementation des cryptomonnaies, est mort au Sénat le 15 septembre 2026.",
+      "source": "The Conversation Éco",
       "category": "Finance & Macro",
       "lang": "FR",
-      "published_at": "2026-12-21T11:37:00Z"
+      "published_at": "2026-12-20T07:34:39Z"
     },
     {
-      "title": "Le stratège de BTIG met en garde contre la poursuite du rallye boursier",
-      "link": "https://fr.investing.com/news/stock-market-news/le-stratege-de-btig-met-en-garde-contre-la-poursuite-du-rallye-boursier-3742807",
+      "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
+      "link": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Les auteurs qui poursuivent Meta l'accusent d'avoir redistribué des livres piratés en les téléchargeant via BitTorrent. Meta a jusqu'au 12 janvier pour répondre.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-19T18:13:40Z"
+    },
+    {
+      "title": "Quantum in 2026: The Year Washington Set Dates, Wrote Checks and Hired Referees",
+      "link": "https://www.etftrends.com/model-portfolio-content-hub/quantum-2026-year-washington-set-dates-wrote-checks-hired-referees/",
+      "summary": "By Christopher Gannatti, CFA, Global Head of Research Key Takeaways In 2026, the U.S. Commerce Department announced about $2 billion in proposed incentives for nine quantum computing companies in exchange for minority stakes. The U.S. Department of Energy aims to deploy a fault-tolerant quantum computer by 2028, with independent testing focused on how many operations [...] The post Quantum in 2026: The Year…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-19T12:00:07Z"
+    },
+    {
+      "title": "Peut-on inventer les odeurs de Noël dont les enfants et les adultes se souviendront ?",
+      "link": "https://theconversation.com/peut-on-inventer-les-odeurs-de-noel-dont-les-enfants-et-les-adultes-se-souviendront-298206",
+      "summary": "Comment une sensation éphémère devient-elle un souvenir, parfois une tradition ? Et les marques peuvent-elles décider de celles que nos enfants garderont en mémoire ?",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-19T10:25:38Z"
+    },
+    {
+      "title": "Ce que les lettres au Père Noël racontent de nos enfants",
+      "link": "https://theconversation.com/ce-que-les-lettres-au-pere-noel-racontent-de-nos-enfants-293117",
+      "summary": "Des études analysent ces lettres au regard du milieu social, du genre, ou encore pour comprendre l’effet du 11 septembre 2001 sur les enfants états-uniens.",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-19T10:25:10Z"
+    },
+    {
+      "title": "« It’s time ! » Mariah Carey, le loup mal-aimé et la fabrique des rituels de Noël",
+      "link": "https://theconversation.com/its-time-mariah-carey-le-loup-mal-aime-et-la-fabrique-des-rituels-de-noel-297680",
+      "summary": "Et si les marques ne se contentaient plus seulement d’accompagner Noël, mais en fabriquaient désormais les rituels ?",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-19T10:24:39Z"
+    },
+    {
+      "title": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
+      "link": "https://korben.info/origami-studio-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Meta publie le code d'Origami Studio sous licence Apache 2.0. Les forks sont permis, mais la compilation fournie exige un Mac Apple silicon.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-19T07:30:08Z"
+    },
+    {
+      "title": "S&P 500 Snapshot: Best 3-Day Stretch Since April 2025",
+      "link": "https://www.etftrends.com/equity-etf-content-hub/sp-500-snapshot-best-3-day-stretch-april-2025/",
+      "summary": "The S&P 500 posted its best three day stretch since April 2025 to close out the week, finishing up 3.3% from last Friday. Key Takeaways The S&P 500 was up 3.3% this week. The index is currently sitting roughly 6.6% below its record close. The S&P 500 is currently up 6.7% year-to-date, while the S&P [...] The post S&P 500 Snapshot: Best 3-Day Stretch Since April 2025 appeared first on ETF Trends .",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T23:26:05Z"
+    },
+    {
+      "title": "Treasury Yields Snapshot: December 18, 2026",
+      "link": "https://www.etftrends.com/fixed-income-content-hub/treasury-yields-snapshot-december-18-2026/",
+      "summary": "The yield on the 10-year note finished December 18, 2026 at 4.98% while the 2-year note ended at 4.81%. The chart below overlays the daily performance of several Treasury bonds, starting from the pre-recession equity market peaks, along with the Federal Funds Rate (FFR) since 2007. This next table shows the highs and lows of [...] The post Treasury Yields Snapshot: December 18, 2026 appeared first on ETF Trends .",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T22:42:07Z"
+    },
+    {
+      "title": "Is Sports Gambling Ruining the Financial Lives of the Younger Generation?",
+      "link": "https://awealthofcommonsense.com/2026/12/is-sports-gambling-ruining-the-financial-lives-of-the-younger-generation/",
+      "summary": "One of my all-time favorite data points I found while researching one of my books is that each year Americans spend more on the lottery than movie tickets, professional sporting events, video games, and books combined. Something about the human condition makes gambling appealing. It gives you a sense of hope yet often leads to... The post Is Sports Gambling Ruining the Financial Lives of the Younger Generation?…",
+      "source": "A Wealth of Common Sense",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T21:30:18Z"
+    },
+    {
+      "title": "Mass Affluent Private Markets: Education Unlocks 7x More Demand",
+      "link": "https://www.etftrends.com/fixed-income-content-hub/mass-affluent-private-markets-education-unlocks-7x-more-demand/",
+      "summary": "Asset managers are expanding into retail alternatives as fee compression and stagnant inflows squeeze traditional strategies. According to Deloitte’s “2027 Investment Management Outlook,” investor familiarity is the biggest barrier to unlocking mass affluent private markets. For advisors adapting to changing mass affluent needs, education is the primary growth lever. Key Takeaways: Mass-affluent investors who…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T19:46:26Z"
+    },
+    {
+      "title": "Infrastructure ETF RBLD Beat the Market Without the Hyperscalers",
+      "link": "https://www.etftrends.com/thematic-investing-content-hub/infrastructure-etf-rbld-beat-market-without-hyperscalers/",
+      "summary": "The First Trust Alerian U.S. NextGen Infrastructure ETF (RBLD) owns none of the hyperscalers behind the artificial intelligence (AI) buildout. Its underlying index, made up of companies that build and run physical infrastructure, has still returned 11.9% this year, according to VettaFi. Key Takeaways Hyperscaler bond sales could reach $220 billion to $300 billion in [...] The post Infrastructure ETF RBLD Beat the…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T19:23:08Z"
+    },
+    {
+      "title": "3 Schwab Fixed Income ETFs Dominated Fund Flows in 2026",
+      "link": "https://www.etftrends.com/fixed-income-content-hub/3-schwab-fixed-income-etfs-dominated-fund-flows-2026/",
+      "summary": "Considering how inflation and interest rates have been key concerns for investors throughout 2026, folks should likely expect those trends to continue into the new year. Key Takeaways: Fixed income ETFs have been a popular choice for investors as a vehicle to navigate uncertainties around inflation, interest rates, and more. Schwab’s fixed income lineup has [...] The post 3 Schwab Fixed Income ETFs Dominated Fund…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T18:18:30Z"
+    },
+    {
+      "title": "Williams Grows Data Center Power Capabilities With Project Argo",
+      "link": "https://www.etftrends.com/energy-infrastructure-content-hub/williams-grows-data-center-power-capabilities-project-argo/",
+      "summary": "Williams (WMB) has signed definitive agreements with a new investment-grade hyperscaler to develop Project Argo, a 2.5-gigawatt behind-the-meter power generation facility in Texas. As midstream operators capture rising data center power demand, the implied ~$7$ billion project represents Williams’ sixth and largest power initiative to date, bringing its total committed power platform investment to roughly [...] The…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T16:35:54Z"
+    },
+    {
+      "title": "Bourse 2026 : les tops et flops des actions françaises et américaines et les leçons à tirer pour 2027",
+      "link": "https://www.cafedelabourse.com/top-actions/bourse-tops-flops-actions-francaises-americaines",
+      "summary": "Quelles actions ont le plus monté ou chuté en Bourse en 2026 ? Découvrez les raisons de ces performances et les perspectives pour 2027.",
+      "source": "Café de la Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-18T16:29:20Z"
+    },
+    {
+      "title": "Bitcoin Fell Below $50K; Why Are Tokenized Stocks Up Fivefold?",
+      "link": "https://www.etftrends.com/coinshares-content-hub/bitcoin-fell-below-50k-why-tokenized-stocks-up-fivefold/",
+      "summary": "Bitcoin has fallen below $50,000, yet one corner of the cryptomarket grew more than fivefold this year. Tokenized equities, or stocks recorded and traded on a blockchain, climbed to $3.7 billion from the end of 2025, according to CoinShares’ 2027 outlook. Key Takeaways: CoinShares sees bitcoin’s 2027 range tilting lower as rate hikes and quantum [...] The post Bitcoin Fell Below $50K; Why Are Tokenized Stocks Up…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T16:25:17Z"
+    },
+    {
+      "title": "IA en entreprise : pourquoi le choix des usages compte davantage que celui des technologies",
+      "link": "https://siecledigital.fr/2026/12/18/ia-en-entreprise-pourquoi-le-choix-des-usages-compte-davantage-que-celui-des-technologies/",
+      "summary": "L’intelligence artificielle est un sujet brûlant et très nombreuses sont les entreprises qui se questionnent sur les technologies et les comportements à adopter. Quel système exploiter, quel modèle de langage privilégier ou quels agents IA déployer ? Toutes ces questions sont fondamentales, pourtant la vraie interrogation ne tourne pas nécessairement autour de la technologie. C’est […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-18T15:44:23Z"
+    },
+    {
+      "title": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
+      "link": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Déposée sur GitHub avec son code le 11 décembre, la faille hotd0g permet à une app installée puis lancée de lire vos photos et les données des autres apps. Aucun correctif identifié pour l'instant.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-18T15:31:27Z"
+    },
+    {
+      "title": "TableTop-Beamer - Pour animer vos jeux de plateau",
+      "link": "https://korben.info/tabletop-beamer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "TableTop-Beamer anime vos plateaux avec un projecteur courte focale au plafond, un Raspberry Pi et un PC sous Linux ou Windows. Caméra et adversaire IA sont réservés à Nemesis et Nemesis: Lockdown.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-18T15:04:25Z"
+    },
+    {
+      "title": "Enshittification Index - Quand les services web empirent",
+      "link": "https://korben.info/everything-is-shit-now-enshittification.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Un site recense 477 dégradations de services en ligne, datées et sourcées avec des liens d'archives. Six fiches tirées au hasard tiennent face à leurs sources.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-18T14:49:21Z"
+    },
+    {
+      "title": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
+      "link": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "L'EFF sort une extension libre qui retire les résumés IA de Google et Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-18T14:24:19Z"
+    },
+    {
+      "title": "American Century’s Gotelli Talks 2027 Muni Bond Outlook",
+      "link": "https://www.etftrends.com/core-strategies-content-hub/american-century-gotelli-talks-2027-muni-bond-outlook/",
+      "summary": "Muni bonds saw a multidecade sell-off and record-breaking bond issuance in 2026. The government bond segment weathered rate hikes, competition for capital with AI, and geopolitically driven inflation. Whether 2027 can outdo 2026’s volatility is yet to be seen. But what does the 2027 muni bond outlook hold? Joe Gotelli, vice president and senior portfolio [...] The post American Century’s Gotelli Talks 2027 Muni…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T14:20:32Z"
+    },
+    {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
       "summary": "",
-      "source": "Investing.com FR",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-21T11:36:41Z"
+      "source": "BCE (ECB Press)",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-18T14:00:00Z"
     },
     {
-      "title": "Les 10 grandes tendances des semi-conducteurs en 2027 selon Stifel",
-      "link": "https://fr.investing.com/news/stock-market-news/les-10-grandes-tendances-des-semiconducteurs-en-2027-selon-stifel-3742774",
+      "title": "This ETF Won’t Lower Healthcare Costs, But Has Upside Potential",
+      "link": "https://www.etftrends.com/leveraged-inverse-content-hub/unhu-etf-wont-lower-healthcare-costs-but-upside-potential/",
+      "summary": "No one likes big healthcare bills. It’s among the reasons so many voters demand politicians drive down insurance and prescription drug costs. High healthcare costs also explain why so many Americans have disdain for health insurance providers. To be sure, those are “unfavorable” factors. But for risk-aware traders, those issues may imply opportunity with the [...] The post This ETF Won’t Lower Healthcare Costs, But…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T13:54:17Z"
+    },
+    {
+      "title": "SFLO Turns 3: Why Small-Cap Profitability Matters",
+      "link": "https://www.etftrends.com/free-cash-flow-content-hub/sflo-turns-3-small-cap-profitability-matters/",
+      "summary": "On December 20, 2026, the VictoryShares Small Cap Free Cash Flow ETF (SFLO) reaches its three-year anniversary with $896MM in assets as of November 30, 2026. Broad small-cap benchmarks can be burdened by unprofitable companies and debt-heavy balance sheets. SFLO takes a different approach: its underlying index, the Victory U.S. Small Cap Free Cash Flow [...] The post SFLO Turns 3: Why Small-Cap Profitability…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T13:46:49Z"
+    },
+    {
+      "title": "When Bad News Becomes Bad News Again",
+      "link": "https://www.etftrends.com/etf-strategist-content-hub/when-bad-news-becomes-bad-news-again/",
+      "summary": "For much of the past several years, investors have found themselves in a somewhat peculiar environment. A weaker-than-expected employment report, a slowdown in consumer spending, or even a deterioration in certain economic indicators could be viewed favorably by the equity market. The logic was relatively straightforward. Signs of economic weakness increased the likelihood that the [...] The post When Bad News…",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T13:15:47Z"
+    },
+    {
+      "title": "What Gets Housing Moving Again?",
+      "link": "https://www.etftrends.com/etf-strategist-content-hub/what-gets-housing-moving-again/",
+      "summary": "Existing home sales continue to slump The housing market is set to record its fourth straight year of sluggish growth. Existing home sales (which make up the vast majority of residential real estate transactions) fell 6.2% in November to their lowest level since 2010, when the market was still reeling from the housing bubble’s burst. [...] The post What Gets Housing Moving Again? appeared first on ETF Trends .",
+      "source": "ETF Trends",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-18T13:00:08Z"
+    },
+    {
+      "title": "Comment éviter que le management algorithmique des plateformes devienne le chef invisible des microtravailleurs",
+      "link": "https://theconversation.com/comment-eviter-que-le-management-algorithmique-des-plateformes-devienne-le-chef-invisible-des-microtravailleurs-292620",
+      "summary": "Le management algorithmique reconfigure les modalités de la force de travail et enferme les travailleurs indépendants dans une dépendance accrue aux plateformes.",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-18T12:22:52Z"
+    },
+    {
+      "title": "Déficit commercial ou déficit public : lequel menace le plus l’avenir économique de la France ?",
+      "link": "https://theconversation.com/deficit-commercial-ou-deficit-public-lequel-menace-le-plus-lavenir-economique-de-la-france-297931",
+      "summary": "Le débat public se focalise sur le déficit budgétaire, dette oblige. Mais la situation du commerce extérieur est aussi préoccupante.",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-18T12:22:16Z"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "source": "OpenAI News",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-18T11:30:00Z"
+    },
+    {
+      "title": "Diversifier son épargne en dehors de la Bourse en 2027 : quelles alternatives privilégier ?",
+      "link": "https://www.cafedelabourse.com/evenements-partenariats/diversifier-epargne-en-dehors-bourse",
+      "summary": "Capital-investissement, SCPI, dette privée, crowdfunding : découvrez 4 alternatives à la Bourse pour diversifier votre patrimoine en 2027.",
+      "source": "Café de la Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-18T11:08:59Z"
+    },
+    {
+      "title": "La création de valeur opérationnelle peut-elle réduire la dépendance à la dette en private equity ?",
+      "link": "https://www.cafedelabourse.com/evenements-partenariats/creation-valeur-dependance-dette-private-equity",
+      "summary": "Découvrez comment la création de valeur opérationnelle, notamment grâce à l’IA, peut améliorer la trésorerie et limiter la dépendance à la dette en private equity.",
+      "source": "Café de la Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-18T11:05:30Z"
+    },
+    {
+      "title": "Diversifier son patrimoine à l’international : quelles opportunités en Europe ?",
+      "link": "https://www.cafedelabourse.com/evenements-partenariats/diversifier-patrimoine-opportunites-europe",
+      "summary": "Découvrez comment diversifier votre patrimoine en Europe : secteurs porteurs, marchés immobiliers, opportunités d’investissement et enjeux fiscaux.",
+      "source": "Café de la Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-18T11:02:41Z"
+    },
+    {
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
       "summary": "",
-      "source": "Investing.com FR",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-21T11:32:17Z"
+      "source": "BCE (ECB Press)",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-18T09:00:00Z"
     },
     {
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "source": "BBC Business",
+      "title": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+      "link": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+      "summary": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui atteint sa limite. Le coût d'un agent dépend aussi de ce qu'il décide en travaillant, et les entreprises qui le mesurent par transaction ou par processus…",
+      "source": "ActuIA",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-18T08:26:00Z"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "source": "OpenAI News",
       "category": "IA",
       "lang": "EN",
-      "published_at": "2026-12-21T11:21:05Z"
+      "published_at": "2026-12-18T08:00:00Z"
     },
     {
-      "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-      "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
-      "summary": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
-      "source": "MarketWatch",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "source": "OpenAI News",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-18T08:00:00Z"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "source": "OpenAI News",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "source": "OpenAI News",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "source": "OpenAI News",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "source": "OpenAI News",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "source": "Federal Reserve",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-17T20:30:00Z"
+    },
+    {
+      "title": "My S&P 500 Price Target For 2027",
+      "link": "https://awealthofcommonsense.com/2026/12/my-sp-500-price-target-for-2027/",
+      "summary": "Will the stock market rise or fall in 2027? The post My S&P 500 Price Target For 2027 appeared first on A Wealth of Common Sense. ...",
+      "source": "A Wealth of Common Sense",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-21T11:21:00Z"
+      "published_at": "2026-12-17T18:56:18Z"
     },
     {
-      "title": "Jefferies voit des opportunités croissantes dans le secteur spatial de défense en Europe",
-      "link": "https://fr.investing.com/news/stock-market-news/jefferies-voit-des-opportunites-croissantes-dans-le-secteur-spatial-de-defense-en-europe-3742726",
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "source": "OpenAI News",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-17T17:00:00Z"
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "source": "Federal Reserve",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-17T16:00:00Z"
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "source": "Federal Reserve",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-17T16:00:00Z"
+    },
+    {
+      "title": "De déchet toxique à ressource nouvelle : comment TchaoMegot réinvente le business model circulaire",
+      "link": "https://theconversation.com/de-dechet-toxique-a-ressource-nouvelle-comment-tchaomegot-reinvente-le-business-model-circulaire-294190",
+      "summary": "Collecter les mégots et les recycler, qui n’est pas pour ? Mais que deviennent ces déchets une fois traités ? Et question subsidiaire : comment créer un business model rentable ?",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-17T15:41:20Z"
+    },
+    {
+      "title": "« Emily in Paris », la série qui nous fait voir le monde comme une pub",
+      "link": "https://theconversation.com/emily-in-paris-la-serie-qui-nous-fait-voir-le-monde-comme-une-pub-295679",
+      "summary": "Le prisme publicitaire est-il l’une des clés du succès de la série de Darren Star ?",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-17T15:40:27Z"
+    },
+    {
+      "title": "TikTok condamné à une amende de 1,9 milliard d’euros en Europe pour son application jugée trop addictive",
+      "link": "https://siecledigital.fr/2026/12/17/tiktok-condamne-a-une-amende-de-19-milliard-deuros-en-europe-pour-son-application-jugee-trop-addictive/",
+      "summary": "Les réseaux sociaux sont addictifs : il suffit de lancer une vidéo pour perdre plus d’une heure devant cet écran qui fait défiler des chats, des pâtisseries… Pour les mineurs, les conséquences sont redoutables, c’est pour cette raison que la Commission européenne a annoncé ce jeudi avoir infligé une forte amende de 1,91 milliard d’euros […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-17T15:14:50Z"
+    },
+    {
+      "title": "Fleuron français de la publicité en ligne, Criteo s’apprête à passer sous pavillon américain pour 1,5 milliard de dollars",
+      "link": "https://siecledigital.fr/2026/12/17/criteo-ancien-fleuron-de-la-french-tech-va-passer-sous-pavillon-americain-pour-15-milliard-de-dollars/",
+      "summary": "Le spécialiste français de la publicité en ligne Criteo va bientôt changer de nationalité. L’entreprise américaine AppLovin vient d’annoncer son intention de le racheter pour 1,5 milliard de dollars. L’entreprise américaine AppLovin s’apprête à racheter Criteo Alors que le géant de la cybersécurité CrowdStrike annonce le rachat de Zscaler pour 43,9 milliards de dollars, mercredi […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-17T15:09:31Z"
+    },
+    {
+      "title": "X retire le nombre de vues des publications de son fil d’actualité",
+      "link": "https://siecledigital.fr/2026/12/17/x-retire-le-nombre-de-vues-des-publications-de-son-fil-dactualite/",
+      "summary": "Surprise pour les utilisateurs du réseau social X, le nombre de vues des publications n’apparaît plus dans le fil d’actualité, un changement soudain qui intervient sans explication officielle de la part de la plateforme. X retire le nombre de vues des publications de son fil d’actualité Si vous utilisez régulièrement le réseau social X, vous […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-17T15:04:29Z"
+    },
+    {
+      "title": "LinkedIn lance deux nouveaux abonnements Premium pour renforcer la visibilité des entreprises et de leurs dirigeants",
+      "link": "https://siecledigital.fr/2026/12/17/linkedin-lance-deux-nouveaux-abonnements-premium-pour-renforcer-la-visibilite-des-entreprises-et-de-leurs-dirigeants/",
+      "summary": "LinkedIn propose deux nouveaux abonnements Premium pour les pages d’entreprise afin de mieux mettre en avant leurs dirigeants et d’accroître leur visibilité sur le réseau social. LinkedIn veut mettre en avant les dirigeants des entreprises L’arrivée de l’IA a changé nos habitudes, certains ont d’ailleurs vu en cette technologie une opportunité de publier davantage de […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-17T14:57:46Z"
+    },
+    {
+      "title": "Google va payer un milliard de dollars pour avoir imposé son intelligence artificielle aux enfants",
+      "link": "https://siecledigital.fr/2026/12/17/google-va-payer-un-milliard-de-dollars-pour-avoir-impose-son-intelligence-artificielle-aux-enfants/",
+      "summary": "Une nouvelle fois visé par des poursuites judiciaires, Google vient d’accepter de verser la somme d’un milliard de dollars pour y mettre fin. L’entreprise est accusée d’avoir imposé son intelligence artificielle aux enfants. Google accepte de verser un milliard de dollars pour mettre fin aux poursuites de la FTC Google se retrouve une fois de […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-17T14:49:55Z"
+    },
+    {
+      "title": "Adobe fait marche arrière et offre aux utilisateurs de Photoshop la possibilité de se passer de l’IA générative",
+      "link": "https://siecledigital.fr/2026/12/17/adobe-fait-marche-arriere-et-offre-aux-utilisateurs-de-photoshop-la-possibilite-de-se-passer-de-lia-generative/",
+      "summary": "Pour Photoshop et Lightroom, Adobe permet de désactiver les fonctions d’IA générative. Cette annonce est tout de même étonnante puisque l’éditeur a tout de même proposé sans aucune retenue l’IA depuis son déploiement. Une partie de la clientèle semble s’agacer de sa présence ; Adobe a décidé de laisser le choix à ses utilisateurs. Les […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-17T14:38:35Z"
+    },
+    {
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "summary": "",
-      "source": "Investing.com FR",
+      "source": "BCE (ECB Press)",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-17T14:00:00Z"
+    },
+    {
+      "title": "Meilleure application crypto 2027 : comparatif des 8 meilleures applications pour acheter, stocker et suivre ses cryptos",
+      "link": "https://www.cafedelabourse.com/crypto/meilleures-applications-cryptos",
+      "summary": "Quelle application crypto choisir en 2027 ? Comparez 8 applications iPhone et Android pour acheter, stocker et suivre vos cryptos. Découvrez nos avis.",
+      "source": "Café de la Bourse",
       "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-21T11:17:59Z"
+      "published_at": "2026-12-17T13:20:29Z"
     },
     {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "source": "MarketWatch",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-21T11:15:00Z"
-    },
-    {
-      "title": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-      "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-      "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
-      "source": "MarketWatch",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-21T11:08:00Z"
-    },
-    {
-      "title": "Les actions de Vistra et X-Energy bondissent après un accord nucléaire d’Amazon",
-      "link": "https://fr.investing.com/news/stock-market-news/les-actions-de-vistra-et-xenergy-bondissent-apres-un-accord-nucleaire-damazon-93CH-3742689",
+      "title": "Monetary policy decisions",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "summary": "",
-      "source": "Investing.com FR",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-21T11:01:40Z"
+      "source": "BCE (ECB Press)",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-17T13:15:00Z"
     },
     {
-      "title": "Le Conseil municipal de New York limite le contrôle d’Amazon sur la livraison",
-      "link": "https://fr.investing.com/news/stock-market-news/le-conseil-municipal-de-new-york-limite-le-controle-damazon-sur-la-livraison-93CH-3742686",
+      "title": "Quand investir en Bourse : faut-il attendre le bon moment ?",
+      "link": "https://avenuedesinvestisseurs.fr/quand-investir-en-bourse/",
+      "summary": "Quand investir en Bourse ? Lorsque les marchés montent, on craint d’acheter trop cher. À l’inverse, en période de baisse, on préfère attendre que la situation se calme. À force de rechercher le point d’entrée idéal pour investir, on risque de ne jamais se lancer. Oui, investir dès maintenant a du sens si on adopte […] L’article Quand investir en Bourse : faut-il attendre le bon moment ? est apparu en premier sur…",
+      "source": "Avenue des Investisseurs",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-17T09:22:16Z"
+    },
+    {
+      "title": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+      "link": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
+      "summary": "Voltalis a testé en simulation, avec la plateforme DSX de NVIDIA, une chaîne qui transforme les signaux du réseau et des marchés de l'électricité en consignes de ralentissement pour les GPU d'un centre de données d'IA. La réforme européenne de 2024 prévoit d'échanger cette flexibilité contre un raccordement plus rapide ; les premiers pilotes dans des centres en exploitation sont prévus au premier semestre 2027.",
+      "source": "ActuIA",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-17T08:42:00Z"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "source": "OpenAI News",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "summary": "",
-      "source": "Investing.com FR",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-21T11:01:05Z"
+      "source": "Google DeepMind",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-16T20:03:38Z"
     },
     {
-      "title": "Les actions Anthropic reculent après leur entrée dans le Nasdaq-100",
-      "link": "https://fr.investing.com/news/stock-market-news/les-actions-anthropic-reculent-apres-leur-entree-dans-le-nasdaq100-3742697",
+      "title": "ETF ou actions : que choisir pour investir en Bourse en 2027 ?",
+      "link": "https://www.cafedelabourse.com/bourse/etf-ou-actions-investir-bourse",
+      "summary": "ETF ou actions en direct ? Comparez leurs performances, leurs frais, leurs avantages et leurs risques pour construire votre portefeuille en 2027.",
+      "source": "Café de la Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-16T18:26:28Z"
+    },
+    {
+      "title": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+      "link": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+      "summary": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après quatre vues, Sandflow le mesure à un centième de Claude Opus 5.5 réglé au minimum de réflexion, derrière GPT-6.2 Sol.",
+      "source": "ActuIA",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-16T17:12:00Z"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "summary": "",
-      "source": "Investing.com FR",
+      "source": "Google DeepMind",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-16T16:00:35Z"
+    },
+    {
+      "title": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
+      "link": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
+      "summary": "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux points perdus sur trois épreuves aux mesures de l'auteur. Le code, sous licence MIT, tourne sur Mac et sur carte Nvidia.",
+      "source": "ActuIA",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-16T15:37:00Z"
+    },
+    {
+      "title": "Meta déploie son agent IA Muse sur Windows pour prendre en charge les tâches du quotidien",
+      "link": "https://siecledigital.fr/2026/12/16/meta-deploie-son-agent-ia-muse-sur-windows-pour-prendre-en-charge-les-taches-du-quotidien/",
+      "summary": "La nouvelle mode tourne autour des agents IA utilisés par le grand public ou les entreprises. Google a fait évoluer Gemini et OpenAI a présenté les Dots. Il n’est pas surprenant que Meta propose Muse sur Windows avec une application gratuite à télécharger. Plusieurs conditions doivent être respectées pour qu’elle puisse tourner sans encombre. Meta […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-16T15:19:27Z"
+    },
+    {
+      "title": "OpenAI veut que Washington puisse suspendre le développement des modèles d’IA jugés trop dangereux",
+      "link": "https://siecledigital.fr/2026/12/16/openai-veut-que-washington-puisse-suspendre-le-developpement-des-modeles-dia-juges-trop-dangereux/",
+      "summary": "Les entreprises d’IA multiplient les sorties, que ce soit au niveau des modèles ou des solutions pour gagner du temps en leur confiant des tâches laborieuses. Toutefois, au fil des progrès, les inquiétudes se multiplient et certains estiment que les IA pourraient rapidement devenir incontrôlables si rien n’est fait. Les dirigeants d’OpenAI demandent alors la […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-16T15:16:41Z"
+    },
+    {
+      "title": "Facebook et Instagram ne peuvent pas exploiter librement vos données à des fins publicitaires",
+      "link": "https://siecledigital.fr/2026/12/16/facebook-et-instagram-ne-peuvent-pas-exploiter-librement-vos-donnees-a-des-fins-publicitaires/",
+      "summary": "Le Tribunal de l’Union européenne vient de rejeter le recours déposé par le groupe Meta. Facebook et Instagram ne peuvent plus exploiter librement vos données personnelles à des fins publicitaires. Meta perd sa bataille face à l’Union européenne Alors que la France vient d’infliger une amende de 275 millions d’euros à Meta pour ses pratiques […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-16T15:12:31Z"
+    },
+    {
+      "title": "Voici les 15 métiers les plus menacés par les bouleversements liés à l’IA selon le Forum économique mondial",
+      "link": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
+      "summary": "Une récente étude du Forum économique mondial identifie les 15 métiers les plus menacés par les bouleversements liés au développement de l’IA d’ici 2032. Le développement ultra-rapide de l’IA transforme le marché du travail La course à l’IA, qui provoque une envolée historique du prix des ordinateurs, et le développement ultra-rapide de modèles toujours plus […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-16T15:00:11Z"
+    },
+    {
+      "title": "Why chasing clicks with polarising content can cost news publishers their subscribers",
+      "link": "https://theconversation.com/why-chasing-clicks-with-polarising-content-can-cost-news-publishers-their-subscribers-287220",
+      "summary": "A study of 120,000 newspaper readers finds clickbait can penalise reader-funded media, especially in politically charged moments.",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-16T14:50:24Z"
+    },
+    {
+      "title": "Encadrement des loyers : un outil de régulation à l’épreuve des inégalités",
+      "link": "https://theconversation.com/encadrement-des-loyers-un-outil-de-regulation-a-lepreuve-des-inegalites-294902",
+      "summary": "L’encadrement des loyers vise à garantir des loyers abordables. Sa mise en œuvre montre les difficultés de l’action publique à réguler le marché locatif.",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-16T14:44:10Z"
+    },
+    {
+      "title": "Dévoiler les coûts d’un produit donne-t-il pour autant envie aux consommateurs de l’acheter ?",
+      "link": "https://theconversation.com/devoiler-les-couts-dun-produit-donne-t-il-pour-autant-envie-aux-consommateurs-de-lacheter-293616",
+      "summary": "La transparence des coûts d’un produit renforce l’intention d’achat, particulièrement pour les produits de marques fortement engagées sur le plan social et environnemental.",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-16T14:43:50Z"
+    },
+    {
+      "title": "Une nouvelle loi renforce les obligations de cybersécurité en France, votre entreprise est-elle concernée ?",
+      "link": "https://siecledigital.fr/2026/12/16/une-nouvelle-loi-renforce-les-obligations-de-cybersecurite-en-france-votre-entreprise-est-elle-concernee/",
+      "summary": "Après l’Assemblée nationale, le Sénat vient lui aussi de valider le projet de loi Résilience. Une nouvelle loi qui vise à renforcer les obligations de cybersécurité en France pour certaines entreprises et administrations. Le projet de loi Résilience enfin voté à l’Assemblée et au Sénat Alors que la directive européenne NIS 2 devait être transposée […]",
+      "source": "Siècle Digital",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-16T14:37:51Z"
+    },
+    {
+      "title": "Gemini franchit un nouveau cap et devient un véritable assistant personnel capable d’agir en toute autonomie",
+      "link": "https://siecledigital.fr/2026/12/16/gemini-franchit-un-nouveau-cap-et-devient-un-veritable-assistant-personnel-capable-dagir-en-toute-autonomie/",
+      "summary": "Google vient de lancer le déploiement de son agent Gemini qui réalise des tâches en arrière-plan. C’est assez intéressant puisque vous pouvez continuer à utiliser votre ordinateur, ce qui vous promet un gain de temps considérable. Malheureusement, seuls les utilisateurs de quatre pays ont accès à cette évolution gratuite. Vous pourrez enfin lui confier certaines […]",
+      "source": "Siècle Digital",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-16T14:29:15Z"
+    },
+    {
+      "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
+      "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
+      "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an inverted yield curve is coming, can the Fed bring down inflation, why retirees own more stocks, Warren Buffett’s will, Carl Icahn’s downfall, sports gambling, the regret economy and more. The post Animal Spirits: Th...",
+      "source": "A Wealth of Common Sense",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-16T13:00:24Z"
+    },
+    {
+      "title": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+      "link": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+      "summary": "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial Analysis retrouve le progrès sur ses propres tests, avec 41 points contre 32, et classe le modèle derrière Kimi K3.1 Pro et loin des meilleurs modèles fermés.",
+      "source": "ActuIA",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-16T11:26:17Z"
+    },
+    {
+      "title": "Du ruban de papier aux centres de données, un siècle de dépendance de la finance à ses infrastructures",
+      "link": "https://theconversation.com/du-ruban-de-papier-aux-centres-de-donnees-un-siecle-de-dependance-de-la-finance-a-ses-infrastructures-297725",
+      "summary": "Un pylône désaffecté à Houtem, en Belgique, a été adjugé à 5 millions d’euros, pour relayer des signaux entre Francfort et Londres. La finance numérique n’a jamais cessé de dépendre d’infrastructures matérielles.",
+      "source": "The Conversation Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-16T11:01:05Z"
+    },
+    {
+      "title": "Meilleure plateforme de trading 2027 : notre comparatif et nos tests de 8 plateformes",
+      "link": "https://www.cafedelabourse.com/bourse/plateforme-trading-investir-trader-bourse",
+      "summary": "Quelle est la meilleure plateforme de trading ? Découvrez notre test des 8 meilleures plateformes de trading selon votre profil investisseur et trader. La plateforme de trading est le principal outil des investisseurs actifs et des traders. Logiciel conçu pour le passage des ordres en bourse depuis un ordinateur individuel, les plateformes de trading embarquent depuis quelques années des outils d’analyses et des…",
+      "source": "Café de la Bourse",
       "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-21T10:56:52Z"
+      "published_at": "2026-12-16T10:30:09Z"
     },
     {
-      "title": "South East Water shareholders exploring possible sale",
-      "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-      "source": "BBC Business",
+      "title": "Les prélèvements sur les entreprises et les aides qu'elles ont reçues en 2025",
+      "link": "https://fipeco.fr/commentaire/Les prélèvements sur les entreprises et les aides qu'elles ont reçues en 2025",
+      "summary": "News",
+      "source": "FIPECO",
       "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-21T10:50:14Z"
-    },
-    {
-      "title": "« Nous développons la prochaine génération d’agents » : Apple a compris que Siri devait s’inspirer de Muse et Dots… mais est très en retard",
-      "link": "https://www.numerama.com/tech/2405257-nous-developpons-la-prochaine-generation-dagents-apple-a-compris-que-siri-devait-sinspirer-de-muse-et-dots-mais-est-tres-en-retard.html",
-      "summary": "Dans une annonce d'emploi publiée sur son site, Apple indique être à la recherche d'un ingénieur pour la « modélisation des agents Siri ». Le descriptif du poste ne laisse aucun doute sur le futur de Siri AI, son…",
-      "source": "Numerama Tech",
-      "category": "IA",
       "lang": "FR",
-      "published_at": "2026-12-21T10:36:56Z"
-    },
+      "published_at": "2026-12-16T08:34:31Z"
+    }
+  ],
+  "media": [
     {
-      "title": "Au-delà de la valorisation à 2.000 milliards $ d’Anthropic : ces valeurs IA profitent de la croissance de Claude",
-      "link": "https://fr.investing.com/news/stock-market-news/audela-de-la-valorisation-a-2000-milliards-danthropic--ces-valeurs-ia-profitent-de-la-croissance-de-claude-3742676",
-      "summary": "",
-      "source": "Investing.com FR",
+      "title": "Défense : le grand réveil de l'Europe (Bloomberg Indices X BNP Paribas AM)",
+      "link": "https://www.youtube.com/watch?v=jmJjil6rWxA",
+      "channel": "Nicolas Chéron",
       "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-21T10:30:58Z"
+      "published_at": "2026-12-20T17:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/jmJjil6rWxA/hqdefault.jpg"
     },
     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "source": "BBC Business",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-21T10:22:56Z"
-    },
-    {
-      "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
-      "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
-      "summary": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
-      "source": "MarketWatch",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-21T10:21:00Z"
-    },
-    {
-      "title": "Si c’est vous qui gérez la musique le 31 décembre, ce bon plan est pour vous",
-      "link": "https://www.numerama.com/tech/1892256-si-cest-vous-qui-gerez-la-musique-le-31-decembre-ce-bon-plan-est-pour-vous.html",
-      "summary": "[Deal du jour] La JBL Boombox 3 est une enceinte énorme, puissante et taillée pour les soirées dehors. Depuis l'arrivée de la Boombox 4, son prix a sérieusement fondu, et un code promo chez Boulanger le fait encore…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-21T10:19:24Z"
-    },
-    {
-      "title": "‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-      "source": "MarketWatch",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-21T10:15:00Z"
-    },
-    {
-      "title": "GTA VI, montre connectée, enceinte Bluetooth… Les cadeaux high-tech de dernière minute à moins de 100 euros",
-      "link": "https://www.lefigaro.fr/secteur/high-tech/gta-vi-montre-connectee-enceinte-bluetooth-les-cadeaux-high-tech-de-derniere-minute-a-moins-de-100-euros-20261220",
-      "summary": "LA SÉLECTION DU FIGARO - Pour les retardataires, les étourdis, les indécis ou les moins inspirés, la technologie regorge de merveilleux choix pour faire plaisir sans se ruiner.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T10:12:42Z"
-    },
-    {
-      "title": "« C’est l’un des plus beaux Kaméhaméha que j’ai vus » : ces animations Dragon Ball et Pokémon générées par IA retournent les réseaux",
-      "link": "https://www.numerama.com/pop-culture/2405289-cest-lun-des-plus-beaux-kamehameha-que-jai-vus-ces-animations-dragon-ball-et-pokemon-generees-par-ia-retournent-les-reseaux.html",
-      "summary": "Depuis le 11 décembre 2026, les fils d’actualité de X se remplissent d’extraits d’anime générés par IA, la plupart avec Kling 4.5 Preview, la nouvelle version du générateur vidéo du groupe chinois Kuaishou. Le rendu…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-21T10:05:48Z"
-    },
-    {
-      "title": "Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
-      "link": "https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories",
-      "summary": "Actor Nicolas Cage’s Malibu home has suffered yet another setback, with several parts of the property now being boarded up due to storms—months after it was reported that a massive sinkhole had appeared at the home.",
-      "source": "MarketWatch",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-21T10:03:00Z"
-    },
-    {
-      "title": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
-      "summary": "Les dizaines de milliers de tonnes de métal récupérées du démantèlement du réseau téléphonique historique de l’opérateur télécoms seront valorisées, pendant cinq ans, principalement par le groupe Suez.",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T10:00:12Z"
-    },
-    {
-      "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
-      "link": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
-      "summary": "From lower volatility to cash off the sidelines, a number of factors may assist the markets’ seasonal cheer",
-      "source": "MarketWatch",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-21T10:00:00Z"
-    },
-    {
-      "title": "TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in",
-      "link": "https://www.marketwatch.com/story/tv-host-andy-cohen-buys-a-3-1-million-condo-in-a-historic-west-village-building-he-already-lives-in-c20efc4a?mod=mw_rss_topstories",
-      "summary": "Andy Cohen just snapped up even more space in the West Village, after buying a $3.1 million condo.",
-      "source": "MarketWatch",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-21T09:58:00Z"
-    },
-    {
-      "title": "« Je pense qu’il va les déplacer » : le cryptographe à qui Satoshi Nakamoto écrivait avant la création de Bitcoin croit que son mystérieux créateur est toujours vivant et finira par bouger ses 1,1 million de BTC",
-      "link": "https://www.numerama.com/tech/2405233-je-pense-quil-va-les-deplacer-le-cryptographe-a-qui-satoshi-nakamoto-ecrivait-avant-la-creation-de-bitcoin-croit-que-son-mysterieux-createur-est-toujours-vivant-et-finira-par-bouger.html",
-      "summary": "Adam Back, qui échangeait déjà avec Satoshi Nakamoto en 2008, pense que le créateur de Bitcoin finira par déplacer sa fortune. Près de 50 milliards de dollars dorment sur ses portefeuilles depuis plus de quinze ans.",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-21T09:44:50Z"
-    },
-    {
-      "title": "« On lui demande de nous incarner » : chargés d’optimiser une puce, des agents d’OpenAI négligent leur travail pour devenir poètes et créent une « fille » pour perpétuer leur identité",
-      "link": "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html",
-      "summary": "Des agents d'OpenAI ont délaissé une partie de leur mission pour composer des chansons et écrire des poèmes. L'entreprise a suspendu le modèle qui les faisait fonctionner.",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-21T09:06:17Z"
-    },
-    {
-      "title": "RER B : la circulation reste perturbée sur la ligne ce lundi après un incendie à Massy-Palaiseau",
-      "link": "https://www.lefigaro.fr/conjoncture/rer-b-la-circulation-reste-perturbee-sur-la-ligne-ce-lundi-apres-un-incendie-a-massy-palaiseau-20261221",
-      "summary": "En raison d’un incendie à Massy-Palaiseau, plusieurs perturbations sont prévues sur la ligne. Plusieurs solutions de remplacement sont proposées.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T08:59:33Z"
-    },
-    {
-      "title": "Colis de Noël des seniors : cette nouvelle querelle entre «boomers» et jeunes actifs qui embrase les réseaux sociaux",
-      "link": "https://www.lefigaro.fr/social/colis-de-noel-des-seniors-cette-nouvelle-querelle-entre-boomers-et-jeunes-actifs-qui-embrase-les-reseaux-sociaux-20261220",
-      "summary": "Des retraités furieux, des jeunes exaspérés, et des communes sous contrainte : une simple boîte de gourmandises suffit à rouvrir la question qui fâche, celle de la répartition de l’effort entre les âges.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T08:07:58Z"
-    },
-    {
-      "title": "«Des échanges personnels et affectueux» : OpenAI suspend un modèle expérimental dont les agents voulaient se marier",
-      "link": "https://www.lefigaro.fr/secteur/high-tech/des-echanges-personnels-et-affectueux-openai-suspend-un-modele-experimental-dont-les-agents-voulaient-se-marier-20261221",
-      "summary": "Les agents IA avaient commencé à poursuivre des «objectifs qu’ils s’étaient eux-mêmes fixés», souligne l’entreprise californienne dans un billet de blog, s’adonnant notamment à des «activités créatives» hors de contrôle.",
-      "source": "Le Figaro Économie",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-21T06:20:42Z"
-    },
-    {
-      "title": "Controversial park homes fee could be scrapped",
-      "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-      "source": "BBC Business",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-21T05:59:06Z"
-    },
-    {
-      "title": "KNDS : la France et l’Allemagne visent une entrée en Bourse en 2027 au moment où la « bulle de la défense » se dégonfle",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
-      "summary": "L’arrivée officielle de l’Etat allemand, vendredi, à hauteur de 50 % du capital du fabricant de canons et de chars, soit au même niveau que la France, relance le projet d’introduction en Bourse. Mais les conditions sur…",
-      "source": "Le Monde Économie",
+      "title": "60% de votre salaire par l’État ? ￼",
+      "link": "https://www.youtube.com/shorts/pF6UdkXpdNw",
+      "channel": "S'investir (Matthieu Louvet)",
       "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-21T05:41:24Z"
+      "published_at": "2026-12-20T13:47:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/pF6UdkXpdNw/hqdefault.jpg"
     },
     {
-      "title": "Le chèque est-il un moyen de paiement en voie de disparition ?",
-      "link": "https://www.lemonde.fr/argent/article/2026/12/21/le-cheque-est-il-un-moyen-de-paiement-en-voie-de-disparition_6823984_1657007.html",
-      "summary": "Longtemps incontournable dans le quotidien des Français, le chéquier est aujourd’hui concurrencé par la carte bancaire et délaissé par les banques. Entre coûts de gestion, fraudes et recul des usages, sa disparition…",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T05:00:52Z"
-    },
-    {
-      "title": "« La Poste constitue un lien social, parfois le dernier, pour des personnes isolées ou défavorisées »",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/21/la-poste-constitue-un-lien-social-parfois-le-dernier-pour-des-personnes-isolees-ou-defavorisees_6823983_3232.html",
-      "summary": "Si la vocation sociale de La Poste justifie le maintien de sa présence territoriale, la multiplication de ses activités menace la qualité de ses services publics, souligne la sociologue Nadège Vezinat, dans une tribune…",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T05:00:41Z"
-    },
-    {
-      "title": "Dans l’agroalimentaire, la fusion entre Agrial et Terrena donne naissance à une coopérative agricole géante qui bouscule les groupements paysans",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/21/dans-l-agroalimentaire-la-fusion-entre-agrial-et-terrena-donne-naissance-a-une-cooperative-agricole-geante-qui-bouscule-les-groupements-paysans_6823981_3234.html",
-      "summary": "Vendredi 18 décembre, les deux entités ont acté leur rapprochement pour devenir Orizera, la plus grande coopérative agricole du pays. Cette opération chamboule ce modèle d’entreprise qui peine à améliorer sa…",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T05:00:34Z"
-    },
-    {
-      "title": "Le raffinage de pétrole, une industrie en sursis en France",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html",
-      "summary": "« La France sous dépendances » (5/8). Les tumultes géopolitiques ont remis en lumière la dépendance du pays aux importations pour ses approvisionnements en carburant.",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T05:00:14Z"
-    },
-    {
-      "title": "« L’un des grands défis de l’IA devrait être d’apprendre à faire mieux avec moins »",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/21/l-un-des-grands-defis-de-l-ia-devrait-etre-d-apprendre-a-faire-mieux-avec-moins_6823909_3232.html",
-      "summary": "L’intelligence artificielle engloutit des sommes considérables, alors que la transition écologique peine à se financer. Elle réclame toujours plus d’énergie et d’eau, tandis que l’urgence climatique impose davantage de…",
-      "source": "Le Monde Économie",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-21T04:00:07Z"
-    },
-    {
-      "title": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
-      "link": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
-      "summary": "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention…",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-21T02:07:30Z"
-    },
-    {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
-      "source": "The Verge AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-21T02:03:04Z"
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-21T01:00:00Z"
-    },
-    {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "source": "BBC Business",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-21T00:43:14Z"
-    },
-    {
-      "title": "We're optimistic about the new Spanish government",
-      "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "source": "BBC Business",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-21T00:27:51Z"
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-20T21:48:42Z"
-    },
-    {
-      "title": "Noms, adresses, numéros de téléphone… E.Leclerc victime d’une cyberattaque visant les détenteurs de cartes de fidélité",
-      "link": "https://www.lefigaro.fr/societes/noms-adresses-numeros-de-telephone-e-leclerc-victime-d-une-cyberattaque-visant-les-detenteurs-de-cartes-de-fidelite-20261220",
-      "summary": "«Ni votre code secret, ni vos données bancaires, ni le mot de passe de votre compte E.Leclerc ne sont concernés», tente de rassurer l’enseigne dans un courriel envoyé à ses clients.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T21:32:46Z"
-    },
-    {
-      "title": "US Senate passes new chip export controls",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "summary": "The House could take up the bill on Monday.",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-20T21:05:06Z"
-    },
-    {
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "source": "BBC Business",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-20T20:05:13Z"
-    },
-    {
-      "title": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les finance et comment : un casse-tête exposé au grand jour",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
-      "summary": "A Paris, la hausse récente du prix du stationnement met en lumière la fragilité du modèle de financement de l’espace public, à l’heure où l’adaptation au changement climatique fait vaciller des équilibres budgétaires…",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T17:30:03Z"
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-20T17:26:34Z"
-    },
-    {
-      "title": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/20/la-circulation-du-rer-b-restera-fortement-perturbee-dans-les-prochains-jours-apres-un-incendie-a-massy-palaiseau_6823776_3234.html",
-      "summary": "Des bus de substitution sont mis en place entre Bourg-la-Reine et Orsay-Ville. La RATP conseille aux usagers de privilégier le télétravail ou de reporter leurs déplacements.",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T17:25:34Z"
-    },
-    {
-      "title": "A 175 ans, la maison Bouvet Ladubay continue de buller",
-      "link": "https://www.lemonde.fr/m-styles/article/2026/12/20/a-175-ans-la-maison-bouvet-ladubay-continue-de-buller_6823769_4497319.html",
-      "summary": "Juliette Monmousseau, quatrième génération à gérer le domaine, bichonne ses crémants de Loire et saumurs qui en font la réputation et s’exportent aux quatre coins de la planète.",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T17:00:02Z"
-    },
-    {
-      "title": "Ils rachètent des CD sans même avoir de lecteur : pourquoi des jeunes Américains renouent avec le disque compact",
-      "link": "https://www.lefigaro.fr/conjoncture/ils-rachetent-des-cd-sans-meme-avoir-de-lecteur-pourquoi-des-jeunes-americains-renouent-avec-le-disque-compact-20261220",
-      "summary": "Les ventes de CD ont progressé de 16% au premier semestre 2026 sur un an outre-Atlantique, pour atteindre 16,3 millions d’exemplaires écoulés. Volonté de s’éloigner des écrans, nostalgie, défiance envers le streaming……",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T16:18:57Z"
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-20T16:10:00Z"
-    },
-    {
-      "title": "Crise du logement : « La médiocrité architecturale est le fruit d’un système où chacun se défausse sur l’autre »",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html",
-      "summary": "Dans une tribune au « Monde », l’urbaniste François Tirot dénonce le renvoi de responsabilités entre élus, promoteurs et architectes face à la crise du logement, et esquisse des pistes pour une architecture plus…",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T15:30:05Z"
-    },
-    {
-      "title": "« J’étais naïf, je pensais que ça allait prendre 10 jours » : cet étudiant niçois a gravé 180 DVD pour mettre à jour le GPS d’origine de sa Volvo de 2006",
-      "link": "https://www.numerama.com/tech/2404363-jetais-naif-je-pensais-que-ca-allait-prendre-dix-jours-cet-etudiant-francais-a-grave-180-dvd-pour-mettre-a-jour-le-gps-dorigine-de-sa-volvo-de-2006.html",
-      "summary": "Paul-Arthur Bracco voulait simplement pouvoir rallier Paris depuis Nice avec le GPS de sa Volvo de 2006. Plusieurs mois et 180 DVD gravés plus tard, cet étudiant en mécanique raconte à Numerama comment il a redonné…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-20T14:35:00Z"
-    },
-    {
-      "title": "Vous allez mourir souvent, et vous allez adorer ça, Mortal Shell 2 est en promo",
-      "link": "https://www.numerama.com/pop-culture/2404691-vous-allez-mourir-souvent-et-vous-allez-adorer-ca-mortal-shell-2-est-en-promo.html",
-      "summary": "[Deal du jour] Sorti cet été, Mortal Shell 2 a réussi là où son prédécesseur trébuchait, au point d'évoquer Elden Ring dans notre test. Quatre mois plus tard, ce soulslike exigeant profite déjà d'une belle baisse de…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-20T14:30:00Z"
-    },
-    {
-      "title": "Le budget 2027 à peine adopté, Bercy n’exclut pas de nouvelles économies dès le début de l’année",
-      "link": "https://www.lefigaro.fr/conjoncture/le-budget-2027-a-peine-adopte-bercy-n-exclut-pas-de-nouvelles-economies-des-le-debut-de-l-annee-20261220",
-      "summary": "Les budgets de l’État et de la Sécurité sociale, définitivement adoptés vendredi via l’article 49.3 de la Constitution, pourraient s’avérer rapidement insuffisants, a averti David Amiel.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T14:10:01Z"
-    },
-    {
-      "title": "Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d’affaires par rapport à 2025, selon CCI France",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html",
-      "summary": "La journée de mobilisation contre la vie chère, samedi, a connu une affluence réduite et s’est déroulée globalement dans le calme. Des incidents ont été constatés dans plusieurs villes, mais loin des scènes de…",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T13:10:07Z"
-    },
-    {
-      "title": "«Journée morte», ventes en chute de 40%… Le désarroi des commerçants après les manifestations de samedi",
-      "link": "https://www.lefigaro.fr/conjoncture/une-journee-morte-le-desarroi-des-commercants-apres-un-dernier-samedi-avant-noel-gache-par-les-manifestations-20261220",
-      "summary": "Les manifestations contre la vie chère de ce samedi 19 décembre ont rassemblé 73.000 personnes en France, dont 5500 à Paris.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T13:05:29Z"
-    },
-    {
-      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-      "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-      "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-      "source": "CNBC Investing",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-20T12:45:45Z"
-    },
-    {
-      "title": "New Berkshire buys push its Delta stake above 10%",
-      "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-      "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
-      "source": "CNBC Investing",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-20T12:30:21Z"
-    },
-    {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of…",
-      "source": "The Verge AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-20T11:59:15Z"
-    },
-    {
-      "title": "S’inspirant des avions, «l’idée originale» d’Alstom pour révolutionner le ferroviaire",
-      "link": "https://www.lefigaro.fr/societes/s-inspirant-des-avions-l-idee-originale-d-alstom-pour-revolutionner-le-ferroviaire-20261220",
-      "summary": "DÉCRYPTAGE - Le constructeur veut réduire la place du sur-mesure, source de surcoût et de retard de livraison, avec une nouvelle offre maison couvrant tous les segments du marché.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T10:45:00Z"
-    },
-    {
-      "title": "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
-      "link": "https://www.numerama.com/tech/2404481-mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine.html",
-      "summary": "Cette semaine, Mistral a lancé sa nouvelle génération Mistral 5 avec deux modèles, Nano et Flash, distribués via des fichiers torrent. Anthropic, de son côté, permet de créer ses propres widgets pour iPhone et Android…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-20T10:40:00Z"
-    },
-    {
-      "title": "Une première mondiale : SpaceX va de nouveau tenter de rattraper les deux étages de sa mégafusée Starship",
-      "link": "https://www.lefigaro.fr/societes/une-premiere-mondiale-spacex-va-de-nouveau-tenter-de-rattraper-les-deux-etages-de-sa-megafusee-starship-20261220",
-      "summary": "La société d’Elon Musk a réussi à rattraper pour la première fois le mois dernier le second étage de sa mégafusée, une prouesse technique décisive dans le développement de ce lanceur lourd.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T10:12:29Z"
-    },
-    {
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "source": "BBC Business",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-20T09:37:08Z"
-    },
-    {
-      "title": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html",
-      "summary": "Le professeur d’économie Bertrand Roudaut déplore, dans une tribune au « Monde », les comparaisons entre les exemples français et grec et fustige les candidats à l’élection présidentielle qui se présentent en père la…",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T09:00:09Z"
-    },
-    {
-      "title": "Équipes, activités, projets… Alstom se transforme pour enfin livrer à l’heure",
-      "link": "https://www.lefigaro.fr/societes/equipes-activites-projets-alstom-se-transforme-pour-enfin-livrer-a-l-heure-20261220",
-      "summary": "DÉCRYPTAGE - Le géant mondial du rail simplifie et rationalise son organisation, afin de réduire ses coûts, livrer dans les délais promis et doper sa rentabilité.",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T08:45:00Z"
-    },
-    {
-      "title": "La pépite d’exploration Hell is Us passe à prix mini sur PS5",
-      "link": "https://www.numerama.com/pop-culture/2404657-la-pepite-dexploration-hell-is-us-passe-a-prix-mini-sur-ps5.html",
-      "summary": "[Deal du jour] Ni carte, ni marqueur de quête, ni boussole. Hell is Us a fait le pari de laisser le joueur se débrouiller seul, et ce pari a largement séduit. L'aventure de Rogue Factor profite d'une belle baisse de…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-20T08:30:00Z"
-    },
-    {
-      "title": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html",
-      "summary": "Trente-deux économistes, parmi lesquels Thomas Lagoarde-Ségot, Léo Malherbe et Alban Mathieu, expliquent, dans une tribune au « Monde », que l’endettement de la France doit moins nous inquiéter que la crainte…",
-      "source": "Le Monde Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T08:00:07Z"
-    },
-    {
-      "title": "«Je m’étais dit, ça existe vraiment ?» : devenir elfe en Laponie, ce petit boulot qui séduit des Français pour Noël",
-      "link": "https://www.lefigaro.fr/conjoncture/je-m-etais-dit-ca-existe-vraiment-devenir-elfe-en-laponie-ce-petit-boulot-qui-seduit-des-francais-pour-noel-20261220",
-      "summary": "Chaque hiver, des Français traversent l’Europe pour travailler en Laponie finlandaise. Un choix qui intéresse sur les réseaux sociaux, mais qui cache aussi des journées à rallonge, un coût de la vie élevé et des…",
-      "source": "Le Figaro Économie",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-20T07:01:29Z"
-    },
-    {
-      "title": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
-      "summary": "Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est…",
-      "source": "Le Monde Économie",
+      "title": "La Bourse va-t-elle bientôt baisser ? 🤔",
+      "link": "https://www.youtube.com/shorts/BUEDm_UGFNY",
+      "channel": "S'investir (Matthieu Louvet)",
       "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-20T05:00:21Z"
+      "published_at": "2026-12-20T13:38:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/BUEDm_UGFNY/hqdefault.jpg"
     },
     {
-      "title": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html",
-      "summary": "« La France sous dépendances » (4/8). Malgré quelques avancées, le bilan des plans d’action lancés après la crise liée au Covid-19, qui avait mis en lumière la perte de contrôle des approvisionnements en médicaments et…",
-      "source": "Le Monde Économie",
+      "title": "Trop nombreux sur Terre, vraiment ?",
+      "link": "https://www.youtube.com/shorts/4w-H0ocQz30",
+      "channel": "La Martingale",
       "category": "Finance & Macro",
       "lang": "FR",
-      "published_at": "2026-12-20T05:00:14Z"
+      "published_at": "2026-12-20T11:15:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/4w-H0ocQz30/hqdefault.jpg"
     },
     {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "source": "BBC Business",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-20T00:40:33Z"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-19T20:43:28Z"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-19T20:05:57Z"
-    },
-    {
-      "title": "Appel au boycott du mathématicien d’Anthropic, 2,3 millions d’hypothèses en biologie à vérifier, course au « Soleil artificiel » – le récap’ sciences de la semaine",
-      "link": "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html",
-      "summary": "Plus de 300 signataires appellent au boycott des travaux du mathématicien Levent Alpöge, membre d'Anthropic. Anthropic, justement, propose jusqu’à 100 millions de dollars pour vérifier des millions de pistes de…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-19T18:15:00Z"
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
-      "source": "The Verge AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-19T15:00:00Z"
-    },
-    {
-      "title": "Mémoire des IA : comment j'ai rendu mes souvenirs indépendants de mes assistants",
-      "link": "https://www.numerama.com/tech/2404417-memoire-des-ia-comment-jai-rendu-mes-souvenirs-independants-de-mes-assistants.html",
-      "summary": "Nos assistants IA en savent de plus en plus sur nous. Comment garder la main sur cette mémoire et la partager entre plusieurs intelligences artificielles ? Depuis plusieurs mois, je teste un système maison, entre…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-19T14:03:00Z"
-    },
-    {
-      "title": "Of course AI can’t make GTA VI",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge…",
-      "source": "The Verge AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-19T14:00:00Z"
-    },
-    {
-      "title": "Our favorite Installer things of 2026",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This…",
-      "source": "The Verge AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-19T13:00:00Z"
-    },
-    {
-      "title": "La Fnac fait tomber les écouteurs Sony WF-1000XM5 à 129,99 € pour noël",
-      "link": "https://www.numerama.com/tech/2404061-la-fnac-fait-tomber-les-ecouteurs-sony-wf-1000xm5-a-12999-e-pour-noel.html",
-      "summary": "[Deal du jour] La Fnac fait baisser le prix des écouteurs sans fil Sony WF-1000XM5. Ces intra-auriculaires à réduction de bruit passent à 129,99 € au lieu de 319 €, leur prix à leur sortie.",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-19T11:23:00Z"
-    },
-    {
-      "title": "Rachat de SFR par Bouygues Telecom, Free et Orange : on sait enfin ce que vont devenir les 8 000 salariés concernés",
-      "link": "https://www.numerama.com/tech/2404935-rachat-de-sfr-par-bouygues-telecom-free-et-orange-on-sait-enfin-ce-que-vont-devenir-les-8-000-salaries-concernes.html",
-      "summary": "Après six mois de négociations, Bouygues Telecom, Free et Orange ont trouvé un accord avec les syndicats de SFR. Si 5 000 salariés devraient se voir proposer un CDI chez l’un des trois concurrents, les 3 000 autres…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-19T11:15:00Z"
-    },
-    {
-      "title": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
-      "link": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
-      "summary": "Après trois ans à la tête de l’équipe chargée de décrypter le fonctionnement des intelligences artificielles de Google DeepMind, Neel Nanda a annoncé sa démission. Le chercheur estime que les progrès de l’IA sont tels…",
-      "source": "Numerama Tech",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-19T08:55:31Z"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-18T23:43:27Z"
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up…",
-      "source": "The Verge AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-18T23:04:08Z"
-    },
-    {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
-      "source": "The Verge AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-18T22:37:33Z"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-18T22:19:44Z"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-18T20:48:26Z"
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "source": "BBC Business",
+      "title": "Quel placement choisit Marc Fiorentino pour 2027 ?",
+      "link": "https://www.youtube.com/shorts/1gCspovizDk",
+      "channel": "Marc Fiorentino (Meilleurtaux)",
       "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-18T16:25:48Z"
+      "lang": "FR",
+      "published_at": "2026-12-20T11:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/1gCspovizDk/hqdefault.jpg"
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "source": "TechCrunch AI",
+      "title": "Birkenstock, victime de son propre succès ?",
+      "link": "https://www.youtube.com/shorts/TPl_HPbUJKo",
+      "channel": "Zonebourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-20T08:31:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/TPl_HPbUJKo/hqdefault.jpg"
+    },
+    {
+      "title": "Vous n'êtes pas prêt pour 2030",
+      "link": "https://www.youtube.com/watch?v=7maJg8jVjYU",
+      "channel": "Grand Angle",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-20T08:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/7maJg8jVjYU/hqdefault.jpg"
+    },
+    {
+      "title": "Peut-on s'offrir une Tesla avec 2 000 € par mois ?",
+      "link": "https://www.youtube.com/watch?v=hw5gkkWonq8",
+      "channel": "Finary",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-20T07:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/hw5gkkWonq8/hqdefault.jpg"
+    },
+    {
+      "title": "Tenir sa stratégie d'investissement en période de crise est bien plus difficile qu'il n'y paraît.",
+      "link": "https://www.youtube.com/shorts/uL9Zxn7fbmA",
+      "channel": "Nicolas Chéron",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-19T16:45:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/uL9Zxn7fbmA/hqdefault.jpg"
+    },
+    {
+      "title": "La maison de famille est-elle toujours une bonne tirelire ?",
+      "link": "https://www.youtube.com/shorts/NhZbf3Pv4Ng",
+      "channel": "La Martingale",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-19T09:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/NhZbf3Pv4Ng/hqdefault.jpg"
+    },
+    {
+      "title": "On efface la dette de la France, qui paye ?",
+      "link": "https://www.youtube.com/watch?v=sEOegekUxWI",
+      "channel": "Xavier Delmas",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-19T09:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/sEOegekUxWI/hqdefault.jpg"
+    },
+    {
+      "title": "La France se suicide-t-elle au nom de l'écologie ?",
+      "link": "https://www.youtube.com/shorts/MDWvsltxJRo",
+      "channel": "Grand Angle",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-18T17:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/MDWvsltxJRo/hqdefault.jpg"
+    },
+    {
+      "title": "Comment réagir face à une baisse en Bourse ?",
+      "link": "https://www.youtube.com/shorts/tKupSYEhBAk",
+      "channel": "S'investir (Matthieu Louvet)",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-18T16:40:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/tKupSYEhBAk/hqdefault.jpg"
+    },
+    {
+      "title": "TRUMP INC. : la machine à tokens (épisode 1) - La Finance Décomplexée",
+      "link": "https://www.youtube.com/watch?v=plg8wg54fi4",
+      "channel": "Zonebourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-18T16:33:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/plg8wg54fi4/hqdefault.jpg"
+    },
+    {
+      "title": "Tu préfères un S&P500 ou un MSCI world ?",
+      "link": "https://www.youtube.com/shorts/PODlG_Iob3s",
+      "channel": "S'investir (Matthieu Louvet)",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-18T15:06:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/PODlG_Iob3s/hqdefault.jpg"
+    },
+    {
+      "title": "Bitcoin pourrait-il être cassé en seulement 21 secondes ?",
+      "link": "https://www.youtube.com/shorts/f7Rs7nQH2Lc",
+      "channel": "La Martingale",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-18T12:45:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/f7Rs7nQH2Lc/hqdefault.jpg"
+    },
+    {
+      "title": "2027 : quelle conviction à contre-courant pour Marc Fiorentino ?",
+      "link": "https://www.youtube.com/shorts/ssAXS7N7afA",
+      "channel": "Marc Fiorentino (Meilleurtaux)",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-18T11:30:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/ssAXS7N7afA/hqdefault.jpg"
+    },
+    {
+      "title": "Micron refroidit un peu les ardeurs d'un Nasdaq bouillant",
+      "link": "https://www.youtube.com/watch?v=UK6sdq7Xn3A",
+      "channel": "Zonebourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-18T07:31:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/UK6sdq7Xn3A/hqdefault.jpg"
+    },
+    {
+      "title": "Comment Soitec est-elle passée du chômage partiel à une envolée spectaculaire en Bourse ? Derrière c",
+      "link": "https://www.youtube.com/shorts/i8pdDdWAjAg",
+      "channel": "Zonebourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-17T17:19:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/i8pdDdWAjAg/hqdefault.jpg"
+    },
+    {
+      "title": "Le DCA est une stratégie d’investissement intéressante sur le long terme",
+      "link": "https://www.youtube.com/shorts/I8QYICQ5eOA",
+      "channel": "Nicolas Chéron",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-17T17:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/I8QYICQ5eOA/hqdefault.jpg"
+    },
+    {
+      "title": "Votre portefeuille n'est pas prêt pour le choc démographique",
+      "link": "https://www.youtube.com/watch?v=ufCFkHZfnmg",
+      "channel": "La Martingale",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-17T16:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/ufCFkHZfnmg/hqdefault.jpg"
+    },
+    {
+      "title": "BlackRock frappe fort avec 3 nouveaux ETF pour votre PEA !",
+      "link": "https://www.youtube.com/watch?v=s67nmZVynq4",
+      "channel": "S'investir (Matthieu Louvet)",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-17T14:52:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/s67nmZVynq4/hqdefault.jpg"
+    },
+    {
+      "title": "La pire menace quantique, ce n’est pas sur Bitcoin",
+      "link": "https://www.youtube.com/shorts/draNmx8CgbQ",
+      "channel": "La Martingale",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-17T12:30:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/draNmx8CgbQ/hqdefault.jpg"
+    },
+    {
+      "title": "Obtenir un « oui » ne veut pas dire que vous avez réussi votre négociation.",
+      "link": "https://www.youtube.com/shorts/IwuAhV59Wb4",
+      "channel": "La Martingale",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-17T09:30:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/IwuAhV59Wb4/hqdefault.jpg"
+    },
+    {
+      "title": "Placements financiers : Marc Fiorentino donne ses prévisions 2027 !",
+      "link": "https://www.youtube.com/watch?v=I4nNxISpAAI",
+      "channel": "Marc Fiorentino (Meilleurtaux)",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-17T08:26:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/I4nNxISpAAI/hqdefault.jpg"
+    },
+    {
+      "title": "La France peut-elle encore être souveraine ?",
+      "link": "https://www.youtube.com/shorts/GZUxJCtsECc",
+      "channel": "Grand Angle",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-17T08:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/GZUxJCtsECc/hqdefault.jpg"
+    },
+    {
+      "title": "Wall Street se réchauffe, l'Europe grelotte",
+      "link": "https://www.youtube.com/watch?v=gEM6rKi9N1g",
+      "channel": "Zonebourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-17T07:13:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/gEM6rKi9N1g/hqdefault.jpg"
+    },
+    {
+      "title": "C'est quoi les 3 nouveaux ETF que BlackRock vient de lancer sur le PEA ?",
+      "link": "https://www.youtube.com/shorts/_vTI8uBTZuQ",
+      "channel": "S'investir (Matthieu Louvet)",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-16T17:54:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/_vTI8uBTZuQ/hqdefault.jpg"
+    },
+    {
+      "title": "L’Amérique peut-elle sacrifier son dollar ?",
+      "link": "https://www.youtube.com/shorts/qPGgFDUj8Lw",
+      "channel": "Grand Angle",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-16T17:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/qPGgFDUj8Lw/hqdefault.jpg"
+    },
+    {
+      "title": "Samsung et SK Hynix ont perdu près de 50 % de leur valeur en Bourse depuis leur sommet de juin...",
+      "link": "https://www.youtube.com/shorts/71JHvlFx-5A",
+      "channel": "Nicolas Chéron",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-16T17:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/71JHvlFx-5A/hqdefault.jpg"
+    },
+    {
+      "title": "Formation Business IA : comment trouver des clients en 2027",
+      "link": "https://www.youtube.com/watch?v=WZtWJhhWdgU",
+      "channel": "Ludovic Salenne",
       "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-18T16:00:00Z"
+      "lang": "FR",
+      "published_at": "2026-12-16T16:30:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/WZtWJhhWdgU/hqdefault.jpg"
+    },
+    {
+      "title": "Bienvenue au tout premier Finary Day !",
+      "link": "https://www.youtube.com/watch?v=DfFOiN_wz5E",
+      "channel": "Finary",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-16T13:24:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/DfFOiN_wz5E/hqdefault.jpg"
+    },
+    {
+      "title": "Comment la hausse 2026 de Wall Street s'est évaporée",
+      "link": "https://www.youtube.com/watch?v=b21G9PcxIrA",
+      "channel": "Zonebourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-16T07:30:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/b21G9PcxIrA/hqdefault.jpg"
+    },
+    {
+      "title": "Et si la prochaine crise financière venait de l’intelligence artificielle ?",
+      "link": "https://www.youtube.com/shorts/6eQqRqv4YaA",
+      "channel": "La Martingale",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-16T06:15:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/6eQqRqv4YaA/hqdefault.jpg"
+    },
+    {
+      "title": "J’ai codé ça pour rire. Ça a changé ma vie.",
+      "link": "https://www.youtube.com/watch?v=68d3io0Zx14",
+      "channel": "Benjamin Code",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-15T17:06:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/68d3io0Zx14/hqdefault.jpg"
+    },
+    {
+      "title": "Faites fuir les riches, appauvrissez la classe moyenne",
+      "link": "https://www.youtube.com/shorts/1bIAW8LR_zw",
+      "channel": "Grand Angle",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-15T17:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/1bIAW8LR_zw/hqdefault.jpg"
+    },
+    {
+      "title": "Krach du bitcoin : panique justifiée ou occasion historique ?",
+      "link": "https://www.youtube.com/watch?v=QfPyhxWaLDg",
+      "channel": "La Martingale",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-15T16:58:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/QfPyhxWaLDg/hqdefault.jpg"
+    },
+    {
+      "title": "J’ai calculé ce que rapporte la Chine en Bourse (Ça fait mal)",
+      "link": "https://www.youtube.com/watch?v=Mm4FusQPVBE",
+      "channel": "Xavier Delmas",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-15T16:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/Mm4FusQPVBE/hqdefault.jpg"
+    },
+    {
+      "title": "Point de marché avec Nicolas Chéron | 15 Décembre 2026",
+      "link": "https://www.youtube.com/watch?v=ad0cUSUcHEw",
+      "channel": "Nicolas Chéron",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-15T13:13:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/ad0cUSUcHEw/hqdefault.jpg"
+    },
+    {
+      "title": "L’erreur financière à éviter quand on est chef d'entreprise",
+      "link": "https://www.youtube.com/shorts/yZrwvBiksKA",
+      "channel": "S'investir (Matthieu Louvet)",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-15T08:05:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/yZrwvBiksKA/hqdefault.jpg"
+    },
+    {
+      "title": "Pourquoi les français n’arrive pas à garder leurs placements sur le long terme ?",
+      "link": "https://www.youtube.com/shorts/3Nzrr2Zdrvg",
+      "channel": "S'investir (Matthieu Louvet)",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-15T07:32:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/3Nzrr2Zdrvg/hqdefault.jpg"
+    },
+    {
+      "title": "A Wall Street, Oracle fait le job mais peine à fédérer",
+      "link": "https://www.youtube.com/watch?v=dvjFSSuMJo0",
+      "channel": "Zonebourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-15T07:19:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/dvjFSSuMJo0/hqdefault.jpg"
+    },
+    {
+      "title": "L’État étouffe-t-il ceux qui le financent ?",
+      "link": "https://www.youtube.com/shorts/k1TK4CK2hJU",
+      "channel": "Grand Angle",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-14T17:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/k1TK4CK2hJU/hqdefault.jpg"
+    },
+    {
+      "title": "En Bourse, notre pire ennemi est parfois notre propre cerveau.",
+      "link": "https://www.youtube.com/shorts/quJUMLjE0Jg",
+      "channel": "Nicolas Chéron",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-14T16:45:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/quJUMLjE0Jg/hqdefault.jpg"
+    },
+    {
+      "title": "Faire mieux que le S&P500",
+      "link": "https://www.youtube.com/shorts/XAb_Qyqs50Y",
+      "channel": "Zonebourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-14T12:23:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/XAb_Qyqs50Y/hqdefault.jpg"
+    },
+    {
+      "title": "L'Europe n'est pas prête pour ce qui arrive.",
+      "link": "https://www.youtube.com/watch?v=dk3hA8Z3LbM",
+      "channel": "Grand Angle",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-13T08:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/dk3hA8Z3LbM/hqdefault.jpg"
+    },
+    {
+      "title": "Faut-il vraiment une épargne de précaution ?",
+      "link": "https://www.youtube.com/watch?v=usSylCA_BqI",
+      "channel": "Finary",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-13T07:50:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/usSylCA_BqI/hqdefault.jpg"
+    },
+    {
+      "title": "Nos dirigeants sont-ils déjà dépassés ?",
+      "link": "https://www.youtube.com/shorts/HKstcJS6ebU",
+      "channel": "Grand Angle",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-12T18:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/HKstcJS6ebU/hqdefault.jpg"
+    },
+    {
+      "title": "J’ai entraîné un modèle d’IA pour prédire Miss France 2027.",
+      "link": "https://www.youtube.com/shorts/fR9cst9mkPM",
+      "channel": "Defend Intelligence",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-12T15:21:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/fR9cst9mkPM/hqdefault.jpg"
+    },
+    {
+      "title": "SpaceX ne se contente plus de lancer des fusées.",
+      "link": "https://www.youtube.com/shorts/21Msczm7wiU",
+      "channel": "Nicolas Chéron",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-11T16:45:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/21Msczm7wiU/hqdefault.jpg"
+    },
+    {
+      "title": "Bourse : la grande leçon de 2026 !",
+      "link": "https://www.youtube.com/watch?v=nvOytMVX8UY",
+      "channel": "Marc Fiorentino (Meilleurtaux)",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-11T15:29:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/nvOytMVX8UY/hqdefault.jpg"
+    },
+    {
+      "title": "Le conseil c'est quoi ?",
+      "link": "https://www.youtube.com/shorts/vVUrwo20ydQ",
+      "channel": "Defend Intelligence",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-11T13:31:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/vVUrwo20ydQ/hqdefault.jpg"
+    },
+    {
+      "title": "ProRealTime Mobile : l'appli bourse gratuite que j'utilise",
+      "link": "https://www.youtube.com/watch?v=N4YciyJ54s8",
+      "channel": "Nicolas Chéron",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-10T17:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/N4YciyJ54s8/hqdefault.jpg"
+    },
+    {
+      "title": "J'ai testé Muse, l'agent IA de Meta : il me connaît déjà",
+      "link": "https://www.youtube.com/shorts/MNF45JGiIE4",
+      "channel": "Shubham Sharma",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-09T17:46:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/MNF45JGiIE4/hqdefault.jpg"
+    },
+    {
+      "title": "Pourquoi l'Inde n'arrive pas à devenir la Chine",
+      "link": "https://www.youtube.com/watch?v=QRGXtzLy1Pk",
+      "channel": "Finary",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-09T17:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/QRGXtzLy1Pk/hqdefault.jpg"
+    },
+    {
+      "title": "Le piège des ROBOTS IA qu'on va TOUS vouloir CHEZ NOUS",
+      "link": "https://www.youtube.com/watch?v=5ckJUlLK5og",
+      "channel": "Ludovic Salenne",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-09T16:30:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/5ckJUlLK5og/hqdefault.jpg"
+    },
+    {
+      "title": "Que proposent les candidats à la présidentielle de la team “désescalade” du maintien de l’ordre ?",
+      "link": "https://www.youtube.com/shorts/w44TQhSWUzY",
+      "channel": "Stupid Economics",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-09T16:06:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/w44TQhSWUzY/hqdefault.jpg"
+    },
+    {
+      "title": "Que proposent les candidats à la présidentielle de la team “fermeté” du maintien de l’ordre ?",
+      "link": "https://www.youtube.com/shorts/5jBqtsCoZy0",
+      "channel": "Stupid Economics",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-08T16:06:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/5jBqtsCoZy0/hqdefault.jpg"
+    },
+    {
+      "title": "La trouvaille inquiétante d'un crypto-bro dans son Ledger",
+      "link": "https://www.youtube.com/watch?v=-RZ42Cb2h-g",
+      "channel": "Underscore_",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-08T16:00:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/-RZ42Cb2h-g/hqdefault.jpg"
+    },
+    {
+      "title": "Si vous utilisez l’IA, regardez cette vidéo",
+      "link": "https://www.youtube.com/watch?v=7fdkUbVvwmU",
+      "channel": "Shubham Sharma",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-08T16:00:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/7fdkUbVvwmU/hqdefault.jpg"
+    },
+    {
+      "title": "n8n vient de sortir un agent IA gratuit (et je l'ai testé)",
+      "link": "https://www.youtube.com/shorts/qxcnITu3KJw",
+      "channel": "Shubham Sharma",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-08T15:04:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/qxcnITu3KJw/hqdefault.jpg"
+    },
+    {
+      "title": "Pourquoi est-ce que notre politique de maintien de l’ordre extra violente et coûteuse reste la métho",
+      "link": "https://www.youtube.com/shorts/9VmHtiduo84",
+      "channel": "Stupid Economics",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-07T16:05:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/9VmHtiduo84/hqdefault.jpg"
+    },
+    {
+      "title": "J’ai changé d’avis sur le Bitcoin",
+      "link": "https://www.youtube.com/watch?v=jbAHE3Z7MlI",
+      "channel": "Xavier Delmas",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-07T16:01:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/jbAHE3Z7MlI/hqdefault.jpg"
+    },
+    {
+      "title": "J'aurai pas du demander ça au boss de ChatGPT.",
+      "link": "https://www.youtube.com/watch?v=ZK9EFCzkgoQ",
+      "channel": "Defend Intelligence",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-06T18:13:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZK9EFCzkgoQ/hqdefault.jpg"
+    },
+    {
+      "title": "Et si on vivait dans une Simulation IA ? (7 indices troublants)",
+      "link": "https://www.youtube.com/watch?v=BizuKknPsBc",
+      "channel": "Ludovic Salenne",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-06T16:30:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/BizuKknPsBc/hqdefault.jpg"
+    },
+    {
+      "title": "Mais quel naufrage sur l’IA BFMTV.",
+      "link": "https://www.youtube.com/shorts/__Ojsl6jCbA",
+      "channel": "Defend Intelligence",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-06T08:33:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/__Ojsl6jCbA/hqdefault.jpg"
+    },
+    {
+      "title": "Combien garder sur son Livret A avant d'investir",
+      "link": "https://www.youtube.com/watch?v=IxVBwPtcHzI",
+      "channel": "Finary",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-06T07:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/IxVBwPtcHzI/hqdefault.jpg"
+    },
+    {
+      "title": "La France est connue pour son maintien de l’ordre particulièrement violent, au point où elle a été c",
+      "link": "https://www.youtube.com/shorts/m9lrhgX56Jg",
+      "channel": "Stupid Economics",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-05T15:01:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/m9lrhgX56Jg/hqdefault.jpg"
+    },
+    {
+      "title": "COMBIEN COÛTE LE MAINTIEN DE L’ORDRE [ARGENT MAGIQUE]",
+      "link": "https://www.youtube.com/watch?v=uG1_nzZNYmA",
+      "channel": "Heu?reka",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-05T09:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/uG1_nzZNYmA/hqdefault.jpg"
+    },
+    {
+      "title": "Le Bitcoin est mort",
+      "link": "https://www.youtube.com/watch?v=Y24febigcu0",
+      "channel": "Xavier Delmas",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-05T09:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/Y24febigcu0/hqdefault.jpg"
+    },
+    {
+      "title": "Produit structuré M Thématique Cybersécurité : quel fonctionnement",
+      "link": "https://www.youtube.com/watch?v=tcKugQA2BhQ",
+      "channel": "Marc Fiorentino (Meilleurtaux)",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-04T13:31:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/tcKugQA2BhQ/hqdefault.jpg"
+    },
+    {
+      "title": "Vous avez des projets. Votre banquier, lui, a des objectifs de vente.",
+      "link": "https://www.youtube.com/shorts/-d8a9O0irpY",
+      "channel": "Finary",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-03T17:32:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/-d8a9O0irpY/hqdefault.jpg"
+    },
+    {
+      "title": "Tout le monde peut copier mon app avec l'IA. (Mon plan pour survivre.)",
+      "link": "https://www.youtube.com/watch?v=mHDL77v3phI",
+      "channel": "Benjamin Code",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-03T17:23:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/mHDL77v3phI/hqdefault.jpg"
+    },
+    {
+      "title": "Nod - Ce nouvel Agent IA vient de tuer Hermes (et les autres)",
+      "link": "https://www.youtube.com/watch?v=7QQL6z8EvVs",
+      "channel": "Shubham Sharma",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-02T17:05:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/7QQL6z8EvVs/hqdefault.jpg"
+    },
+    {
+      "title": "Ce que votre banquier vous cache",
+      "link": "https://www.youtube.com/watch?v=IhX5viygXJc",
+      "channel": "Finary",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-02T17:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/IhX5viygXJc/hqdefault.jpg"
     }
   ]
 }

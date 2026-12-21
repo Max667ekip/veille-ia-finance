@@ -25,7 +25,7 @@
           <span id="last-updated" class="meta-value">Chargement…</span>
         </div>
         <div class="meta-pill">
-          <span class="meta-label">Articles affichés</span>
+          <span id="count-label" class="meta-label">Articles affichés</span>
           <span id="article-count" class="meta-value">—</span>
         </div>
       </div>
@@ -33,6 +33,13 @@
   </header>
 
   <section class="controls-bar" aria-label="Filtres et recherche">
+    <div class="container view-row">
+      <div class="view-switcher" role="tablist" aria-label="Type de contenu">
+        <button class="view-btn active" type="button" role="tab" aria-selected="true" data-view="articles">Articles</button>
+        <button class="view-btn" type="button" role="tab" aria-selected="false" data-view="media">Vidéos &amp; Podcasts</button>
+      </div>
+    </div>
+
     <div class="container controls-inner">
       <div class="tabs-group" role="tablist" aria-label="Catégories">
         <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-category="Tout">Tout</button>
@@ -42,7 +49,7 @@
       </div>
 
       <div class="secondary-controls">
-        <div class="lang-group" role="group" aria-label="Langue">
+        <div id="lang-filter" class="lang-group" role="group" aria-label="Langue">
           <button class="lang-btn active" type="button" aria-pressed="true" data-lang="Toutes">Toutes</button>
           <button class="lang-btn" type="button" aria-pressed="false" data-lang="FR">FR</button>
           <button class="lang-btn" type="button" aria-pressed="false" data-lang="EN">EN</button>
@@ -56,9 +63,9 @@
           <input
             id="search-input"
             type="search"
-            placeholder="Rechercher un titre, résumé, source…"
+            placeholder="Rechercher un titre, résumé, source ou chaîne…"
             autocomplete="off"
-            aria-label="Rechercher dans les articles"
+            aria-label="Rechercher dans la veille"
           />
           <button id="search-clear" class="search-clear" type="button" aria-label="Effacer la recherche" hidden>&times;</button>
         </div>
@@ -74,7 +81,7 @@
     <div id="articles-grid" class="articles-grid" hidden></div>
 
     <div id="empty-state" class="empty-state" hidden>
-      <h2>Aucun article trouvé</h2>
+      <h2>Aucun résultat trouvé</h2>
       <p>Essayez d'élargir vos filtres ou de modifier votre recherche.</p>
       <button id="reset-filters" class="reset-btn" type="button">Réinitialiser les filtres</button>
     </div>
