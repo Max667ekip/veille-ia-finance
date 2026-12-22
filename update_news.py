@@ -1,21 +1,23 @@
 #!/usr/bin/env python3
-"""Agrégateur de veille V2 : articles (FR & EN, sans cookie-wall) + vidéos YouTube (FR).
+"""Agrégateur de veille V3 : articles (FR & EN, sources actives) + vidéos YouTube (FR).
 
 Récupère des flux RSS officiels gratuits et les flux YouTube Atom officiels,
-nettoie et dédoublonne les contenus, affine les catégories par mots-clés sans IA,
-puis écrit `data.json`.
+nettoie et dédoublonne les contenus, préserve le cache précédent en cas d'erreur
+transitoire d'une source (ex. rate-limit YouTube sur GitHub Actions), puis écrit
+`data.json`.
 """
 
 from __future__ import annotations
 
 import calendar
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 import html
 import json
 from pathlib import Path
 import re
+import time
 from typing import Any
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
@@ -25,11 +27,13 @@ import requests
 
 CATEGORIES = ("IA", "Bourse & ETF", "Finance & Macro")
 MAX_ARTICLES = 100
-MAX_PER_FEED = 15
+MAX_PER_FEED = 10
 MAX_MEDIA = 75
 MAX_PER_CHANNEL = 8
 TIMEOUT_SECONDS = 12
 SUMMARY_MAX_LEN = 420
+YOUTUBE_PAUSE_SECONDS = 0.35
+YOUTUBE_RETRY_DELAYS = (1.5, 3.0)
 OUTPUT_PATH = Path(__file__).resolve().parent / "data.json"
 
 HEADERS = {
@@ -42,12 +46,19 @@ HEADERS = {
     "Accept-Language": "fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7",
 }
 
-# Sources d'articles propres, ouvertes et sans cookie-wall bloquant
+# 22 sources d'articles variées, actives et ouvertes (FR & EN)
 FEEDS: list[dict[str, Any]] = [
-    # --- FR / IA ---
+    # --- FR / IA (4) ---
     {
-        "source": "ActuIA",
-        "url": "https://www.actuia.com/feed/",
+        "source": "Next.ink",
+        "url": "https://next.ink/feed/",
+        "lang": "FR",
+        "default_category": "IA",
+        "generalist": True,
+    },
+    {
+        "source": "Le Monde Informatique IA",
+        "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/intelligence-artificielle/rss.xml",
         "lang": "FR",
         "default_category": "IA",
         "generalist": False,
@@ -66,7 +77,14 @@ FEEDS: list[dict[str, Any]] = [
         "default_category": "IA",
         "generalist": True,
     },
-    # --- FR / Bourse & ETF ---
+    # --- FR / Bourse & ETF (3) ---
+    {
+        "source": "Investing.com FR Bourse",
+        "url": "https://fr.investing.com/rss/news_25.rss",
+        "lang": "FR",
+        "default_category": "Bourse & ETF",
+        "generalist": False,
+    },
     {
         "source": "Café de la Bourse",
         "url": "https://www.cafedelabourse.com/feed",
@@ -75,13 +93,34 @@ FEEDS: list[dict[str, Any]] = [
         "generalist": False,
     },
     {
-        "source": "Avenue des Investisseurs",
-        "url": "https://avenuedesinvestisseurs.fr/feed/",
+        "source": "MoneyVox",
+        "url": "https://www.moneyvox.fr/actu/rss.php",
         "lang": "FR",
         "default_category": "Bourse & ETF",
         "generalist": True,
     },
-    # --- FR / Finance & Macro ---
+    # --- FR / Finance & Macro (4) ---
+    {
+        "source": "Franceinfo Éco",
+        "url": "https://www.francetvinfo.fr/economie.rss",
+        "lang": "FR",
+        "default_category": "Finance & Macro",
+        "generalist": True,
+    },
+    {
+        "source": "RFI Éco",
+        "url": "https://www.rfi.fr/fr/economie/rss",
+        "lang": "FR",
+        "default_category": "Finance & Macro",
+        "generalist": True,
+    },
+    {
+        "source": "Investing.com FR Éco",
+        "url": "https://fr.investing.com/rss/news_14.rss",
+        "lang": "FR",
+        "default_category": "Finance & Macro",
+        "generalist": False,
+    },
     {
         "source": "The Conversation Éco",
         "url": "https://theconversation.com/fr/economie/articles.atom",
@@ -89,14 +128,28 @@ FEEDS: list[dict[str, Any]] = [
         "default_category": "Finance & Macro",
         "generalist": True,
     },
+    # --- EN / IA (4) ---
     {
-        "source": "FIPECO",
-        "url": "https://www.fipeco.fr/rss.xml",
-        "lang": "FR",
-        "default_category": "Finance & Macro",
+        "source": "MIT Tech Review",
+        "url": "https://www.technologyreview.com/feed/",
+        "lang": "EN",
+        "default_category": "IA",
         "generalist": True,
     },
-    # --- EN / IA ---
+    {
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "lang": "EN",
+        "default_category": "IA",
+        "generalist": False,
+    },
+    {
+        "source": "Simon Willison",
+        "url": "https://simonwillison.net/atom/everything/",
+        "lang": "EN",
+        "default_category": "IA",
+        "generalist": False,
+    },
     {
         "source": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
@@ -104,14 +157,21 @@ FEEDS: list[dict[str, Any]] = [
         "default_category": "IA",
         "generalist": False,
     },
+    # --- EN / Bourse & ETF (3) ---
     {
-        "source": "Google DeepMind",
-        "url": "https://deepmind.google/blog/rss.xml",
+        "source": "Investing.com EN Stocks",
+        "url": "https://www.investing.com/rss/news_25.rss",
         "lang": "EN",
-        "default_category": "IA",
+        "default_category": "Bourse & ETF",
         "generalist": False,
     },
-    # --- EN / Bourse & ETF ---
+    {
+        "source": "Yahoo Finance S&P 500",
+        "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC&region=US&lang=en-US",
+        "lang": "EN",
+        "default_category": "Bourse & ETF",
+        "generalist": True,
+    },
     {
         "source": "ETF Trends",
         "url": "https://www.etftrends.com/feed/",
@@ -119,14 +179,21 @@ FEEDS: list[dict[str, Any]] = [
         "default_category": "Bourse & ETF",
         "generalist": False,
     },
+    # --- EN / Finance & Macro (4) ---
     {
-        "source": "A Wealth of Common Sense",
-        "url": "https://awealthofcommonsense.com/feed/",
+        "source": "BBC Business",
+        "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
         "lang": "EN",
-        "default_category": "Bourse & ETF",
+        "default_category": "Finance & Macro",
         "generalist": True,
     },
-    # --- EN / Finance & Macro ---
+    {
+        "source": "CNBC Finance",
+        "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+        "lang": "EN",
+        "default_category": "Finance & Macro",
+        "generalist": True,
+    },
     {
         "source": "BCE (ECB Press)",
         "url": "https://www.ecb.europa.eu/rss/press.html",
@@ -367,6 +434,42 @@ TRACKING_PARAMS_PREFIXES = ("utm_",)
 TRACKING_PARAMS_EXACT = {"fbclid", "gclid", "xtor", "ref", "mc_cid", "mc_eid"}
 
 
+def load_previous_data(
+    path: Path,
+) -> tuple[
+    dict[str, list[dict[str, str]]],
+    dict[str, list[dict[str, str]]],
+    list[dict[str, str]],
+    list[dict[str, str]],
+]:
+    """Charge l'ancien `data.json` pour préserver les contenus en cas d'erreur réseau."""
+    articles_by_source: dict[str, list[dict[str, str]]] = defaultdict(list)
+    media_by_channel: dict[str, list[dict[str, str]]] = defaultdict(list)
+    prev_articles: list[dict[str, str]] = []
+    prev_media: list[dict[str, str]] = []
+
+    if not path.exists():
+        return articles_by_source, media_by_channel, prev_articles, prev_media
+
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        print(f"[WARN] Impossible de lire l'ancien {path.name} : {exc}")
+        return articles_by_source, media_by_channel, prev_articles, prev_media
+
+    for item in raw.get("articles") or []:
+        if isinstance(item, dict) and item.get("source"):
+            prev_articles.append(item)
+            articles_by_source[item["source"]].append(item)
+
+    for item in raw.get("media") or []:
+        if isinstance(item, dict) and item.get("channel"):
+            prev_media.append(item)
+            media_by_channel[item["channel"]].append(item)
+
+    return articles_by_source, media_by_channel, prev_articles, prev_media
+
+
 def clean_text(raw: str | None, max_len: int | None = None) -> str:
     """Supprime le HTML, décode les entités et tronque proprement si demandé."""
     if not raw:
@@ -471,8 +574,12 @@ def classify_article(
     return best_categories[0]
 
 
-def fetch_feed(feed: dict[str, Any], now_utc: datetime) -> list[dict[str, str]]:
-    """Télécharge et parse un flux RSS/Atom d'articles avec timeout et try/except isolé."""
+def fetch_feed(
+    feed: dict[str, Any],
+    now_utc: datetime,
+    fallback_items: list[dict[str, str]],
+) -> list[dict[str, str]]:
+    """Télécharge et parse un flux RSS/Atom d'articles avec timeout et fallback cache."""
     source = feed["source"]
     url = feed["url"]
     lang = feed["lang"]
@@ -485,8 +592,7 @@ def fetch_feed(feed: dict[str, Any], now_utc: datetime) -> list[dict[str, str]]:
         parsed = feedparser.parse(response.content)
 
         if parsed.bozo and not parsed.entries:
-            print(f"[WARN] {source} ({lang}) : flux invalide ({parsed.bozo_exception})")
-            return []
+            raise ValueError(f"flux invalide ({parsed.bozo_exception})")
 
         articles: list[dict[str, str]] = []
         for entry in parsed.entries[:MAX_PER_FEED]:
@@ -517,68 +623,89 @@ def fetch_feed(feed: dict[str, Any], now_utc: datetime) -> list[dict[str, str]]:
 
         if articles:
             print(f"[OK] {source} ({lang}) : {len(articles)} articles")
-        else:
-            print(f"[WARN] {source} ({lang}) : 0 article récupéré")
-        return articles
+            return articles
+        print(f"[WARN] {source} ({lang}) : 0 article récupéré")
     except Exception as exc:
         print(f"[ERROR] {source} ({lang}) : {exc}")
-        return []
+
+    if fallback_items:
+        kept = fallback_items[:MAX_PER_FEED]
+        print(f"[FALLBACK] {source} : conservation de {len(kept)} articles en cache")
+        return kept
+    return []
 
 
 def fetch_youtube_channel(
-    ch: dict[str, str], now_utc: datetime
+    session: requests.Session,
+    ch: dict[str, str],
+    now_utc: datetime,
+    fallback_items: list[dict[str, str]],
 ) -> list[dict[str, str]]:
-    """Télécharge et parse le flux RSS/Atom officiel d'une chaîne YouTube francophone."""
+    """Télécharge le flux Atom officiel d'une chaîne YouTube avec retries et fallback cache."""
     channel = ch["channel"]
     channel_id = ch["channel_id"]
     category = ch["category"]
     url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
 
-    try:
-        response = requests.get(url, headers=HEADERS, timeout=TIMEOUT_SECONDS)
-        response.raise_for_status()
-        parsed = feedparser.parse(response.content)
+    attempts = 1 + len(YOUTUBE_RETRY_DELAYS)
+    last_error: Exception | None = None
 
-        if parsed.bozo and not parsed.entries:
-            print(f"[WARN] [YT] {channel} ({category}) : flux invalide ({parsed.bozo_exception})")
-            return []
+    for attempt in range(1, attempts + 1):
+        try:
+            response = session.get(url, timeout=TIMEOUT_SECONDS)
+            if response.status_code != 200:
+                raise requests.HTTPError(
+                    f"HTTP {response.status_code} for {url}", response=response
+                )
 
-        videos: list[dict[str, str]] = []
-        for entry in parsed.entries[:MAX_PER_CHANNEL]:
-            title = clean_text(entry.get("title"))
-            link = (entry.get("link") or "").strip()
-            if not title or not link or not link.startswith(("http://", "https://")):
-                continue
+            parsed = feedparser.parse(response.content)
+            if parsed.bozo and not parsed.entries:
+                raise ValueError(f"flux invalide ({parsed.bozo_exception})")
 
-            video_id = (entry.get("yt_videoid") or "").strip()
-            thumbnail = ""
-            if video_id:
-                thumbnail = f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
-            elif entry.get("media_thumbnail"):
-                thumbnail = (entry["media_thumbnail"][0].get("url") or "").strip()
+            videos: list[dict[str, str]] = []
+            for entry in parsed.entries[:MAX_PER_CHANNEL]:
+                title = clean_text(entry.get("title"))
+                link = (entry.get("link") or "").strip()
+                if not title or not link or not link.startswith(("http://", "https://")):
+                    continue
 
-            published_at = parse_published(entry, now_utc)
+                video_id = (entry.get("yt_videoid") or "").strip()
+                thumbnail = ""
+                if video_id:
+                    thumbnail = f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
+                elif entry.get("media_thumbnail"):
+                    thumbnail = (entry["media_thumbnail"][0].get("url") or "").strip()
 
-            videos.append(
-                {
-                    "title": title,
-                    "link": link,
-                    "channel": channel,
-                    "category": category,
-                    "lang": "FR",
-                    "published_at": published_at,
-                    "thumbnail": thumbnail,
-                }
-            )
+                published_at = parse_published(entry, now_utc)
 
-        if videos:
-            print(f"[OK] [YT] {channel} ({category}) : {len(videos)} vidéos")
-        else:
-            print(f"[WARN] [YT] {channel} ({category}) : 0 vidéo récupérée")
-        return videos
-    except Exception as exc:
-        print(f"[ERROR] [YT] {channel} ({category}) : {exc}")
-        return []
+                videos.append(
+                    {
+                        "title": title,
+                        "link": link,
+                        "channel": channel,
+                        "category": category,
+                        "lang": "FR",
+                        "published_at": published_at,
+                        "thumbnail": thumbnail,
+                    }
+                )
+
+            if videos:
+                suffix = f" (essai {attempt}/{attempts})" if attempt > 1 else ""
+                print(f"[OK] [YT] {channel} ({category}) : {len(videos)} vidéos{suffix}")
+                return videos
+            raise ValueError("0 vidéo récupérée")
+        except Exception as exc:
+            last_error = exc
+            if attempt < attempts:
+                time.sleep(YOUTUBE_RETRY_DELAYS[attempt - 1])
+
+    print(f"[ERROR] [YT] {channel} ({category}) : {last_error}")
+    if fallback_items:
+        kept = fallback_items[:MAX_PER_CHANNEL]
+        print(f"[FALLBACK] [YT] {channel} : conservation de {len(kept)} vidéos en cache")
+        return kept
+    return []
 
 
 def deduplicate_and_sort(
@@ -608,18 +735,37 @@ def deduplicate_and_sort(
 
 def main() -> None:
     now_utc = datetime.now(timezone.utc)
+    prev_articles_by_source, prev_media_by_channel, prev_articles, prev_media = (
+        load_previous_data(OUTPUT_PATH)
+    )
 
     print("=== Flux RSS Articles (FR & EN) ===")
     collected_articles: list[dict[str, str]] = []
     for feed in FEEDS:
-        collected_articles.extend(fetch_feed(feed, now_utc))
+        fallback = prev_articles_by_source.get(feed["source"], [])
+        collected_articles.extend(fetch_feed(feed, now_utc, fallback))
     articles = deduplicate_and_sort(collected_articles, MAX_ARTICLES)
+
+    if not articles and prev_articles:
+        print("[FALLBACK] Aucun article récupéré : conservation de l'ancien cache articles.")
+        articles = prev_articles
 
     print("\n=== Chaînes YouTube FR (Vidéos & Podcasts) ===")
     collected_media: list[dict[str, str]] = []
-    for channel in YOUTUBE_CHANNELS:
-        collected_media.extend(fetch_youtube_channel(channel, now_utc))
+    yt_session = requests.Session()
+    yt_session.headers.update(HEADERS)
+    for idx, channel in enumerate(YOUTUBE_CHANNELS):
+        if idx > 0:
+            time.sleep(YOUTUBE_PAUSE_SECONDS)
+        fallback = prev_media_by_channel.get(channel["channel"], [])
+        collected_media.extend(
+            fetch_youtube_channel(yt_session, channel, now_utc, fallback)
+        )
     media = deduplicate_and_sort(collected_media, MAX_MEDIA)
+
+    if not media and prev_media:
+        print("[FALLBACK] Aucune vidéo récupérée : conservation de l'ancien cache media.")
+        media = prev_media
 
     payload = {
         "last_updated": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -632,9 +778,11 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    newest_article = articles[0]["published_at"] if articles else "aucun"
     art_counts = Counter((item["category"], item["lang"]) for item in articles)
     media_counts = Counter(item["category"] for item in media)
-    print("\nRépartition Articles :")
+    print(f"\nArticle le plus récent : {newest_article}")
+    print("Répartition Articles :")
     for category in CATEGORIES:
         print(
             f"  - {category}: FR={art_counts[(category, 'FR')]}, EN={art_counts[(category, 'EN')]}"

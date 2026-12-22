@@ -5,14 +5,14 @@ Page web de veille d'actualités **100 % automatique**, sans API d'IA payante, h
 ## Contenu
 
 - **3 catégories** : `IA`, `Bourse & ETF`, `Finance & Macro`
-- **Onglet Articles (`FR` & `EN`)** : 13 flux RSS officiels gratuits et sans cookie-wall bloquant, résumés enrichis (~420 caractères), limités aux 100 derniers articles
-- **Onglet Vidéos & Podcasts (`FR`)** : 15 chaînes YouTube francophones (flux Atom officiels) avec miniatures 16:9, limitées aux 75 dernières vidéos
+- **Onglet Articles (`FR` & `EN`)** : 22 flux RSS officiels gratuits et actifs, résumés enrichis (~420 caractères), limités aux 100 derniers articles
+- **Onglet Vidéos & Podcasts (`FR`)** : 15 chaînes YouTube francophones (flux Atom officiels avec retries et conservation du cache en cas d'erreur transitoire) avec miniatures 16:9, limitées aux 75 dernières vidéos
 - **Interface web sombre et responsive** (`index.html`, `style.css`, `app.js`) avec anti-cache sur `data.json`, filtres par catégorie/langue et recherche plein texte
 
 ## Mise à jour automatique
 
 Le workflow `.github/workflows/update.yml` exécute `update_news.py` :
-- automatiquement toutes les 3 heures (`0 */3 * * *`),
+- automatiquement toutes les heures (`0 * * * *`),
 - manuellement depuis l'onglet **Actions** (`workflow_dispatch`).
 
 `data.json` n'est commité et poussé sur `main` que lorsqu'il contient des changements.

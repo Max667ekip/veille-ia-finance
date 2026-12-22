@@ -14,6 +14,8 @@
     lastUpdated: document.getElementById("last-updated"),
     countLabel: document.getElementById("count-label"),
     articleCount: document.getElementById("article-count"),
+    articlesTabCount: document.getElementById("articles-tab-count"),
+    mediaTabCount: document.getElementById("media-tab-count"),
     langFilter: document.getElementById("lang-filter"),
     statusBanner: document.getElementById("status-banner"),
     articlesGrid: document.getElementById("articles-grid"),
@@ -388,6 +390,12 @@
 
       state.articles = Array.isArray(data.articles) ? data.articles : [];
       state.media = Array.isArray(data.media) ? data.media : [];
+      if (els.articlesTabCount) {
+        els.articlesTabCount.textContent = String(state.articles.length);
+      }
+      if (els.mediaTabCount) {
+        els.mediaTabCount.textContent = String(state.media.length);
+      }
       els.statusBanner.hidden = true;
       render();
     } catch (error) {

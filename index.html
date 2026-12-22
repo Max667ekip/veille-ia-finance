@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Veille d'actualités automatique sur l'IA, la Bourse & les ETF, et la Finance & Macroéconomie en français et en anglais." />
   <title>Veille IA &amp; Finance</title>
-  <link rel="stylesheet" href="style.css" />
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=3.1" />
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -35,8 +35,8 @@
   <section class="controls-bar" aria-label="Filtres et recherche">
     <div class="container view-row">
       <div class="view-switcher" role="tablist" aria-label="Type de contenu">
-        <button class="view-btn active" type="button" role="tab" aria-selected="true" data-view="articles">Articles</button>
-        <button class="view-btn" type="button" role="tab" aria-selected="false" data-view="media">Vidéos &amp; Podcasts</button>
+        <button class="view-btn active" type="button" role="tab" aria-selected="true" data-view="articles">Articles <span id="articles-tab-count" class="view-count"></span></button>
+        <button class="view-btn" type="button" role="tab" aria-selected="false" data-view="media">Vidéos &amp; Podcasts <span id="media-tab-count" class="view-count"></span></button>
       </div>
     </div>
 
@@ -89,7 +89,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>Veille 100 % automatique à partir de flux RSS publics — mise à jour toutes les 3 heures via GitHub Actions.</p>
+      <p>Veille 100 % automatique à partir de flux RSS publics — mise à jour toutes les heures via GitHub Actions.</p>
       <p>Hébergé sur GitHub Pages.</p>
     </div>
   </footer>

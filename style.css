@@ -33,6 +33,15 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+#search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 html {
   color-scheme: dark;
   scroll-behavior: smooth;
@@ -180,6 +189,29 @@ body {
   color: #ffffff;
   background: linear-gradient(135deg, rgba(99, 102, 241, 0.32), rgba(16, 185, 129, 0.22));
   border-color: rgba(129, 140, 248, 0.48);
+}
+
+.view-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 0.35rem;
+  min-width: 1.45rem;
+  padding: 0.08rem 0.42rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  background: rgba(148, 163, 184, 0.16);
+}
+
+.view-count:empty {
+  display: none;
+}
+
+.view-btn.active .view-count {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.16);
 }
 
 .controls-inner {
