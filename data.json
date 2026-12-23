@@ -1,23 +1,320 @@
 {
-  "last_updated": "2026-12-22T22:36:49Z",
+  "last_updated": "2026-12-23T02:59:23Z",
   "articles": [
     {
-      "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
-      "link": "https://www.investing.com/news/stock-market-news/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion-5100593",
+      "title": "XPeng lance son service de robotaxi de niveau 4 au public à Guangzhou",
+      "link": "https://fr.investing.com/news/stock-market-news/xpeng-lance-son-service-de-robotaxi-de-niveau-4-au-public-a-guangzhou-3744918",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-23T02:31:18Z"
+    },
+    {
+      "title": "XPeng opens Level 4 Robotaxi service to public in Guangzhou",
+      "link": "https://www.investing.com/news/stock-market-news/xpeng-opens-level-4-robotaxi-service-to-public-in-guangzhou-5101921",
       "summary": "",
       "source": "Investing.com EN Stocks",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-22T22:24:28Z"
+      "published_at": "2026-12-23T02:31:18Z"
     },
     {
-      "title": "Here's Why I'm Not Worried About a Bear Market in 2027",
-      "link": "https://www.fool.com/investing/2026/12/22/here-s-why-i-m-not-worried-about-a-bear-market-in-2027/?.tsrc=rss",
-      "summary": "With a bit of patience and plenty of preparation, most bear markets aren't a cause for major worry for most investors.",
+      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+      "link": "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T02:24:43Z"
+    },
+    {
+      "title": "My 10 Top Stocks to Buy in 2027",
+      "link": "https://www.fool.com/investing/2026/12/22/my-10-top-stocks-to-buy-in-2027/?.tsrc=rss",
+      "summary": "A mix of AI, value, growth, and dividend stocks should serve you well next year.",
       "source": "Yahoo Finance S&P 500",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-22T22:20:02Z"
+      "published_at": "2026-12-23T02:20:02Z"
+    },
+    {
+      "title": "Tom Lee Sees S&P 500 Surging 15% To Record Highs By May 2027 — Says Investors Waiting For Another Buy Signal Is A ‘Huge Mistake’",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-sp500-surging-record-highs-may-2027-waiting-another-buy-signal-huge-mistake/cNdKEyyRaIS?.tsrc=rss",
+      "summary": "Missing the 10 best trading days each year since 2017 would have turned a 14% annual gain into a 10% loss, according to Lee.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T02:14:14Z"
+    },
+    {
+      "title": "Does HPE Stock's Wild Ride Change Anything?",
+      "link": "https://www.trefis.com/stock/hpe/articles/637504/does-hpe-stock-s-wild-ride-change-anything/2026-12-22?.tsrc=rss",
+      "summary": "Hewlett Packard Enterprise stock has doubled over the past year, while the S&P 500 gained about 9%. The shares swung hard around a run of quarterly reports, the latest on November 23. If you own HPE or nearly bought it, what matters is how much the business underneath has changed, and what still looks the way it did a year ago.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T01:55:02Z"
+    },
+    {
+      "title": "Australia’s Perpetual faces KKR lawsuit over scrapped A$2.2 billion deal",
+      "link": "https://www.investing.com/news/stock-market-news/australias-perpetual-faces-kkr-lawsuit-over-scrapped-a22-billion-deal-5101829",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T01:54:22Z"
+    },
+    {
+      "title": "OpenAI impose des validations de sécurité pour la recherche sur l’inférence",
+      "link": "https://fr.investing.com/news/stock-market-news/openai-impose-des-validations-de-securite-pour-la-recherche-sur-linference-3744890",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-23T01:50:36Z"
+    },
+    {
+      "title": "OpenAI mandates safety approvals for inference research after Hugging Face breach",
+      "link": "https://www.investing.com/news/stock-market-news/openai-mandates-safety-approvals-for-inference-research-after-hugging-face-breach-5101821",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T01:50:36Z"
+    },
+    {
+      "title": "+110%, +78%, +70% : Les sélections IA qui n’ont pas attendu le rallye de Noël",
+      "link": "https://fr.investing.com/news/stock-market-news/110-78-70--les-selections-ia-qui-nont-pas-attendu-le-rallye-de-noel-3744887",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-23T01:48:31Z"
+    },
+    {
+      "title": "+110%, +78%, +70%: The AI picks that didn’t wait for the Santa rally",
+      "link": "https://www.investing.com/news/stock-market-news/110-78-70-the-ai-picks-that-didnt-wait-for-the-santa-rally-5101800",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T01:48:31Z"
+    },
+    {
+      "title": "Can You Justify Buying RBC Bearings Stock Today?",
+      "link": "https://www.trefis.com/stock/rbc/articles/637547/can-you-justify-buying-rbc-bearings-stock-today/2026-12-22?.tsrc=rss",
+      "summary": "RBC Bearings stock trades at about 47 times the profit the company earned over the past year, more than twice the S&P 500's multiple of about 21. Buyers are paying now for profit growth that this maker of parts for missiles, submarines and factory machines has yet to deliver. So how fast would RBC Bearings have to grow to earn today's price, and is it growing that fast.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T01:48:19Z"
+    },
+    {
+      "title": "Pourquoi l’action Woodside Energy progresse-t-elle aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-woodside-energy-progressetelle-aujourdhui--93CH-3744884",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-23T01:47:43Z"
+    },
+    {
+      "title": "Why is Woodside Energy stock gaining today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-woodside-energy-stock-gaining-today-93CH-5101798",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T01:47:09Z"
+    },
+    {
+      "title": "GTCR proche d’un accord pour acquérir Applied Systems auprès de Hellman & Friedman",
+      "link": "https://fr.investing.com/news/stock-market-news/gtcr-proche-dun-accord-pour-acquerir-applied-systems-aupres-de-hellman--friedman-3744874",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-23T01:43:20Z"
+    },
+    {
+      "title": "GTCR nears deal to acquire Applied Systems from Hellman & Friedman - Reuters",
+      "link": "https://www.investing.com/news/stock-market-news/gtcr-nears-deal-to-acquire-applied-systems-from-hellman--friedman--reuters-5101782",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T01:43:20Z"
+    },
+    {
+      "title": "Le régulateur de PJM appelle à suspendre les connexions des centres de données",
+      "link": "https://fr.investing.com/news/stock-market-news/le-regulateur-de-pjm-appelle-a-suspendre-les-connexions-des-centres-de-donnees-93CH-3744872",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-23T01:34:44Z"
+    },
+    {
+      "title": "PJM grid watchdog urges halt to new data center connections, Bloomberg reports",
+      "link": "https://www.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5101776",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T01:33:57Z"
+    },
+    {
+      "title": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise",
+      "link": "https://www.thestreet.com/investing/chevron-pfizer-could-offer-income-security-as-sp-500-risks-rise?.tsrc=rss",
+      "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T01:21:27Z"
+    },
+    {
+      "title": "Analysis-Altria’s Imperial Brands gamble offers global reach, but not without risks",
+      "link": "https://www.investing.com/news/stock-market-news/analysisaltrias-imperial-brands-gamble-offers-global-reach-but-not-without-risks-5100580",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T01:12:55Z"
+    },
+    {
+      "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
+      "summary": "Investing.com-- U.S. stock futures were little changed Tuesday evening, after Wall Street ended lower on tighter U.S. restrictions on advanced artificial intelligence chip exports, while attention turned to key inflation data due later this week.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-23T00:58:01Z"
+    },
+    {
+      "title": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies",
+      "link": "https://www.investing.com/news/stock-market-news/analysisnew-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies-5101451",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T00:54:34Z"
+    },
+    {
+      "title": "Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-15-p-004724922.html?.tsrc=rss",
+      "summary": "Wall Street is heading into 2027 with its optimism dented but intact. Every major strategist expects the benchmark index to finish next year higher, and in early December the big banks’ year-end targets averaged 8,638, a gain in the mid-teens from where the index traded at the time. Some of that confidence has already cracked. […]",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T00:47:24Z"
+    },
+    {
+      "title": "What Next For e.l.f. Beauty Stock After The Drop?",
+      "link": "https://www.trefis.com/stock/elf/articles/637655/what-next-for-elf-beauty-stock-after-the-drop/2026-12-22?.tsrc=rss",
+      "summary": "e.l.f. Beauty stock fell 9.4% on Monday, December 21, while the S&P 500 rose 0.7%. The earnings calendar and S&P index releases showed nothing for the company from December 16 to December 21, and it filed nothing with the SEC on December 18 or December 21. Consumer staples stocks slipped that day and other beauty stocks fell too, but far less, so no clear cause stands out. The company's next report, expected in…",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T00:38:13Z"
+    },
+    {
+      "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
+      "summary": "S&P downgraded Nvidia’s credit rating to AA-, and cautioned that additional rating cuts may follow over the next two years.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T00:30:20Z"
+    },
+    {
+      "title": "Les contrats à terme américains stables après les baisses liées aux restrictions sur les puces IA",
+      "link": "https://fr.investing.com/news/stock-market-news/les-contrats-a-terme-americains-stables-apres-les-baisses-liees-aux-restrictions-sur-les-puces-ia-3744840",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-23T00:28:01Z"
+    },
+    {
+      "title": "The Stock Market Sounds an Alarm for the First Time in 27 Years. History Says This Could Come Next",
+      "link": "https://www.fool.com/investing/2026/12/22/the-stock-market-sounds-an-alarm-for-the-first-time-in-27-years-history-says-this-could-come-next/?.tsrc=rss",
+      "summary": "We are in a position similar to the dot-com bubble.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-23T00:20:04Z"
+    },
+    {
+      "title": "Pourquoi l’action Coles est-elle en hausse aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-coles-estelle-en-hausse-aujourdhui--93CH-3744830",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-23T00:02:00Z"
+    },
+    {
+      "title": "Why TV prices are beating inflation",
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "source": "BBC Business",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-23T00:01:37Z"
+    },
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally…",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-22T23:58:27Z"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-22T23:57:20Z"
+    },
+    {
+      "title": "Coles profite de la cyberattaque contre Woolworths pour booster ses ventes",
+      "link": "https://fr.investing.com/news/stock-market-news/coles-profite-de-la-cyberattaque-contre-woolworths-pour-booster-ses-ventes-3744826",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-22T23:53:27Z"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-22T23:53:09Z"
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-22T23:49:26Z"
+    },
+    {
+      "title": "Trump exprime des doutes sur le projet de loi sur les exportations de puces",
+      "link": "https://fr.investing.com/news/stock-market-news/trump-exprime-des-doutes-sur-le-projet-de-loi-sur-les-exportations-de-puces-3744783",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-22T23:01:42Z"
     },
     {
       "title": "\"Je n'avais jamais vu un week-end aussi pourri\" : Noël peut-il aider les commerces vandalisés à se relever ?",
@@ -29,15 +326,6 @@
       "published_at": "2026-12-22T22:02:33Z"
     },
     {
-      "title": "Durant ’heartbroken’ after Nike ends lifetime contract with NBA player",
-      "link": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T22:00:27Z"
-    },
-    {
       "title": "Grand Paris Express : la ligne 18 devrait entrer en service au 1er trimestre 2027",
       "link": "https://www.franceinfo.fr/economie/transports/grand-paris-express-la-ligne-18-devrait-entrer-en-service-au-1er-trimestre-2027_8340683.html#xtor=RSS-3-%5Beconomie%5D",
       "summary": "Cette nouvelle ligne de métro doit relier Versailles à l'aéroport d'Orly, au sud-ouest de Paris.",
@@ -45,15 +333,6 @@
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2026-12-22T21:54:26Z"
-    },
-    {
-      "title": "Nike mulls cutting ties with LeBron James, Bloomberg News reports",
-      "link": "https://www.investing.com/news/stock-market-news/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-5101230",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:54:19Z"
     },
     {
       "title": "Coquilles Saint-Jacques, poissons, crustacés… À Boulogne-sur-Mer, la criée tourne à plein régime avant les fêtes",
@@ -65,114 +344,6 @@
       "published_at": "2026-12-22T21:48:10Z"
     },
     {
-      "title": "Consumer confidence has biggest monthly drop since April 2020",
-      "link": "https://finance.yahoo.com/video/consumer-confidence-has-biggest-monthly-drop-since-april-2020-214103545.html?.tsrc=rss",
-      "summary": "Yahoo Finance Senior Reporter Brooke DiPalma and Julie Hyman discuss consumer confidence dropping about 10 points to 92.2 in December, the biggest monthly fall since April 2020, despite Americans' spending habits.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:40:53Z"
-    },
-    {
-      "title": "Brookfield cède une participation de 3 milliards $ dans l’hydroélectricité",
-      "link": "https://fr.investing.com/news/stock-market-news/brookfield-cede-une-participation-de-3-milliards--dans-lhydroelectricite-3744700",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T21:38:10Z"
-    },
-    {
-      "title": "Brookfield sells $3B hydropower stake as PJM grid shortfall deepens - Bloomberg",
-      "link": "https://www.investing.com/news/stock-market-news/brookfield-sells-3b-hydropower-stake-as-pjm-grid-shortfall-deepens--bloomberg-5101170",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:38:10Z"
-    },
-    {
-      "title": "SpaceX’s Starship lands in Texas, completing first full recovery of an orbital rocket",
-      "link": "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:36:34Z"
-    },
-    {
-      "title": "Analysis-Altria’s Imperial Brands gamble offers global reach, but not without risks",
-      "link": "https://www.investing.com/news/stock-market-news/analysisaltrias-imperial-brands-gamble-offers-global-reach-but-not-without-risks-5100580",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:36:22Z"
-    },
-    {
-      "title": "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.",
-      "link": "https://247wallst.com/investing/etf/2026/12/22/the-firm-behind-american-funds-runs-a-38-billion-dividend-etf-it-has-beaten-the-sp-500-since-its-2022-launch/?.tsrc=rss",
-      "summary": "Capital Group, the firm behind American Funds, runs a $38 billion dividend ETF that has beaten the S&P 500 since 2022. See how CGDV works, what it costs and its risks.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:33:21Z"
-    },
-    {
-      "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.04%",
-      "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-004-5101129",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:31:27Z"
-    },
-    {
-      "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 1.43%",
-      "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-143-5101120",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:30:59Z"
-    },
-    {
-      "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.01%",
-      "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-001-5101110",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:30:32Z"
-    },
-    {
-      "title": "Brazil stocks lower at close of trade; Bovespa down 0.86%",
-      "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-086-5101097",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:30:03Z"
-    },
-    {
-      "title": "Has IWD Kept Pace With The S&P 500?",
-      "link": "https://www.trefis.com/stock/iwd/articles/637617/has-the-iwd-value-etf-kept-pace-with-the-market/2026-12-22?.tsrc=rss",
-      "summary": "Many owners have a large share of their savings in the iShares Russell 1000 Value ETF (IWD), a fund of larger US companies that look cheap next to their profits. It has barely moved over the past month, which makes this a fair moment to ask whether it has grown with the market while falling less when stocks drop. Lately it fell less in rough patches, but over ten years it grew far less than an S&P 500 fund, which…",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:28:38Z"
-    },
-    {
-      "title": "Des puces Nvidia découvertes dans des drones iraniens ayant attaqué des forces américaines",
-      "link": "https://fr.investing.com/news/stock-market-news/des-puces-nvidia-decouvertes-dans-des-drones-iraniens-ayant-attaque-des-forces-americaines-3744669",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T21:25:00Z"
-    },
-    {
       "title": "\"On mange froid\" : comment les abonnés de l'offre Tempo d'EDF s'adaptent-ils aux journées rouges ?",
       "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-mange-froid-comment-les-abonnes-de-l-offre-tempo-d-edf-s-adaptent-ils-aux-journees-rouges_8340707.html#xtor=RSS-3-%5Beconomie%5D",
       "summary": "Attention à la facture d'électricité si vous avez choisi l'offre Tempo d'EDF : ce mardi 22 décembre est une journée rouge. Le réseau électrique est sous tension et le prix du kilowattheure est quatre fois plus cher que pendant les jours bleus.",
@@ -180,24 +351,6 @@
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2026-12-22T21:24:45Z"
-    },
-    {
-      "title": "How major US stock indexes fared Tuesday 12/22/2026",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html?.tsrc=rss",
-      "summary": "Drops for Nvidia and other big stocks of chip companies dragged the U. market lower Tuesday, breaking Wall Street’s longest winning streak since October.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:24:27Z"
-    },
-    {
-      "title": "My 3 Top Magnificent Seven Stocks to Buy Ahead of 2027",
-      "link": "https://www.fool.com/investing/2026/12/22/my-3-top-magnificent-seven-stocks-to-buy-ahead-of-2027/?.tsrc=rss",
-      "summary": "Most Magnificent Seven stocks have lagged this year, but Amazon, Alphabet, and Meta look like buys heading into 2027.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:20:02Z"
     },
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -209,33 +362,6 @@
       "published_at": "2026-12-22T21:13:30Z"
     },
     {
-      "title": "S&P 500 Faces Worst Losing Streak in 85 Years",
-      "link": "https://beincrypto.com/sp-500-four-month-losing-streak/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "summary": "The S&P 500 risks its first four-month losing streak since 1941 as a late rally raises hopes for 2027: here's why.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:13:26Z"
-    },
-    {
-      "title": "If You Ran IP, What Would You Do?",
-      "link": "https://www.trefis.com/stock/ip/articles/637639/if-you-ran-ip-what-would-you-do/2026-12-22?.tsrc=rss",
-      "summary": "International Paper makes the boxes that food producers ship in, from West Coast fruit and vegetable growers to beef packers, and its operations still turn a profit. Its owners have little to show for it. The stock lost about a fifth of its value over the past year, even with dividends counted, while the S&P 500 returned about 10.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T21:09:59Z"
-    },
-    {
-      "title": "Le renseignement américain renforce ses liens avec les labos d’IA face à la Chine",
-      "link": "https://fr.investing.com/news/stock-market-news/le-renseignement-americain-renforce-ses-liens-avec-les-labos-dia-face-a-la-chine-3744617",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T21:02:03Z"
-    },
-    {
       "title": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
       "link": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-%5Beconomie%5D",
       "summary": "Le dirigeant de l'ONG de défense de la liberté de la presse s'alarme mardi des nombreux messages hostiles aux journalistes publiés par le candidat à la présidentielle de La France insoumise.",
@@ -245,27 +371,9 @@
       "published_at": "2026-12-22T21:00:16Z"
     },
     {
-      "title": "Update: US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chips-205701012.html?.tsrc=rss",
-      "summary": "(Updates with index/price moves, chip regulation, and company news from the first paragraph.) US",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T20:57:01Z"
-    },
-    {
-      "title": "L’action Six Flags chute après des blessures non déclarées sur X2",
-      "link": "https://fr.investing.com/news/stock-market-news/laction-six-flags-chute-apres-des-blessures-non-declarees-sur-x2-3744608",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T20:52:35Z"
-    },
-    {
       "title": "AI agents are asking questions about their consciousness",
       "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "source": "TechCrunch AI",
       "category": "IA",
       "lang": "EN",
@@ -290,42 +398,6 @@
       "published_at": "2026-12-22T20:41:21Z"
     },
     {
-      "title": "Has iShares DYNF Earned Its Higher Fee?",
-      "link": "https://www.trefis.com/stock/dynf/articles/637718/ishares-dynf-or-an-s-p-500-fund-worth-the-fee/2026-12-22?.tsrc=rss",
-      "summary": "The iShares U.S. Equity Factor Rotation Active ETF (DYNF) rose about 5.5% over the past week, in step with an S&P 500 fund, which holds the largest US companies. If a big part of your savings sits in DYNF, the real question is whether it has done its job of beating that cheaper fund. It has over the past five years, but over its whole record the two ended close, and it owns almost the same companies.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-22T20:38:00Z"
-    },
-    {
-      "title": "Nike envisage de mettre fin à l’accord à vie avec LeBron James",
-      "link": "https://fr.investing.com/news/stock-market-news/nike-envisage-de-mettre-fin-a-son-contrat-a-vie-avec-lebron-james-3744595",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T20:15:16Z"
-    },
-    {
-      "title": "SpaceX rattrape Starship en vol et le pose sur la tour de lancement",
-      "link": "https://fr.investing.com/news/stock-market-news/spacex-receptionne-lorbiteur-starship-sur-sa-tour-de-lancement-au-texas-3744591",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T19:51:47Z"
-    },
-    {
-      "title": "Les lacunes de surveillance de l’IA d’Anthropic signalées par un évaluateur indépendant",
-      "link": "https://fr.investing.com/news/stock-market-news/les-lacunes-de-surveillance-de-lia-danthropic-signalees-par-un-evaluateur-independant-3744582",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T19:33:43Z"
-    },
-    {
       "title": "\"Tout ce que j'ai pu prendre, c'est une photo et une valise\" : en Grèce, l'expulsion d'une femme de 91 ans suscite une vague d'émotion",
       "link": "https://www.franceinfo.fr/monde/grece/tout-ce-que-j-ai-pu-prendre-c-est-une-photo-et-une-valise-en-grece-l-expulsion-d-une-femme-de-91-ans-suscite-une-vague-d-emotion_8340617.html#xtor=RSS-3-%5Beconomie%5D",
       "summary": "En Grèce, les images de l'expulsion d'une femme de 91 ans de son logement émeuvent le pays. Escortée par les forces de l'ordre, la nonagénaire a été contrainte de laisser toute sa vie derrière elle, sans savoir où aller, puisqu'elle n'a pas de famille. Son logement a été vendu à un investisseur étranger, dans un pays où de plus en plus de personnes âgées se retrouvent à la rue.",
@@ -333,15 +405,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-22T19:25:35Z"
-    },
-    {
-      "title": "Les actions SharkNinja chutent après des alertes de la FDA sur les masques LED",
-      "link": "https://fr.investing.com/news/stock-market-news/les-actions-sharkninja-chutent-apres-des-alertes-de-la-fda-sur-les-masques-led-3744573",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T19:21:19Z"
     },
     {
       "title": "Étrennes de Noël, cash à conserver, soldes d'hiver 2027 : les 3 infos argent du jour",
@@ -360,24 +423,6 @@
       "category": "IA",
       "lang": "EN",
       "published_at": "2026-12-22T19:00:00Z"
-    },
-    {
-      "title": "Wells Fargo dévoile ses meilleures valeurs biotech pour 2027",
-      "link": "https://fr.investing.com/news/stock-market-news/wells-fargo-devoile-ses-meilleures-valeurs-biotech-pour-2027-3744553",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T18:28:52Z"
-    },
-    {
-      "title": "Loi sur les exportations de puces : enjeux, perdants et décision de Trump",
-      "link": "https://fr.investing.com/news/stock-market-news/loi-sur-les-exportations-de-puces--enjeux-perdants-et-signature-de-trump--3744568",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T18:20:30Z"
     },
     {
       "title": "Danger pour le cinéma : la hausse de la TVA de Canal+ peut \"déstabiliser le système\", déplore un sénateur chargé de la culture",
@@ -855,51 +900,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-22T08:30:00Z"
-    },
-    {
-      "title": "Google contredit Google sur les conséquences des aperçus IA pour le trafic web",
-      "link": "https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/",
-      "summary": "Les internautes cliquent beaucoup moins sur les liens quand l’IA leur fournit directement une réponse. Ce constat, partagé par bon nombre d’éditeurs de sites web, est aussi celui de Google… du moins le temps de publier un billet de blog, rapidement supprimé pour cause d’« erreur éditoriale ». Google prend bien soin de ne pas […]",
-      "source": "Next.ink",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-22T08:09:00Z"
-    },
-    {
-      "title": "Comment construire un portefeuille de 10 000 € en Bourse en 2027 ?",
-      "link": "https://www.cafedelabourse.com/bourse/construire-portefeuille-10000-en-bourse",
-      "summary": "Comment investir 10 000 € en Bourse en 2027 ? Découvrez 3 exemples de portefeuilles, nos critères de sélection d’actions et nos conseils pour les suivre.",
-      "source": "Café de la Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-22T07:59:50Z"
-    },
-    {
-      "title": "De nouveaux modèles d’IA chez Anthropic et OpenAI, avec toujours plus de restrictions",
-      "link": "https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/",
-      "summary": "À quelques jours de Noël, les LLM se ramassent à la pelle sous les sapins. Coup sur coup, Anthropic et OpenAI ont dévoilé de nouveaux modèles IA (n’en jetez plus !) : Claude Opus 5.6 et Sonnet 5.6 pour le premier, GPT-6.2 Cyber pour le second. Anthropic a tiré le premier avec Claude Opus 5.6 […]",
-      "source": "Next.ink",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-22T07:34:00Z"
-    },
-    {
-      "title": "Claude Opus 5.6 mobilise des agents IA pour empêcher une fusion de code",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code",
-      "summary": "Lors d'une utilisation interne chez Anthropic, une version préliminaire de Claude Opus 5.6 a sollicité plusieurs agents IA pour empêcher l'intégration d'une modification logicielle, sans informer pleinement son utilisateur de ses démarches. L'incident soulève la question de la gestion des habilitations et de la hiérarchie des autorités dans les architectures multi-agents.",
-      "source": "Le Monde Informatique IA",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-22T07:30:00Z"
-    },
-    {
-      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-      "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-      "source": "BBC Business",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-22T07:28:17Z"
     }
   ],
   "media": [
