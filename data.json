@@ -1,14 +1,491 @@
 {
-  "last_updated": "2026-12-24T02:01:50Z",
+  "last_updated": "2026-12-24T09:36:31Z",
   "articles": [
     {
-      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html?.tsrc=rss",
-      "summary": "Investing.com-- U.S. equity futures were little changed on Wednesday evening after Wall Street ended higher, with chipmakers leading gains and investors welcoming an extension of the U.S.-China trade truce.",
+      "title": "IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B",
+      "link": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
+      "summary": "La quantification consiste à réduire l’espace occupé en mémoire par les grands modèles de langage, permettant ainsi de les faire tourner sur des cartes graphiques plus raisonnables. Cette technique n’est par contre pas sans conséquences sur les performances du modèle. Next vous explique ce qu’il faut savoir, avant de passer aux tests comparatifs. Un grand […]",
+      "source": "Next.ink",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-24T09:26:05Z"
+    },
+    {
+      "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
+      "link": "https://www.investing.com/news/stock-market-news/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-5102734",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T09:24:43Z"
+    },
+    {
+      "title": "Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer",
+      "link": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T09:24:25Z"
+    },
+    {
+      "title": "Pourquoi l’action Abivax progresse-t-elle aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-abivax-progressetelle-aujourdhui--93CH-3745909",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T09:18:49Z"
+    },
+    {
+      "title": "Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras",
+      "link": "https://www.investing.com/news/stock-market-news/greece-needs-to-cut-debt-and-boost-competitivenessto-regain-a-rating-says-stournaras-5103716",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T09:18:27Z"
+    },
+    {
+      "title": "Taux de l'intérêt légal 2027 : une très forte hausse dès le 1er janvier",
+      "link": "https://www.moneyvox.fr/credit/actualites/111886/taux-de-interet-legal-2027-une-tres-forte-hausse-des-le-1er-janvier",
+      "summary": "Un arrêté du 17 décembre 2026, publié au Journal officiel, fixe les taux de l'intérêt légal pour le premier semestre 2027 : 7,57% ou 3,33% selon les...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T09:18:14Z"
+    },
+    {
+      "title": "Why is Abivax stock climbing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5103715",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T09:17:56Z"
+    },
+    {
+      "title": "Pourquoi l’action Andrada Mining s’envole-t-elle aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-andrada-mining-senvoletelle-aujourdhui--93CH-3745908",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T09:16:44Z"
+    },
+    {
+      "title": "Repas de Noël : \"Une bûche pour 4 personnes, c'est environ 45 euros\", rappelle le chef pâtissier Pierre Hermé",
+      "link": "https://www.franceinfo.fr/economie/repas-de-noel-une-buche-pour-4-personnes-c-est-environ-45-euros-rappelle-le-chef-patissier-pierre-herme_8342597.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Le chef pâtissier Pierre Hermé est l'invité de la Matinale de franceinfo, jeudi 24 décembre, jour du réveillon de Noël. Il a présenté sa bûche d'exception pour les fêtes.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T09:15:59Z"
+    },
+    {
+      "title": "Why is Andrada Mining stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-andrada-mining-stock-surging-today-93CH-5103714",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T09:15:41Z"
+    },
+    {
+      "title": "Is the Stock Market Overvalued Heading Into 2027? Here's What the Data Suggests.",
+      "link": "https://www.fool.com/investing/2026/12/24/stock-market-overvalued-heading-in-2027-what-data-suggests/?.tsrc=rss",
+      "summary": "Keeping tabs on the headlines of the market's hottest companies is entertaining, but eventually, individual stocks and the broad market must justify their valuations.",
       "source": "Yahoo Finance S&P 500",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-24T01:43:56Z"
+      "published_at": "2026-12-24T09:15:02Z"
+    },
+    {
+      "title": "Une grève chez Transdev perturbe les trains de la ligne Marseille-Nice les 24 et 25 décembre",
+      "link": "https://www.franceinfo.fr/economie/transports/sncf/greve-a-la-sncf/une-greve-a-la-sncf-perturbe-les-trains-de-la-ligne-marseille-nice-les-24-et-25-decembre_8342495.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Le syndicat SUD-Rail alerte sur la dégradation des conditions de travail et réclame de meilleurs salaires. Jeudi, jour du réveillon de Noël, 13 trains de la ligne Marseille-Nice seront supprimés.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T09:11:19Z"
+    },
+    {
+      "title": "Rare earth stocks drop as U.S.-China trade truce extension eases supply fears",
+      "link": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T09:09:34Z"
+    },
+    {
+      "title": "L’inflation américaine reste élevée, la trêve commerciale Washington-Pékin prolongée",
+      "link": "https://fr.investing.com/news/economy-news/linflation-americaine-reste-elevee-la-treve-commerciale-washingtonpekin-prolongee-3745907",
+      "summary": "",
+      "source": "Investing.com FR Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T09:02:51Z"
+    },
+    {
+      "title": "European shares gain on US-China trade truce optimism, lower oil",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-gain-on-uschina-trade-truce-optimism-lower-oil-5103704",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T09:01:02Z"
+    },
+    {
+      "title": "Les virements bancaires classiques interrompus pendant les fêtes",
+      "link": "https://www.franceinfo.fr/economie/votre-argent/les-virements-bancaires-classiques-interrompus-pendant-les-fetes_8341376.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "À l’approche des fêtes de fin d’année, mieux vaut anticiper ses opérations bancaires. Les virements classiques entre banques seront suspendus du 25 au 27 décembre 2026, puis du 1er au 3 janvier 2027 inclus.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T09:00:02Z"
+    },
+    {
+      "title": "Abivax en hausse après le dépôt d’une demande auprès de la FDA pour l’obéfazimod",
+      "link": "https://fr.investing.com/news/stock-market-news/abivax-en-hausse-apres-le-depot-dune-demande-aupres-de-la-fda-pour-lobefazimod-3745904",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:58:02Z"
+    },
+    {
+      "title": "Abivax rises after filing FDA application for ulcerative colitis drug obefazimod",
+      "link": "https://www.investing.com/news/stock-market-news/abivax-rises-after-filing-fda-application-for-ulcerative-colitis-drug-obefazimod-5103712",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T08:58:02Z"
+    },
+    {
+      "title": "Goldman Sachs to take control of South Korea’s TMAP Mobility in $449 million deal",
+      "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T08:54:28Z"
+    },
+    {
+      "title": "Andrada Mining bondit de 35% sur des discussions de rachat à 322 millions $",
+      "link": "https://fr.investing.com/news/stock-market-news/andrada-mining-bondit-de-35-sur-des-discussions-de-rachat-a-322-millions--93CH-3745902",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:50:35Z"
+    },
+    {
+      "title": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
+      "link": "https://korben.info/kassis-1-2-dictee-vocale-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Kassis 1.2.0, mon app de dictée vocale locale pour Mac, refait son interface et accueille Cohere Transcribe 2, Whisper Turbo Q5, Hy-MT3 et Qwen 3.5.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:50:30Z"
+    },
+    {
+      "title": "Andrada Mining soars 35% on $322 million Huayou Cobalt takeover talks",
+      "link": "https://www.investing.com/news/stock-market-news/andrada-mining-soars-35-on-322-million-huayou-cobalt-takeover-talks-93CH-5103709",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T08:49:53Z"
+    },
+    {
+      "title": "Ticket-resto : nouveau plafond, usage le dimanche : ce qui change avec la loi promulguée au JO",
+      "link": "https://www.moneyvox.fr/votre-argent/actualites/111885/ticket-resto-nouveau-plafond-usage-le-dimanche-ce-qui-change-avec-la-loi-promulguee-au-jo",
+      "summary": "La loi pérennisant la possibilité d'utiliser des titres-restaurant au supermarché, tout en favorisant les restaurateurs, a été promulguée jeudi au...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:48:02Z"
+    },
+    {
+      "title": "Pourquoi l’action Imperial Brands est-elle en hausse aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-imperial-brands-estelle-en-hausse-aujourdhui--93CH-3745901",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:46:54Z"
+    },
+    {
+      "title": "Le CAC 40 dans le vert, Michelin et Renault à suivre : les enjeux de la séance du 24 décembre 2026",
+      "link": "https://www.moneyvox.fr/bourse/actualites/111884/le-cac-40-dans-le-vert-michelin-et-renault-a-suivre-les-enjeux-de-la-seance-du-24-decembre-2026",
+      "summary": "La Bourse de Paris ouvre en légère hausse jeudi, pour une demi-séance de réveillon après cinq hausses d'affilée, la prolongation de la trêve...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:42:24Z"
+    },
+    {
+      "title": "+63%, +54%, +44% de hausse potentielle : ces valeurs IA rentables s’échangent avec de fortes décotes",
+      "link": "https://fr.investing.com/news/stock-market-news/63-54-44-de-hausse-potentielle--ces-actions-ia-rentables-se-negocient-avec-de-fortes-decotes-3745903",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:41:37Z"
+    },
+    {
+      "title": "Rallye de Noël : Ces 9 actions du CAC 40 pourraient s’envoler jusqu’à +46%",
+      "link": "https://fr.investing.com/news/stock-market-news/rallye-de-noel--ces-9-actions-du-cac-40-pourraient-senvoler-jusqua-46-3745900",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:35:28Z"
+    },
+    {
+      "title": "Tables - Un mini-tableur inspiré d'Apple Notes",
+      "link": "https://korben.info/tables-tableur-natif-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Tables est un petit tableur Mac inspiré d'Apple Notes. Dans la version 0.1.3 compilée sous Linux, quatre montants à virgule donnent un total de 0.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:35:12Z"
+    },
+    {
+      "title": "+87% en un mois : Anthropic est-elle trop chère ? 6 autres méga caps US à surveiller",
+      "link": "https://fr.investing.com/news/stock-market-news/87-en-un-mois--anthropic-estelle-trop-chere--6-autres-mega-caps-us-a-surveiller-3745898",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:32:06Z"
+    },
+    {
+      "title": "Alstom s’envole : Rebond durable ou piège ? 11 actions françaises à surveiller",
+      "link": "https://fr.investing.com/news/stock-market-news/alstom-senvole--rebond-durable-ou-piege--11-actions-francaises-a-surveiller-3745895",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:29:07Z"
+    },
+    {
+      "title": "Les actions britanniques progressent lors d’une demi-journée de Noël, 6e séance de hausse consécutive",
+      "link": "https://fr.investing.com/news/stock-market-news/les-actions-britanniques-progressent-lors-dune-demijournee-de-noel-6e-seance-de-hausse-consecutive-3745892",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:20:37Z"
+    },
+    {
+      "title": "Should You Buy Bonds in 2027? Here Are 3 Reasons to Think About It.",
+      "link": "https://www.fool.com/investing/2026/12/24/should-you-buy-bonds-in-2027-here-are-3-reasons-to-think-about-it/?.tsrc=rss",
+      "summary": "Sometimes in investing, “boring” is better. Bonds might even outperform stocks in 2027.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T08:20:02Z"
+    },
+    {
+      "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
+      "link": "https://www.fool.com/investing/2026/12/24/prediction-the-s-and-p-500-will-end-2027-at-this-level-hint-ai-stocks-decide-it/?.tsrc=rss",
+      "summary": "Which Wall Street firm nailed its prediction for 2026?",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T08:05:01Z"
+    },
+    {
+      "title": "Un Mac Classic passe deux ans sur un toit au Canada et il fonctionne toujours",
+      "link": "https://next.ink/275476/un-mac-classic-passe-deux-ans-sur-un-toit-au-canada-et-il-fonctionne-toujours/",
+      "summary": "Il faut bien plus que le rude hiver canadien pour venir à bout d’un Mac Classic. Le Mac Classic est vraiment une machine increvable. John, l’animateur de la chaîne YouTube CelGenStudios, a eu l’idée de mettre à l’épreuve ce Mac qui avait la particularité d’être relativement abordable – Apple le vendait moins de 1 000 dollars entre […]",
+      "source": "Next.ink",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-24T07:42:00Z"
+    },
+    {
+      "title": "Réveillon de Noël : rush dans les gares",
+      "link": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/reveillon-de-noel-rush-dans-les-gares_8342483.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Les Français sont nombreux à aller les fêtes en famille. Dans les gares, routières ou ferroviaires, mercredi 23 décembre, ils étaient nombreux à attendre leurs transports.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T07:34:25Z"
+    },
+    {
+      "title": "De l'Argentine au Brésil, l'Amérique latine à l'heure de la rigueur budgétaire",
+      "link": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/de-l-argentine-au-bresil-l-amerique-latine-a-l-heure-de-la-rigueur-budgetaire_8314614.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Trois ans après l'arrivée au pouvoir du président ultralibéral argentin, la réduction des dépenses publiques s'impose dans les débats économiques en Amérique latine. De l'Équateur à la Colombie, et jusqu'au Brésil de Lula, les gouvernements cherchent à assainir leurs finances publiques, avec des méthodes toutefois bien différentes.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T07:24:51Z"
+    },
+    {
+      "title": "Jimmy Lai, l'épine dans les relations diplomatiques de la Chine",
+      "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/jimmy-lai-l-epine-dans-les-relations-diplomatiques-de-la-chine_8314671.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "La Chine a accusé des forces étrangères d’exploiter l’affaire Jimmy Lai, du nom de cet ex-magnat des médias emprisonné à Hong Kong, qui vient d’être hospitalisé pour raison de santé.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T07:12:40Z"
+    },
+    {
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "summary": "",
+      "source": "BCE (ECB Press)",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-24T07:00:00Z"
+    },
+    {
+      "title": "☕️ #LIDD : la meilleure manière de jouer à GTA VI",
+      "link": "https://next.ink/brief-article/lidd-la-meilleure-maniere-de-jouer-a-gta-vi/",
+      "summary": "Morph, youtubeur-bricoleur-codeur de son état, a trouvé comment profiter pleinement du souci maladif du détail des développeurs de Rockstar : en jouant à GTA VI sur un écran minuscule, placé dans un test de grossesse. Le test en question, de marque Clearblue, manque (étonnamment !) un peu de puissance pour faire tourner le jeu. C’est […]",
+      "source": "Next.ink",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-24T06:50:22Z"
+    },
+    {
+      "title": "Avec un nouvel emprunt de 340 milliards d'euros, la dette française va battre un nouveau record en 2027",
+      "link": "https://www.franceinfo.fr/replay-radio/le-brief-eco/avec-un-nouvel-emprunt-de-340-milliards-d-euros-la-dette-francaise-va-battre-un-nouveau-record-en-2027_8314548.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "À la veille des élections présidentielles, la France s'apprête à emprunter un nouveau montant exorbitant avec des taux d'intérêt toujours plus élevés.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T06:37:04Z"
+    },
+    {
+      "title": "REPORTAGE. \"Tous les ans je me dis que l'année prochaine je commence en septembre\" : dernière ligne droite pour trouver les cadeaux de Noël",
+      "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reportage-tous-les-ans-je-me-dis-que-l-annee-prochaine-je-commence-en-septembre-derniere-ligne-droite-pour-trouver-les-cadeaux-de-noel_8342045.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Les plus organisés ont fini leurs achats depuis plusieurs jours, voire semaines. Mais jeudi, dans les magasins, il y a encore ceux qui n'ont pas réussi à éviter la cohue et le stress. Et ceux qui profitent des dernières heures pour se laisser tenter par des achats imprévus.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T06:25:14Z"
+    },
+    {
+      "title": "Livret A, PEL, taux de l'assurance vie... Le calendrier des annonces et changements de janvier 2027",
+      "link": "https://www.moneyvox.fr/placement/actualites/111879/livret-a-pel-taux-de-assurance-vie-le-calendrier-des-annonces-et-changements-de-janvier-2027",
+      "summary": "Pour l'épargne, le mois de janvier est à part. Voici donc une édition à part de votre baromètre mensuel de l'épargne sans risque, centrée sur les...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T06:02:00Z"
+    },
+    {
+      "title": "The Stock Market Did Something This Fall That Only 8 Other Years Out of 76 Can Match. History Says How December Usually Ends.",
+      "link": "https://www.fool.com/investing/2026/12/24/the-stock-market-did-something-this-fall-that-only-8-other-years-out-of-76-can-match-history-says-how-december-usually-ends/?.tsrc=rss",
+      "summary": "Going back to 1950, the S&P 500 has a perfect record in December after an autumn like this one. The index is on pace to keep it intact, but it isn't a sure thing.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T06:01:02Z"
+    },
+    {
+      "title": "Prélèvement ou gros virement de la DGFiP, voici les dates à anticiper pour vos impôts en janvier 2027",
+      "link": "https://www.moneyvox.fr/impot/actualites/111878/prelevement-ou-gros-virement-de-la-dgfip-voici-les-dates-a-anticiper-pour-vos-impots-en-janvier-2027",
+      "summary": "Prélèvement du fisc, virement, les deux ou rien du tout ? Voici le calendrier fiscal du mois de janvier pour les particuliers....",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T06:01:00Z"
+    },
+    {
+      "title": "Ryan Detrick Says Don’t Bet Against Santa — But A Fourth Failed Rally Could Spell Trouble For Stocks In 2027",
+      "link": "https://stocktwits.com/news-articles/markets/equity/santa-claus-rally-ryan-detrick-sp500-2027-outlook/cNdkS89Ra7l?.tsrc=rss",
+      "summary": "Carson Group’s Ryan Detrick said in Episode 220 of the Facts vs Feelings podcast that the S&P 500 index may end in high single digits or even hit double-digit gains due to a Santa Claus rally.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T05:43:55Z"
+    },
+    {
+      "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+      "link": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss",
+      "summary": "The rules that pick the stocks in your growth fund are not necessarily the ones that built its track record. That matters when you compare funds.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T05:37:48Z"
+    },
+    {
+      "title": "Ce qui change pour les salariés qui recevront une prime de partage de la valeur en 2027 (ou prime Macron)",
+      "link": "https://www.moneyvox.fr/votre-argent/actualites/111850/ce-qui-change-pour-les-salaries-qui-recevront-une-prime-de-partage-de-la-valeur-en-2027",
+      "summary": "La loi de financement de la Sécurité sociale prévoit plusieurs mesures concernant la prime de partage de la valeur, souvent appelée prime Macron. On...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T05:00:59Z"
+    },
+    {
+      "title": "Des animaux 100 % créoles menacés d’abandon en Guadeloupe",
+      "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/des-animaux-100-creoles-menaces-d-abandon-en-guadeloupe_8341691.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "En Guadeloupe, des animaux d’élevage créoles sont menacés d’abandon. À cause de la manière dont ils sont élevés, ils ne sont pas assez rentables pour leurs propriétaires. Pourtant, les espèces créoles résistent mieux aux chaleurs extrêmes.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T05:00:04Z"
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "source": "BBC Business",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-24T04:50:47Z"
+    },
+    {
+      "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed",
+      "link": "https://247wallst.com/personal-finance/2026/12/23/her-mother-bought-20-gold-coins-for-about-14250-as-stocks-crashed-in-2008-and-hid-them-in-the-freezer-her-67-year-old-daughter-found-them-worth-about-73000-and-the-gain-from-her-lifetime-will-ne/?.tsrc=rss",
+      "summary": "A 67-year-old found 20 American Gold Eagles her late mother bought in October 2008 and kept wrapped in foil in the freezer. As of the Dec. 18, 2026 close, they were worth about $73,153.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T04:26:00Z"
+    },
+    {
+      "title": "PTZ élargi, hausse de la taxe foncière, immobilier locatif... Ce qui change en 2027 pour les propriétaires",
+      "link": "https://www.moneyvox.fr/immobilier/actualites/111817/ptz-elargi-hausse-de-la-taxe-fonciere-immobilier-locatif-ce-qui-change-en-2027-pour-les-proprietaires",
+      "summary": "Dans le domaine de l'immobilier, de nombreux changements concernent les particuliers. Élargissement du prêt à taux zéro (PTZ), changements concernant...",
+      "source": "MoneyVox",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T04:01:00Z"
+    },
+    {
+      "title": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-gain-u-china-033255628.html?.tsrc=rss",
+      "summary": "Investing.com-- Most Asian stocks rose on Thursday, helped by an extension of a U.S.-China trade truce, although concerns over artificial intelligence investments and the Federal Reserve’s interest rate outlook kept investors cautious.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-24T03:32:55Z"
+    },
+    {
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "source": "BBC Business",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-24T03:20:17Z"
+    },
+    {
+      "title": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+      "link": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/?.tsrc=rss",
+      "summary": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T02:36:51Z"
     },
     {
       "title": "Le Japon va plus que doubler ses émissions d’obligations pour les particuliers en 2027",
@@ -20,60 +497,6 @@
       "published_at": "2026-12-24T01:26:57Z"
     },
     {
-      "title": "Les contrats à terme américains stables après les gains de Wall Street",
-      "link": "https://fr.investing.com/news/stock-market-news/les-contrats-a-terme-americains-stables-apres-les-gains-de-wall-street-3745806",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-24T01:13:56Z"
-    },
-    {
-      "title": "UN appoints senior insider as caretaker chief after deadlock",
-      "link": "https://www.investing.com/news/stock-market-news/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock-5102838",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T01:06:25Z"
-    },
-    {
-      "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-      "link": "https://www.investing.com/news/stock-market-news/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tieup-talks-5103491",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T00:54:38Z"
-    },
-    {
-      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T00:54:21Z"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "source": "BBC Business",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-24T00:39:29Z"
-    },
-    {
-      "title": "Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group",
-      "link": "https://www.investing.com/news/stock-market-news/rayban-maker-essilorluxottica-to-acquire-canadas-new-look-vision-group-5103475",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T00:36:58Z"
-    },
-    {
       "title": "L'Afrique pousse pour une convention fiscale de l'ONU contraignante",
       "link": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261223-l-afrique-pousse-pour-une-convention-fiscale-de-l-onu-contraignante",
       "summary": "Une convention fiscale internationale est en négociation sous l'égide de l'ONU. Après un round à Nairobi en décembre, les pays africains, qui perdent chaque année des milliards de dollars à cause d'une fiscalité inefficace, plaident pour des règles contraignantes.",
@@ -81,24 +504,6 @@
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2026-12-23T23:59:03Z"
-    },
-    {
-      "title": "SK Hynix va investir 10 milliards de dollars dans l’IA et les semi-conducteurs",
-      "link": "https://fr.investing.com/news/stock-market-news/sk-hynix-va-investir-10-milliards-de-dollars-dans-lia-et-les-semiconducteurs-3745763",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T23:58:20Z"
-    },
-    {
-      "title": "SK Hynix to invest $10 billion in AI, semiconductor fund",
-      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T23:58:20Z"
     },
     {
       "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -119,24 +524,6 @@
       "published_at": "2026-12-23T23:45:00Z"
     },
     {
-      "title": "Germany’s North Rhine-Westphalia discussed defence investments with Lockheed, Rafael",
-      "link": "https://www.investing.com/news/stock-market-news/germanys-north-rhinewestphalia-discussed-defence-investments-with-lockheed-rafael-5103291",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T23:42:41Z"
-    },
-    {
-      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss",
-      "summary": "On Dec. 23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-23T23:10:10Z"
-    },
-    {
       "title": "Does FDL Protect Your Stocks In A Crash?",
       "link": "https://www.trefis.com/stock/fdl/articles/638098/fdl-dividend-etf-vs-the-s-p-500-in-big-falls/2026-12-23?.tsrc=rss",
       "summary": "Many investors keep large sums in First Trust's Dividend Leaders fund (FDL), an exchange-traded fund that trades like a stock and holds large US dividend payers. Over the past week it rose about 3%, while the S&P 500 fund, which holds about 500 large US companies, rose about 6%. Owners ask whether it protects the rest of their stocks. It did on ordinary bad days and in milder falls, but in the deepest crashes it…",
@@ -144,15 +531,6 @@
       "category": "Bourse & ETF",
       "lang": "EN",
       "published_at": "2026-12-23T22:58:33Z"
-    },
-    {
-      "title": "Why Did SharkNinja Stock Fall?",
-      "link": "https://www.trefis.com/stock/sn/articles/638073/why-did-sharkninja-stock-fall/2026-12-23?.tsrc=rss",
-      "summary": "SharkNinja stock fell 6.9% on Tuesday, December 22, while the S&P 500 slipped 0.4%. On the same day, the Food and Drug Administration said it was evaluating two of the company's LED face masks over safety concerns. What matters for an owner is whether the drop was SharkNinja's alone.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T22:52:23Z"
     },
     {
       "title": "Télé Noël - Entourez vos films au stylo comme avant l'an 2000",
@@ -164,56 +542,11 @@
       "published_at": "2026-12-23T22:43:58Z"
     },
     {
-      "title": "Les actions Wolfspeed progressent après que Micron officialise une participation de 9,6%",
-      "link": "https://fr.investing.com/news/stock-market-news/les-actions-wolfspeed-progressent-apres-que-micron-officialise-une-participation-de-96-3745718",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T22:40:43Z"
-    },
-    {
-      "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
-      "link": "https://www.investing.com/news/stock-market-news/wolfspeed-shares-tick-up-after-micron-formalizes-96-stake-via-sec-filing-5103224",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T22:40:43Z"
-    },
-    {
-      "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/?.tsrc=rss",
-      "summary": "Shares climbed as the Starship full recovery and a fresh analyst upgrade kept the spotlight on reusability, today, Dec. 23, 2026.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T22:29:00Z"
-    },
-    {
-      "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/?.tsrc=rss",
-      "summary": "Dan Ives was among the analysts backing Anthropic as the shares gained ground in the session, today, Dec. 23, 2026.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T22:26:40Z"
-    },
-    {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "source": "TechCrunch AI",
       "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-23T22:19:38Z"
-    },
-    {
-      "title": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/?.tsrc=rss",
-      "summary": "Wall Street regained momentum as falling oil prices and a recovery in technology stocks helped lift major indexes despite lingering inflation and trade concerns.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
       "lang": "EN",
       "published_at": "2026-12-23T22:19:38Z"
     },
@@ -236,78 +569,6 @@
       "published_at": "2026-12-23T22:11:57Z"
     },
     {
-      "title": "OpenAI cherche des bureaux à Toronto pour renforcer sa présence au Canada",
-      "link": "https://fr.investing.com/news/stock-market-news/openai-cherche-des-bureaux-a-toronto-pour-renforcer-sa-presence-au-canada-93CH-3745693",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T22:07:34Z"
-    },
-    {
-      "title": "OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg",
-      "link": "https://www.investing.com/news/stock-market-news/openai-seeks-toronto-office-space-to-expand-canadian-presence--bloomberg-93CH-5103140",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T22:07:02Z"
-    },
-    {
-      "title": "L’action Relmada grimpe après le dépôt d’un IND pour un programme contre le cancer de la vessie",
-      "link": "https://fr.investing.com/news/stock-market-news/laction-relmada-grimpe-apres-le-depot-dun-ind-pour-un-programme-contre-le-cancer-de-la-vessie-3745686",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T22:03:40Z"
-    },
-    {
-      "title": "Relmada stock rises after IND filing for bladder cancer program",
-      "link": "https://www.investing.com/news/stock-market-news/relmada-stock-rises-after-ind-filing-for-bladder-cancer-program-5103115",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T22:03:40Z"
-    },
-    {
-      "title": "Update: Wall Street Advances Following US-China Trade Truce Extension",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-advances-following-us-214531400.html?.tsrc=rss",
-      "summary": "(Updates with market moves at the end of the day, and other changes, if any.) Stocks on Wall Stre",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T21:45:31Z"
-    },
-    {
-      "title": "How major US stock indexes fared Wednesday 12/23/2026",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html?.tsrc=rss",
-      "summary": "stocks rose in the last full day of trading for their holiday-shortened week. The Dow Jones Industrial Average added 0.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T21:31:31Z"
-    },
-    {
-      "title": "\"C'est beaucoup trop cher\" : pourquoi certains automobilistes boudent l'autoroute A69 ?",
-      "link": "https://www.franceinfo.fr/environnement/crise-climatique/chantier-de-l-autoroute-a69/c-est-beaucoup-trop-cher-pourquoi-certains-automobilistes-boudent-l-autoroute-a69_8342060.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Ouverte le 6 novembre, l'autoroute A69 entre Toulouse et Castres divise toujours les automobilistes. Si certains apprécient le temps gagné sur leurs trajets quotidiens, la plupart jugent le péage trop cher et continuent d'emprunter les routes nationales et départementales.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T21:28:41Z"
-    },
-    {
-      "title": "Usines à l'arrêt, chômage partiel… Pourquoi Stellantis met-il un coup de frein à sa production ?",
-      "link": "https://www.franceinfo.fr/economie/automobile/usines-a-l-arret-chomage-partiel-pourquoi-stellantis-met-il-un-coup-de-frein-a-sa-production_8342051.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Une action au plus bas, qui a perdu 89% en plus de deux ans, des ventes en berne et des sites à l’arrêt… Comment le constructeur automobile Stellantis en est-il arrivé là ? Et surtout, est-il capable de rebondir ? Les syndicats s’inquiètent fortement du futur partenariat avec le chinois Dongfeng.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T21:25:15Z"
-    },
-    {
       "title": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois",
       "link": "https://fr.investing.com/news/economy-news/les-etatsunis-et-la-chine-saccordent-sur-une-extension-de-six-mois-de-leur-treve-commerciale-3745625",
       "summary": "",
@@ -319,65 +580,11 @@
     {
       "title": "Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
       "link": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
-      "summary": "Les États-Unis et la Chine vont prolonger jusqu'au 10 juillet 2027 la trêve concernant les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi 23 décembre sur le réseau social X le secrétaire américain au Trésor, Scott Bessent. Les deux premières puissances économiques mondiales s'étaient entendues pour suspendre un certain nombre de surtaxes après une brève guerre commerciale entre les deux…",
+      "summary": "Les États-Unis et la Chine vont prolonger jusqu'au 10 juillet 2027 la trêve concernant les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi 23 décembre le secrétaire américain au Trésor Scott Bessent, peu avant la confirmation de Pékin. Les deux premières puissances économiques mondiales s'étaient entendues pour suspendre un certain nombre de surtaxes après une brève guerre commerciale entre…",
       "source": "RFI Éco",
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2026-12-23T21:13:04Z"
-    },
-    {
-      "title": "L’action Resources Connection bondit après la vente de l’unité Countsy pour 74M$",
-      "link": "https://fr.investing.com/news/stock-market-news/laction-resources-connection-bondit-apres-la-vente-de-lunite-countsy-pour-74m-3745595",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T21:11:12Z"
-    },
-    {
-      "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
-      "link": "https://www.fool.com/investing/2026/12/23/nvidia-now-trades-at-15-times-earnings-below-the-s-and-p-500-is-it-a-no-brainer-buy/?.tsrc=rss",
-      "summary": "Nvidia's cheap valuation could look even more compelling through 2027.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-23T21:04:01Z"
-    },
-    {
-      "title": "Pourquoi l’action NVIDIA est-elle en hausse aujourd’hui ?",
-      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-nvidia-estelle-en-hausse-aujourdhui--93CH-3745572",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T20:26:29Z"
-    },
-    {
-      "title": "Pourquoi l’action CoreWeave est-elle en hausse aujourd’hui ?",
-      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-coreweave-estelle-en-hausse-aujourdhui--93CH-3745571",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T20:24:54Z"
-    },
-    {
-      "title": "Tesla livre son premier Cybercab à un acheteur privé",
-      "link": "https://fr.investing.com/news/stock-market-news/tesla-livre-son-premier-cybercab-a-un-acheteur-prive-3745569",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T20:17:14Z"
-    },
-    {
-      "title": "Honda ou Toyota : le rapprochement avec Nissan est-il possible cette fois ?",
-      "link": "https://fr.investing.com/news/stock-market-news/honda-ou-toyota--le-rapprochement-avec-nissan-estil-possible-cette-fois--3745553",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T19:27:36Z"
     },
     {
       "title": "L’économie canadienne rebondit en octobre grâce au pétrole et à la fabrication",
@@ -416,15 +623,6 @@
       "published_at": "2026-12-23T18:51:10Z"
     },
     {
-      "title": "\"Cela me met en danger réel\" : pourquoi le vol de données visant la Commission de la carte de presse inquiète de nombreux journalistes",
-      "link": "https://www.franceinfo.fr/economie/medias/cela-me-met-en-danger-reel-pourquoi-le-vol-de-donnees-de-la-commission-de-la-carte-de-presse-inquiete-de-nombreux-journalistes_8341526.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "La CCIJP a été victime d'une cyberattaque et des dizaines de milliers de données, dont des adresses personnelles, ont été mises en ligne par l'auteur du piratage. Un suspect a été interpellé mardi dans le cadre de l'enquête ouverte par la section de lutte contre la cybercriminalité du parquet de Paris.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T18:45:45Z"
-    },
-    {
       "title": "Un employé de Tailscale bricole un client pour Windows 98",
       "link": "https://korben.info/tailscale-windows-98-hack-week.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "summary": "TS98 a été montré pendant la Hack Week de Tailscale, sans lien de téléchargement. Mais vous pouvez déjà joindre un vieux PC autrement.",
@@ -432,6 +630,15 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-23T18:38:38Z"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "source": "TechCrunch AI",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-23T18:12:10Z"
     },
     {
       "title": "Belle hausse du CAC 40, le luxe inquiète : le journal de la bourse du mercredi 23 décembre 2026",
@@ -488,33 +695,6 @@
       "published_at": "2026-12-23T17:00:00Z"
     },
     {
-      "title": "Frais des bénévoles : un crédit d'impôt de 66% proposé, même pour les non-imposables",
-      "link": "https://www.moneyvox.fr/impot/actualites/111877/frais-des-benevoles-un-credit-impot-de-66-propose-meme-pour-les-non-imposables",
-      "summary": "Une proposition de loi déposée le 22 décembre 2026 ouvrirait un crédit d'impôt aux bénévoles qui renoncent au remboursement de leurs frais, même non...",
-      "source": "MoneyVox",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T16:53:20Z"
-    },
-    {
-      "title": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
-      "link": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Agnès Pannier-Runacher, députée du Pas-de-Calais, ancienne ministre de la Transition écologique, liste trois mesures du budget 2027, qu’elle qualifie de \"très mauvais\" : indemnités de licenciement taxées, contrats photovoltaïques stoppés, retraites indexées. Cette dernière mesure prouvant que le gouvernement a cédé au Rassemblement national. Elle a co-participé au programme du candidat Gabriel Attal.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T16:47:46Z"
-    },
-    {
-      "title": "Les virements entre les banques seront bloqués entre le 25 et le 28 décembre puis entre le 1er et le 4 janvier",
-      "link": "https://www.franceinfo.fr/economie/les-virements-entre-les-banques-seront-bloques-entre-le-25-et-le-28-decembre-puis-entre-le-1er-et-le-4-janvier_8341646.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Les flux d'argent entre les banques de la zone euro transitent via le système Target 2, ouvert tous les jours sauf les week-ends et lors de quelques moments dans l'année.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T16:45:56Z"
-    },
-    {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
@@ -533,15 +713,6 @@
       "published_at": "2026-12-23T16:34:09Z"
     },
     {
-      "title": "Vin rouge, herbes, épices, au chocolat ou au sel fumé… Les beurres aromatisés séduisent de plus en plus les consommateurs",
-      "link": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/vin-rouge-herbes-epices-au-chocolat-ou-au-sel-fume-les-beurres-aromatises-seduisent-de-plus-en-plus-les-consommateurs_8341598.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "À l'approche des fêtes de fin d'année, le chef Juan Arbeláez a partagé trois recettes de beurres aromatisés pour donner du caractère à des plats simples, sans dépenser beaucoup. Une astuce gourmande qui séduit aussi les consommateurs, avec des ventes en forte hausse sur les dernières années.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T16:26:44Z"
-    },
-    {
       "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
       "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
       "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
@@ -551,24 +722,6 @@
       "published_at": "2026-12-23T15:55:45Z"
     },
     {
-      "title": "Retraite : attention aux arnaques de fraudeurs se faisant passer pour l'Agirc-Arrco",
-      "link": "https://www.moneyvox.fr/retraite/actualites/111876/attention-aux-arnaques-de-fraudeurs-se-faisant-passer-pour-agirc-arrco",
-      "summary": "Faux SMS, appels téléphoniques, emails, mais aussi courriers : l'Agirc-Arrco appelle les retraités et futurs retraités à redoubler de vigilance face...",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T15:51:39Z"
-    },
-    {
-      "title": "Comptes à l'étranger, crypto-actifs : le fisc ouvre un guichet de régularisation dès le 1er janvier 2027",
-      "link": "https://www.moneyvox.fr/impot/actualites/111872/comptes-a-etranger-crypto-actifs-le-fisc-ouvre-un-guichet-de-regularisation-des-le-1er-janvier-2027",
-      "summary": "Vous avez omis de déclarer un compte bancaire à l'étranger ou des revenus tirés de vos placements en crypto-actifs ? À compter du 1er janvier 2027,...",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T15:43:34Z"
-    },
-    {
       "title": "Instagram pénalise-t-il les comptes qui ajoutent un lien dans leur bio ? Le réseau social répond",
       "link": "https://siecledigital.fr/2026/12/23/instagram-penalise-t-il-les-comptes-qui-ajoutent-un-lien-dans-leur-bio-le-reseau-social-repond/",
       "summary": "Le patron d’Instagram explique que mentionner un lien en bio dans vos publications n’aura pas d’impact sur leur visibilité. En revanche, les contenus trop promotionnels ont tendance à avoir moins de portée. Instagram ne pénalise pas les publications qui mentionnent un lien en bio Comme de nombreux utilisateurs d’Instagram, vous avez peut-être ajouté un lien […]",
@@ -576,24 +729,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-23T15:22:05Z"
-    },
-    {
-      "title": "Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?",
-      "link": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "La présidentielle pourrait vous donner des idées de cadeaux : mugs, tee-shirts, peluches… Tous les candidats ont leurs produits fétiches. Toutefois, le made in France n'est pas toujours d'actualité.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T15:17:57Z"
-    },
-    {
-      "title": "Banque d'affaires : excellente année pour les fusions-acquisitions, la présidentielle plane sur 2027",
-      "link": "https://www.moneyvox.fr/banque/actualites/111875/banque-affaires-excellente-annee-pour-les-fusions-acquisitions-la-presidentielle-plane-sur-2027",
-      "summary": "Les banques d'affaires s'apprêtent à boucler une très bonne année en France sur le marché des fusions et acquisitions, avec quatre opérations...",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T15:17:10Z"
     },
     {
       "title": "Les vols de cryptomonnaies explosent en 2026 avec près de 9 milliards de dollars dérobés",
@@ -659,15 +794,6 @@
       "published_at": "2026-12-23T14:53:42Z"
     },
     {
-      "title": "Les petites entreprises qui se cachent derrière les marques distributeurs",
-      "link": "https://www.franceinfo.fr/economie/les-petites-entreprises-qui-se-cachent-derriere-les-marques-distributeurs_8341607.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "En magasin, les marques distributeurs sont recherchées pour leurs prix accessibles. Les grandes enseignes font appel à des petites entreprises françaises pour les fournir.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T14:52:12Z"
-    },
-    {
       "title": "Syncthing - Mettez à jour, vos dossiers pouvaient fuiter",
       "link": "https://korben.info/syncthing-faille-isolation-dossiers.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "summary": "Un appareil invité sur un seul dossier Syncthing pouvait lire des données des autres. La 2.2.0 corrige ça, mais elle n'arrive pas toute seule partout.",
@@ -686,15 +812,6 @@
       "published_at": "2026-12-23T14:30:40Z"
     },
     {
-      "title": "Surendettement : pourquoi les femmes sont-elles plus touchées que les hommes ?",
-      "link": "https://www.moneyvox.fr/credit/actualites/111873/surendettement-pourquoi-les-femmes-sont-elles-plus-touchees-que-les-hommes",
-      "summary": "Près de 55% des personnes en situation de surendettement sont des femmes. Une étude de la Banque de France met en lumière les raisons de cet écart...",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T14:23:54Z"
-    },
-    {
       "title": "☕️ Le rachat de Hugging Face sera examiné par Bruxelles à la demande de NVIDIA",
       "link": "https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia/",
       "summary": "La Commission européenne va avoir son mot à dire sur l’acquisition de Hugging Face par NVIDIA. La transaction à 12,9 milliards de dollars annoncée en septembre n’atteint pas les seuils de notification fixés dans le règlement européen sur les concentrations, ce qui signifie que l’opération aurait pu se dérouler sans l’examen de Bruxelles. Mais comme […]",
@@ -702,33 +819,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-23T14:20:11Z"
-    },
-    {
-      "title": "Crédit Mutuel, CIC... Pas de virement instantané, ni de Wero pendant les fêtes",
-      "link": "https://www.moneyvox.fr/banque/actualites/111869/credit-mutuel-cic-pas-de-virement-instantane-ni-de-wero-pendant-les-fetes",
-      "summary": "Alors que les virements bancaires classiques seront suspendus pendant plusieurs jours à l'occasion des fêtes de fin d'année, le CIC et le Crédit...",
-      "source": "MoneyVox",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T14:18:41Z"
-    },
-    {
-      "title": "REPORTAGE. \"On est heureux de pouvoir proposer du ski à nos vacanciers\" : la station de l'Alpe du Grand Serre ouvre plus tôt que prévu grâce aux chutes de neige",
-      "link": "https://www.franceinfo.fr/environnement/meteo/neige/reportage-on-est-heureux-de-pouvoir-proposer-du-ski-a-nos-vacanciers-la-station-de-l-alpe-du-grand-serre-ouvre-plus-tot-que-prevu-grace-aux-chutes-de-neige_8341433.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Menacée de fermeture ces dernières années, la station de moyenne montagne peut compter sur les récentes chutes de neige pour rouvrir mercredi. Au moment des derniers préparatifs, les professionnels étaient soulagés et les vacanciers impatients de retrouver les pistes.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T13:50:50Z"
-    },
-    {
-      "title": "Assurance : la garantie émeutes entrera en vigueur le 1er janvier 2027",
-      "link": "https://www.moneyvox.fr/assurance/actualites/111870/la-garantie-emeutes-entrera-en-vigueur-le-1er-janvier-2027",
-      "summary": "La garantie émeutes, prévue pour encadrer l'indemnisation des collectivités et des commerçants touchés par des dégradations lors de manifestations,...",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T13:25:13Z"
     },
     {
       "title": "The Download: Science’s existential AI crisis and the right to know",
@@ -803,15 +893,6 @@
       "published_at": "2026-12-23T10:42:00Z"
     },
     {
-      "title": "La petite feuille à coller sur le frigo de vos parents à Noël",
-      "link": "https://korben.info/feuille-frigo-noel-arnaques-numeros-a-imprimer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Une feuille A4 gratuite à imprimer pour vos parents : le premier geste en cas d'arnaque, de virus ou de panne, et les vrais numéros à appeler.",
-      "source": "Korben",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-23T10:30:21Z"
-    },
-    {
       "title": "Quoting Boris Cherny",
       "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the…",
@@ -819,90 +900,18 @@
       "category": "IA",
       "lang": "EN",
       "published_at": "2026-12-23T10:29:47Z"
-    },
-    {
-      "title": "Replay vidéo de notre webinaire avec Euronext : comment investir en Bourse en 2027 ?",
-      "link": "https://www.cafedelabourse.com/formation/videoconferences-bourse-academie-cafe-de-la-bourse",
-      "summary": "Comment investir en Bourse en 2027 ? Retrouvez en vidéo le replay gratuit de notre webinaire avec Euronext : perspectives, opportunités et stratégies.",
-      "source": "Café de la Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-23T10:12:19Z"
-    },
-    {
-      "title": "ShieldBattery - Enfin un StarCraft en ligne sans lag",
-      "link": "https://korben.info/shieldbattery-starcraft.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Des fans ont ajouté à StarCraft le rollback des jeux de baston pour réduire le délai en ligne. C'est gratuit, et la version offerte du jeu suffit.",
-      "source": "Korben",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-23T10:08:05Z"
-    },
-    {
-      "title": "Cinéma français: pourquoi le financement des films dépend autant de Canal+",
-      "link": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261223-cinema-francais-financement-films-canal",
-      "summary": "Canal+, premier financeur privé du cinéma français, menace de résilier ses accords de financement après le doublement de sa TVA, de 10 à 20 %. Une décision qui pourrait fragiliser toute la filière, notamment les films à budget intermédiaire. Mais comment fonctionne le financement du cinéma français et pourquoi le groupe audiovisuel occupe-t-il une place aussi centrale ?",
-      "source": "RFI Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T10:06:15Z"
-    },
-    {
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
-      "source": "MIT Tech Review",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-23T10:00:00Z"
-    },
-    {
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "source": "BBC Business",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-23T09:57:01Z"
-    },
-    {
-      "title": "Mistral 5 Nano pour coder : notre comparatif maison face à Opus 5.5 et GPT-6.1 Terra",
-      "link": "https://next.ink/275296/mistral-5-nano-pour-coder-notre-comparatif-maison-face-a-opus-5-5-et-gpt-6-1-terra/",
-      "summary": "Comment se place Mistral 5 Nano par rapport à Opus 5.5 et GPT-6.1 Terra, les deux grands modèles de langage du moment grand public ayant pignon sur rue ? Nous avons passé les trois modèles à notre moulinette maison pour comparer leurs résultats. Le modèle de Mistral n’a pas à rougir de ses concurrents, tout […]",
-      "source": "Next.ink",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-23T09:44:08Z"
-    },
-    {
-      "title": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
-      "summary": "L'Union européenne impose aux États membres de proposer un portefeuille d'identité numérique d'ici au 24 décembre 2026. Si cette échéance approche, les particuliers français devront encore patienter jusqu'en 2027 pour disposer de la solution nationale.",
-      "source": "Le Monde Informatique IA",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-23T09:34:43Z"
-    },
-    {
-      "title": "Trump sur les contrôles des exportations de puces ; données PCE à venir",
-      "link": "https://fr.investing.com/news/economy-news/trump-sur-les-controles-des-exportations-de-puces--donnees-pce-a-venir-3745044",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T08:58:23Z"
-    },
-    {
-      "title": "La Chine envisage d’interdire les exportations de terres rares en représailles aux États-Unis",
-      "link": "https://fr.investing.com/news/economy-news/la-chine-envisage-dinterdire-les-exportations-de-terres-rares-en-represailles-aux-etatsunis-3745042",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T08:55:12Z"
     }
   ],
   "media": [
+    {
+      "title": "Assurance-vie & assurance décès quelles sont les différences ?",
+      "link": "https://www.youtube.com/shorts/kZ03BEXUCMs",
+      "channel": "S'investir (Matthieu Louvet)",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T08:54:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/kZ03BEXUCMs/hqdefault.jpg"
+    },
     {
       "title": "Que faire des bitcoins de Staoshi ?",
       "link": "https://www.youtube.com/shorts/oiDKWY23PNI",
@@ -1217,15 +1226,6 @@
       "lang": "FR",
       "published_at": "2026-12-18T16:33:15Z",
       "thumbnail": "https://i.ytimg.com/vi/plg8wg54fi4/hqdefault.jpg"
-    },
-    {
-      "title": "Tu préfères un S&P500 ou un MSCI world ?",
-      "link": "https://www.youtube.com/shorts/PODlG_Iob3s",
-      "channel": "S'investir (Matthieu Louvet)",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-18T15:06:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/PODlG_Iob3s/hqdefault.jpg"
     },
     {
       "title": "Bitcoin pourrait-il être cassé en seulement 21 secondes ?",
