@@ -1,6 +1,231 @@
 {
-  "last_updated": "2026-12-25T08:32:16Z",
+  "last_updated": "2026-12-25T16:04:06Z",
   "articles": [
+    {
+      "title": "Pelican brass band Christmas carols",
+      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-25T15:45:33Z"
+    },
+    {
+      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
+      "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T15:30:03Z"
+    },
+    {
+      "title": "Dans le Cantal, le village de Murat décroche un prestigieux label touristique de l'ONU",
+      "link": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/cantal/dans-le-cantal-le-village-de-murat-decroche-un-prestigieux-label-touristique-de-l-onu_8344412.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Murat fait partie des trois villages français distingués cette année par ONU Tourisme. La commune du Cantal espère profiter de cette reconnaissance internationale pour attirer davantage de visiteurs étrangers.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-25T15:26:41Z"
+    },
+    {
+      "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
+      "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-25T15:21:04Z"
+    },
+    {
+      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
+      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T15:10:03Z"
+    },
+    {
+      "title": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html?.tsrc=rss",
+      "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-25T15:04:08Z"
+    },
+    {
+      "title": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-struggled-accelerate-150126289.html?.tsrc=rss",
+      "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-25T15:01:26Z"
+    },
+    {
+      "title": "Strong Execution and Market Share Expansion Position TJX Companies (TJX) for Long-Term Growth",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/strong-execution-market-share-expansion-145848996.html?.tsrc=rss",
+      "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-25T14:58:48Z"
+    },
+    {
+      "title": "Why Does Parnassus See Waste Management (WM) as an Increasingly Attractive Buying Opportunity?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-does-parnassus-see-waste-145202846.html?.tsrc=rss",
+      "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-25T14:52:02Z"
+    },
+    {
+      "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html?.tsrc=rss",
+      "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-25T14:50:45Z"
+    },
+    {
+      "title": "Here’s What Supports Intercontinental Exchange (ICE) in Q3",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/supports-intercontinental-exchange-ice-q3-142815250.html?.tsrc=rss",
+      "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-25T14:28:15Z"
+    },
+    {
+      "title": "Smartphones Were Supposed to Kill Garmin. $1,000 Invested a Decade Ago Is Worth More Than $6,500 Now",
+      "link": "https://247wallst.com/investing/2026/12/25/smartphones-were-supposed-to-kill-garmin-1000-invested-a-decade-ago-is-worth-more-than-6500-now/?.tsrc=rss",
+      "summary": "Free phone navigation gutted Garmin's core business and sent the stock into a freefall. The company then slipped into wrists, cockpits and boats, and one margin question now decides whether the comeback keeps its momentum.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T14:27:23Z"
+    },
+    {
+      "title": "AstraZeneca’s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
+      "link": "https://finance.yahoo.com/healthcare/articles/astrazeneca-azn-broad-r-d-142024199.html?.tsrc=rss",
+      "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-25T14:20:24Z"
+    },
+    {
+      "title": "Berkshire Hathaway Inc. (BRK.B) is Attracting Investor Attention: Here is What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-inc-brk-b-130006042.html?.tsrc=rss",
+      "summary": "Berkshire Hathaway B (BRK.B) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T13:00:06Z"
+    },
+    {
+      "title": "AbbVie Inc. (ABBV) is Attracting Investor Attention: Here is What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/abbvie-inc-abbv-attracting-investor-130006980.html?.tsrc=rss",
+      "summary": "Recently, Zacks.com users have been paying close attention to AbbVie (ABBV). This makes it worthwhile to examine what the stock has in store.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T13:00:06Z"
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T12:30:23Z"
+    },
+    {
+      "title": "\"Le père Noël ne connaît pas la crise\", assure Franck Mathais, porte-parole de JouéClub",
+      "link": "https://www.franceinfo.fr/decouverte/noel/le-pere-noel-ne-connait-pas-la-crise-assure-franck-mathais-porte-parole-de-joueclub_8344274.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Franck Mathais, le porte-parole de JouéClub est l'invité de la Matinale de franceinfo ce vendredi 25 décembre. Il dresse le bilan des achats des Français en ce jour de Noël et est venu présenter les jouets qui ont rencontré le plus de succès.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-25T12:07:17Z"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite .…",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-25T11:31:54Z"
+    },
+    {
+      "title": "Uzbek president promises banking privatisations and IPOs in 2027",
+      "link": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T11:12:39Z"
+    },
+    {
+      "title": "La douane de Corée du Sud victime d’un piratage présumé par IA",
+      "link": "https://fr.investing.com/news/economy-news/la-douane-de-coree-du-sud-victime-dun-piratage-presume-par-ia-3746214",
+      "summary": "",
+      "source": "Investing.com FR Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-25T10:49:52Z"
+    },
+    {
+      "title": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T10:18:56Z"
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+      "source": "MIT Tech Review",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T10:00:00Z"
+    },
+    {
+      "title": "Les réductions d'impôt pour les parents de collégiens, de lycéens et d'étudiants supprimées en 2027",
+      "link": "https://www.moneyvox.fr/impot/actualites/111710/les-reductions-impot-pour-les-parents-de-collegiens-de-lyceens-et-etudiants-supprimees-en-2027",
+      "summary": "La version finale du budget 2027 adoptée la semaine dernière acte la suppression, adoptée au Sénat, des réductions d'impôt pour frais de scolarité....",
+      "source": "MoneyVox",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-25T09:17:57Z"
+    },
+    {
+      "title": "Lyon instaure une taxe jusqu’à 60% pour remettre les logements vacants sur le marché",
+      "link": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Un gros changement se profile pour les propriétaires d'ici quelques jours en France avec l'entrée en vigueur de la nouvelle taxe unique sur les logements vacants au 1er janvier.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-25T08:59:11Z"
+    },
+    {
+      "title": "La Chine menace de \"contre-mesures résolues\" face aux nouvelles règles américaines sur les puces",
+      "link": "https://fr.investing.com/news/economy-news/la-chine-menace-de-contremesures-resolues-face-aux-nouvelles-regles-americaines-sur-les-puces-3746208",
+      "summary": "",
+      "source": "Investing.com FR Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-25T08:49:48Z"
+    },
     {
       "title": "Disney, Astérix, le Puy du Fou... Les parcs d'attractions attirent toujours autant",
       "link": "https://www.franceinfo.fr/replay-radio/le-brief-eco/disney-asterix-le-puy-du-fou-les-parcs-d-attractions-attirent-toujours-autant_8314416.html#xtor=RSS-3-%5Beconomie%5D",
@@ -36,6 +261,15 @@
       "category": "Bourse & ETF",
       "lang": "EN",
       "published_at": "2026-12-25T06:18:36Z"
+    },
+    {
+      "title": "Revente de cadeaux de Noël : \"Plus d'un million de nouvelles annonces\" sur Leboncoin \"chaque année au moment des fêtes\", selon une étude",
+      "link": "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Plus d'un Français sur dix a déjà revendu ou mis en vente un cadeau de Noël, selon une étude Ifop pour Leboncoin. La plateforme s'attend à un afflux de nouvelles annonces pendant les fêtes, notamment pour les jouets et les produits électroniques.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-25T06:08:38Z"
     },
     {
       "title": "SNCF : cet avantage méconnu réduit de 25% le prix d'un billet de train en 2027",
@@ -110,39 +344,12 @@
       "published_at": "2026-12-25T05:25:06Z"
     },
     {
-      "title": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
-      "link": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T05:12:22Z"
-    },
-    {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T05:00:21Z"
-    },
-    {
       "title": "Les actions chinoises des terres rares s’envolent après les restrictions américaines sur les puces",
       "link": "https://fr.investing.com/news/stock-market-news/les-actions-chinoises-des-terres-rares-senvolent-apres-les-restrictions-americaines-sur-les-puces-3746195",
       "summary": "",
       "source": "Investing.com FR Bourse",
       "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-25T04:24:49Z"
-    },
-    {
-      "title": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
-      "link": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
       "published_at": "2026-12-25T04:24:49Z"
     },
     {
@@ -164,24 +371,6 @@
       "published_at": "2026-12-25T03:52:05Z"
     },
     {
-      "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
-      "link": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T03:52:05Z"
-    },
-    {
-      "title": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html?.tsrc=rss",
-      "summary": "One of the more interesting developments in the US stock market toward the end of 2026 has been the divergence between share prices and corporate earnings expectations. According to FactSet’s December 18 Earnings Insight report, the S&P 500 declined 5.9% from the end of September, despite its forward 12-month earnings estimate increasing by 5.4%. The […]",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T03:47:22Z"
-    },
-    {
       "title": "Le Nikkei chute avec les semi-conducteurs ; les marchés chinois reculent",
       "link": "https://fr.investing.com/news/stock-market-news/le-nikkei-chute-avec-les-semiconducteurs--les-marches-chinois-reculent-3746189",
       "summary": "",
@@ -191,24 +380,6 @@
       "published_at": "2026-12-25T03:20:03Z"
     },
     {
-      "title": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
-      "link": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T03:20:03Z"
-    },
-    {
-      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
-      "link": "https://www.fool.com/investing/2026/12/24/fidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027/?.tsrc=rss",
-      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T01:05:02Z"
-    },
-    {
       "title": "En Israël, le marché de la datte perturbé",
       "link": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261225-en-isra%C3%ABl-le-march%C3%A9-de-la-datte-perturb%C3%A9",
       "summary": "En Israël, le marché de la datte a été bousculé ces dernières années et évolue rapidement. Si la récolte a été bonne en 2026, le secteur reste dépendant des exportations. Et la guerre à Gaza et le boycott de produits issus de la colonisation a des conséquences sur la vente. Sans oublier les autres pays producteurs concurrents qui pourraient bien perturber encore plus la filière.",
@@ -216,24 +387,6 @@
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2026-12-25T00:23:43Z"
-    },
-    {
-      "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
-      "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
-      "summary": "U.S. government bonds traded in a tight band in the holiday-shortened week ending December 24, 2026, after slightly hotter-than-expected personal consumption expenditures inflation reinforced expectations for further Federal Reserve rate increases in 2027.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-25T00:22:28Z"
-    },
-    {
-      "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
-      "summary": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T23:48:01Z"
     },
     {
       "title": "Tunisie: des femmes diplômées en grève de la faim pour obtenir un emploi",
@@ -270,60 +423,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-24T22:15:37Z"
-    },
-    {
-      "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-exceeds-market-returns-221504588.html?.tsrc=rss",
-      "summary": "Rithm (RITM) closed the most recent trading day at $8.73, moving +1.39% from the previous trading session.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T22:15:04Z"
-    },
-    {
-      "title": "Annaly Capital Management (NLY) Exceeds Market Returns: Some Facts to Consider",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-exceeds-221504288.html?.tsrc=rss",
-      "summary": "Annaly Capital Management (NLY) closed the most recent trading day at $18.2, moving +1.17% from the previous trading session.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T22:15:04Z"
-    },
-    {
-      "title": "BlackRock (BLK) Outperforms Broader Market: What You Need to Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-outperforms-broader-market-221503310.html?.tsrc=rss",
-      "summary": "In the latest trading session, BlackRock (BLK) closed at $1, marking a +1.09% move from the previous day.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T22:15:03Z"
-    },
-    {
-      "title": "Garmin (GRMN) Laps the Stock Market: Here's Why",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/garmin-grmn-laps-stock-market-221503715.html?.tsrc=rss",
-      "summary": "Garmin (GRMN) closed at $285.71 in the latest trading session, marking a +1.53% move from the prior day.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T22:15:03Z"
-    },
-    {
-      "title": "Halliburton (HAL) Outperforms Broader Market: What You Need to Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/halliburton-hal-outperforms-broader-market-221503105.html?.tsrc=rss",
-      "summary": "In the latest trading session, Halliburton (HAL) closed at $31.01, marking a +1.64% move from the previous day.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T22:15:03Z"
-    },
-    {
-      "title": "Dow Inc. (DOW) Laps the Stock Market: Here's Why",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-inc-dow-laps-stock-221503815.html?.tsrc=rss",
-      "summary": "In the latest trading session, Dow Inc. (DOW) closed at $26.06, marking a +1.28% move from the previous day.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T22:15:03Z"
     },
     {
       "title": "Haute-Garonne : une bataille judiciaire longue de dix ans pour des copropriétaires",
@@ -396,33 +495,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-24T17:34:26Z"
-    },
-    {
-      "title": "\"Mon vol a été retardé, puis annulé, puis reprogrammé\" : aux États-Unis, une puissante tempête de neige paralyse les transports la veille de Noël",
-      "link": "https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Aux États-Unis, Noël sera mouvementé cette année : une puissante tempête traverse le centre du pays. Un mauvais temps qui perturbe les transports, en cette période particulièrement chargée dans les aéroports.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T17:22:24Z"
-    },
-    {
-      "title": "Avec Noël, les casiers automatiques débordent de colis",
-      "link": "https://www.franceinfo.fr/economie/avec-noel-les-casiers-automatiques-debordent-de-colis_8342951.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Alors qu'il ne reste que quelques heures pour récupérer les cadeaux de Noël, nombreux seront livrés dans des lockers, des casiers automatiques ouverts jour et nuit. Beaucoup arrivent à saturation.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T17:14:05Z"
-    },
-    {
-      "title": "Réveillon de Noël : les supermarchés pris d'assaut pour les courses de dernière minute",
-      "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reveillon-de-noel-les-supermarches-pris-d-assaut-pour-les-courses-de-derniere-minute_8342990.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Pour votre repas de Noël du 24 décembre, il vous manque encore le pain, les huîtres ou la bûche ? Aujourd'hui, beaucoup de supermarchés ferment plus tôt. Ce midi, c'était donc la course dans les rayons. Reportage à Chambourcy, dans les Yvelines.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T16:47:59Z"
     },
     {
       "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -533,15 +605,6 @@
       "published_at": "2026-12-24T15:00:00Z"
     },
     {
-      "title": "Indre-et-Loire : à Esvres-sur-Indre, ce bistrot sert le café à un euro depuis 17 ans",
-      "link": "https://www.franceinfo.fr/economie/commerce/indre-et-loire-a-esvres-sur-indre-ce-bistrot-sert-le-cafe-a-un-euro-depuis-17-ans_8343038.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Malgré l'inflation et la hausse du cours du café, le gérant d'un établissement d'Indre-et-Loire refuse d'augmenter le prix de l'expresso. Un pari qui lui permet de fidéliser sa clientèle et de vendre davantage de cafés.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T14:56:10Z"
-    },
-    {
       "title": "US and China agree to extend trade truce by six months",
       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
@@ -632,15 +695,6 @@
       "published_at": "2026-12-24T12:30:00Z"
     },
     {
-      "title": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici à 2033",
-      "link": "https://www.franceinfo.fr/economie/transports/les-avions-les-plus-bruyants-seront-progressivement-interdits-a-l-aeroport-paris-charles-de-gaulle-d-ici-2033_8342837.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Des dérogations demeurent possibles, notamment pour les vols sanitaires ou humanitaires, les situations d'urgence et les impératifs de sécurité aérienne.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T11:50:24Z"
-    },
-    {
       "title": "Impôts 2027 : les indemnités de licenciement taxées rétroactivement, ce que change le texte du Sénat",
       "link": "https://www.moneyvox.fr/votre-argent/actualites/111890/impots-2027-les-indemnites-de-licenciement-taxees-retroactivement-ce-que-change-le-texte-du-senat",
       "summary": "Licenciement, rupture conventionnelle... Le budget 2027 prévoit un plafond unique d'exonération pour les indemnités de rupture, avec une possibile...",
@@ -684,15 +738,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-24T11:26:10Z"
-    },
-    {
-      "title": "CAF : les nouveaux plafonds 2027 pour toucher l'allocation de rentrée scolaire",
-      "link": "https://www.moneyvox.fr/votre-argent/actualites/111888/caf-les-nouveaux-plafonds-2027-pour-toucher-allocation-de-rentree-scolaire",
-      "summary": "De nouveaux plafonds de ressources sont fixés pour bénéficier de l'allocation de rentrée scolaire versée par la CAF ou la MSA. Voilà ce qui change....",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-24T10:56:48Z"
     },
     {
       "title": "La BCE devrait très probablement suspendre ses hausses de taux lors de sa prochaine réunion",
@@ -855,54 +900,18 @@
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2026-12-23T22:19:30Z"
-    },
-    {
-      "title": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois",
-      "link": "https://fr.investing.com/news/economy-news/les-etatsunis-et-la-chine-saccordent-sur-une-extension-de-six-mois-de-leur-treve-commerciale-3745625",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T21:19:55Z"
-    },
-    {
-      "title": "Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
-      "link": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
-      "summary": "Les États-Unis et la Chine vont prolonger jusqu'au 10 juillet 2027 la trêve concernant les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi 23 décembre le secrétaire américain au Trésor Scott Bessent, peu avant la confirmation de Pékin. Les deux premières puissances économiques mondiales s'étaient entendues pour suspendre un certain nombre de surtaxes après une brève guerre commerciale entre…",
-      "source": "RFI Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T21:13:04Z"
-    },
-    {
-      "title": "L’économie canadienne rebondit en octobre grâce au pétrole et à la fabrication",
-      "link": "https://fr.investing.com/news/economy-news/leconomie-canadienne-rebondit-en-octobre-grace-au-petrole-et-a-la-fabrication-3745548",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T19:08:09Z"
-    },
-    {
-      "title": "La fabrication de biens durables a progressé dans 49 États américains sur un an",
-      "link": "https://fr.investing.com/news/economy-news/la-fabrication-de-biens-durables-a-progresse-dans-49-etats-americains-sur-un-an-3745546",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-23T19:04:38Z"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-23T18:51:10Z"
     }
   ],
   "media": [
+    {
+      "title": "On est dans une bulle de l'IA ?",
+      "link": "https://www.youtube.com/shorts/oDH7BlgY9Js",
+      "channel": "La Martingale",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-25T10:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/oDH7BlgY9Js/hqdefault.jpg"
+    },
     {
       "title": "Coca-Cola augmente son dividende depuis 64 ans",
       "link": "https://www.youtube.com/shorts/bgBOnp7QAbc",
@@ -976,7 +985,7 @@
       "thumbnail": "https://i.ytimg.com/vi/FDORZBQDR-w/hqdefault.jpg"
     },
     {
-      "title": "Pourquoi la France décroche",
+      "title": "La France tient encore, mais plus pour longtemps",
       "link": "https://www.youtube.com/watch?v=PqppYDVjCVA",
       "channel": "Finary",
       "category": "Bourse & ETF",
@@ -1298,15 +1307,6 @@
       "lang": "FR",
       "published_at": "2026-12-17T17:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/I8QYICQ5eOA/hqdefault.jpg"
-    },
-    {
-      "title": "Votre portefeuille n'est pas prêt pour le choc démographique",
-      "link": "https://www.youtube.com/watch?v=ufCFkHZfnmg",
-      "channel": "La Martingale",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-17T16:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/ufCFkHZfnmg/hqdefault.jpg"
     },
     {
       "title": "Placements financiers : Marc Fiorentino donne ses prévisions 2027 !",
