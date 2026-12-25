@@ -1,14 +1,194 @@
 {
-  "last_updated": "2026-12-24T21:44:26Z",
+  "last_updated": "2026-12-25T01:58:05Z",
   "articles": [
     {
-      "title": "Investors feel holiday cheer, but how long will the good times last?",
-      "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/?.tsrc=rss",
-      "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "link": "https://www.fool.com/investing/2026/12/24/fidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027/?.tsrc=rss",
+      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
       "source": "Yahoo Finance S&P 500",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-24T21:39:35Z"
+      "published_at": "2026-12-25T01:05:02Z"
+    },
+    {
+      "title": "Goldman Sachs Alternatives to take control of South Korea’s TMAP Mobility in $449 million deal",
+      "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T01:00:25Z"
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T00:42:23Z"
+    },
+    {
+      "title": "KPMG global bosses approve bailout of Australian business, FT reports",
+      "link": "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-25T00:30:27Z"
+    },
+    {
+      "title": "En Israël, le marché de la datte perturbé",
+      "link": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261225-en-isra%C3%ABl-le-march%C3%A9-de-la-datte-perturb%C3%A9",
+      "summary": "En Israël, le marché de la datte a été bousculé ces dernières années et évolue rapidement. Si la récolte a été bonne en 2026, le secteur reste dépendant des exportations. Et la guerre à Gaza et le boycott de produits issus de la colonisation a des conséquences sur la vente. Sans oublier les autres pays producteurs concurrents qui pourraient bien perturber encore plus la filière.",
+      "source": "RFI Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-25T00:23:43Z"
+    },
+    {
+      "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
+      "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
+      "summary": "U.S. government bonds traded in a tight band in the holiday-shortened week ending December 24, 2026, after slightly hotter-than-expected personal consumption expenditures inflation reinforced expectations for further Federal Reserve rate increases in 2027.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-25T00:22:28Z"
+    },
+    {
+      "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+      "summary": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T23:48:01Z"
+    },
+    {
+      "title": "Tunisie: des femmes diplômées en grève de la faim pour obtenir un emploi",
+      "link": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261224-tunisie-des-femmes-dipl%C3%B4m%C3%A9es-en-gr%C3%A8ve-de-la-faim-pour-obtenir-un-emploi",
+      "summary": "À El Hamma, dans le sud de la Tunisie, une soixantaine de femmes diplômées sont en grève de la faim depuis le début du mois. Elles réclament l'application d'une loi de 2025 sur le recrutement des chômeurs de longue durée. Alors que les femmes sont majoritaires à l'université, 33,2% des diplômées sont sans emploi, contre 13,5% des hommes.",
+      "source": "RFI Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-24T23:00:41Z"
+    },
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the…",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-24T22:58:15Z"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "source": "TechCrunch AI",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-24T22:32:42Z"
+    },
+    {
+      "title": "Citi relève l’objectif de cours de Celsius à 48$, misant sur la reprise de la marque et la croissance d’Alani Nu",
+      "link": "https://fr.investing.com/news/stock-market-news/citi-releve-lobjectif-de-cours-de-celsius-a-48-misant-sur-la-reprise-de-la-marque-et-la-croissance-dalani-nu-3746182",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-24T22:15:37Z"
+    },
+    {
+      "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
+      "link": "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T22:15:37Z"
+    },
+    {
+      "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-exceeds-market-returns-221504588.html?.tsrc=rss",
+      "summary": "Rithm (RITM) closed the most recent trading day at $8.73, moving +1.39% from the previous trading session.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T22:15:04Z"
+    },
+    {
+      "title": "Annaly Capital Management (NLY) Exceeds Market Returns: Some Facts to Consider",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-exceeds-221504288.html?.tsrc=rss",
+      "summary": "Annaly Capital Management (NLY) closed the most recent trading day at $18.2, moving +1.17% from the previous trading session.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T22:15:04Z"
+    },
+    {
+      "title": "BlackRock (BLK) Outperforms Broader Market: What You Need to Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-outperforms-broader-market-221503310.html?.tsrc=rss",
+      "summary": "In the latest trading session, BlackRock (BLK) closed at $1, marking a +1.09% move from the previous day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T22:15:03Z"
+    },
+    {
+      "title": "Garmin (GRMN) Laps the Stock Market: Here's Why",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/garmin-grmn-laps-stock-market-221503715.html?.tsrc=rss",
+      "summary": "Garmin (GRMN) closed at $285.71 in the latest trading session, marking a +1.53% move from the prior day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T22:15:03Z"
+    },
+    {
+      "title": "Halliburton (HAL) Outperforms Broader Market: What You Need to Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/halliburton-hal-outperforms-broader-market-221503105.html?.tsrc=rss",
+      "summary": "In the latest trading session, Halliburton (HAL) closed at $31.01, marking a +1.64% move from the previous day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T22:15:03Z"
+    },
+    {
+      "title": "Dow Inc. (DOW) Laps the Stock Market: Here's Why",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-inc-dow-laps-stock-221503815.html?.tsrc=rss",
+      "summary": "In the latest trading session, Dow Inc. (DOW) closed at $26.06, marking a +1.28% move from the previous day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T22:15:03Z"
+    },
+    {
+      "title": "Pacific Biosciences of California (PACB) Laps the Stock Market: Here's Why",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pacific-biosciences-california-pacb-laps-221502293.html?.tsrc=rss",
+      "summary": "Pacific Biosciences of California (PACB) concluded the recent trading session at $1.68, signifying a +1.2% move from its prior day's close.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T22:15:02Z"
+    },
+    {
+      "title": "Explainer-Here’s what’s in the China chip curbs bill Trump will sign",
+      "link": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T21:54:52Z"
+    },
+    {
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-24T21:42:16Z"
     },
     {
       "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%",
@@ -47,42 +227,6 @@
       "published_at": "2026-12-24T20:55:53Z"
     },
     {
-      "title": "4 Dividend Stocks to Buy If AGNC's Nearly 18% Yield Feels Too Risky",
-      "link": "https://www.fool.com/investing/2026/12/24/4-dividend-stocks-to-buy-if-agncs-nearly-18-yield-feels-too-risky/?.tsrc=rss",
-      "summary": "AbbVie, J&J, Coca-Cola, and Chevron are better long-term income plays.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T20:35:01Z"
-    },
-    {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
-      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T20:30:23Z"
-    },
-    {
-      "title": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare",
-      "link": "https://www.fool.com/investing/2026/12/24/the-stock-market-s-3-biggest-risks-heading-into-2027-and-how-investors-can-prepare/?.tsrc=rss",
-      "summary": "There’s always something to worry about on Wall Street. Here’s how to get your portfolio ready for the future.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T20:10:01Z"
-    },
-    {
-      "title": "Is It Too Late To Buy Verizon Stock?",
-      "link": "https://www.trefis.com/stock/vz/articles/638396/is-it-too-late-to-buy-verizon-stock/2026-12-24?.tsrc=rss",
-      "summary": "Verizon Communications has had a very good year, and owners may wonder whether it is too late to buy more. The stock closed at $50.86, just under its highest close of the past year. Nobody knows where the price goes next, so the more useful question is when you will need the money.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T20:05:05Z"
-    },
-    {
       "title": "US state attorneys general urge regulators to reject Dave’s bank charter bid",
       "link": "https://www.investing.com/news/stock-market-news/us-state-attorneys-general-urge-regulators-to-reject-daves-bank-charter-bid-5104028",
       "summary": "",
@@ -90,24 +234,6 @@
       "category": "Bourse & ETF",
       "lang": "EN",
       "published_at": "2026-12-24T20:00:34Z"
-    },
-    {
-      "title": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
-      "link": "https://www.investing.com/news/stock-market-news/ford-warns-gas-leak-tied-to-2-deaths-on-bronco-escape-suvs-can-also-occur-while-moving-5103985",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T20:00:19Z"
-    },
-    {
-      "title": "Gabelli Funds’ Justin Bergner Thinks Santa Rally Came Earlier This Year, Forecasts Range-Bound S&P 500 In Early 2027",
-      "link": "https://stocktwits.com/news-articles/markets/equity/gabelli-funds-justin-bergner-thinks-santa-rally-came-earlier-this-year-forecasts-range-bound-s-and-p-500-in-early-2027/cNdlPb6RaJq?.tsrc=rss",
-      "summary": "Gabelli Funds’ Justin Bergner told CNBC that he expects the market to stay range-bound through the first half of 2027.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T19:41:47Z"
     },
     {
       "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir",
@@ -119,58 +245,13 @@
       "published_at": "2026-12-24T19:19:04Z"
     },
     {
-      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "source": "BBC Business",
       "category": "Finance & Macro",
       "lang": "EN",
       "published_at": "2026-12-24T19:16:27Z"
-    },
-    {
-      "title": "Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China",
-      "link": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T19:12:38Z"
-    },
-    {
-      "title": "KPMG global bosses approve bailout of Australian business, FT reports",
-      "link": "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T19:12:20Z"
-    },
-    {
-      "title": "Dell, Generac among market cap stock movers on Thursday",
-      "link": "https://www.investing.com/news/stock-market-news/dell-generac-among-market-cap-stock-movers-on-thursday-93CH-5104023",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T19:05:07Z"
-    },
-    {
-      "title": "Stocks Climb in Shortened Session as Markets Continue Year-End Rally",
-      "link": "https://www.ibtimes.com/us-stocks-rise-china-trade-truce-extension-3811286?.tsrc=rss",
-      "summary": "U.S. stocks gained in a shortened Thursday session after Washington and Beijing extended their trade truce, while investors weighed elevated inflation, rate expectations and consumer risks.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T19:02:12Z"
-    },
-    {
-      "title": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T19:01:28Z"
     },
     {
       "title": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
@@ -180,42 +261,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-24T19:01:00Z"
-    },
-    {
-      "title": "S&P 500 Posts Weekly Gain Amid Broad Climb Led by Energy",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-184506478.html?.tsrc=rss",
-      "summary": "The Standard & Poor's 500 index rose 1.8% this week as the energy sector led a broad climb heading i",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T18:45:06Z"
-    },
-    {
-      "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss",
-      "summary": "Investing.com -- The S&P 500 pulled back from its highs on Thursday closing up 0.65%, after President Donald Trump told NBC News he would sign new semiconductor export control legislation into law. Chip stocks fell on the news.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T18:35:13Z"
-    },
-    {
-      "title": "With a year-end rally in sight, what's in store for markets this January?",
-      "link": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html?.tsrc=rss",
-      "summary": "US stocks (^DJI, ^IXIC, ^GSPC) rallied to close out Thursday's trading higher, giving investors hope of a Santa Claus Rally to come. Yahoo Finance Executive Editor Brian Sozzi examines a range of market conditions that could shape market trajectories in January 2027.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T18:19:47Z"
-    },
-    {
-      "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
-      "link": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "summary": "Santa’s seasonal stock-market rally is finally off to a good start, but high rates and AI jitters are still hanging over Wall Street.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-24T18:11:50Z"
     },
     {
       "title": "Le S&P 500 et les valeurs des semi-conducteurs reculent après l’annonce de Trump",
@@ -333,15 +378,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-24T17:07:21Z"
-    },
-    {
-      "title": "Apollo en discussions pour céder 300 millions $ de créances footballistiques à Pimco",
-      "link": "https://fr.investing.com/news/stock-market-news/apollo-en-discussions-pour-ceder-300m-de-dettes-de-transferts-footballistiques-a-pimco-3746143",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-24T17:00:21Z"
     },
     {
       "title": "Réveillon de Noël : les supermarchés pris d'assaut pour les courses de dernière minute",
@@ -864,42 +900,6 @@
       "category": "IA",
       "lang": "EN",
       "published_at": "2026-12-23T18:51:10Z"
-    },
-    {
-      "title": "Un employé de Tailscale bricole un client pour Windows 98",
-      "link": "https://korben.info/tailscale-windows-98-hack-week.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "TS98 a été montré pendant la Hack Week de Tailscale, sans lien de téléchargement. Mais vous pouvez déjà joindre un vieux PC autrement.",
-      "source": "Korben",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-23T18:38:38Z"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-23T18:12:10Z"
-    },
-    {
-      "title": "Des centaines de fuites de données en 2026, annus horribilis de la cybersécurité",
-      "link": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
-      "summary": "En 2026, des centaines de services (au bas mot) ont été piratés et des centaines de millions de données personnelles dérobées. Difficile d’être précis entre les pirates qui ont tendance à gonfler les chiffres et les victimes qui ont tendance à ne pas les donner. De quoi dresser un portrait toujours plus précis de potentielles […]",
-      "source": "Next.ink",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-23T17:05:08Z"
-    },
-    {
-      "title": "The problem with crop-based jet fuel",
-      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
-      "source": "MIT Tech Review",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-23T17:00:00Z"
     }
   ],
   "media": [
