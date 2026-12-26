@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-26T01:54:23Z",
+  "last_updated": "2026-12-26T07:56:00Z",
   "articles": [
+    {
+      "title": "Attention aux escrocs dans la seconde main par Internet",
+      "link": "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/attention-aux-escrocs-dans-la-seconde-main-par-internet_8314302.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Vous êtes peut-être tenté de revendre vos cadeaux ou d’acheter sur la plateforme de seconde main Vinted ? Les arnaques se multiplient, il convient d'être vigilant.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T07:42:39Z"
+    },
+    {
+      "title": "Groupe WhatsApp en entreprise : une utilisation à double tranchant",
+      "link": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "WhatsApp est la messagerie instantanée la plus utilisée en France et son usage s'est naturellement répandu dans les collectifs de travail. Côté pile, c'est simple, rapide et efficace pour communiquer au sein d'un service ou entre collègues. Côté face, il y a certaines limites à ne pas dépasser.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T07:41:54Z"
+    },
     {
       "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
       "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
@@ -8,7 +26,133 @@
       "source": "Investing.com EN Stocks",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-26T01:18:39Z"
+      "published_at": "2026-12-26T07:30:26Z"
+    },
+    {
+      "title": "\"Je ne consomme pas du tout dans ce magasin\" : le boom des plateformes de revente de cartes-cadeaux après Noël",
+      "link": "https://www.franceinfo.fr/decouverte/noel/je-ne-consomme-pas-du-tout-dans-ce-magasin-le-boom-des-plateformes-de-revente-de-cartes-cadeaux-apres-noel_8344520.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Certains sites proposent une plateforme d'achat et de revente de ces cartes afin de faire le bonheur de quelques-uns et parfois, quelques économies.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T07:19:20Z"
+    },
+    {
+      "title": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
+      "link": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Les voitures électriques A390 de la marque Alpine sont à l'arrêt forcé. Un an après le début de sa commercialisation, le luxueux modèle fait l'objet d'une campagne de rappel en raison d'un risque incendie",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T06:52:51Z"
+    },
+    {
+      "title": "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go.",
+      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-has-staged-a-comeback-seen-only-4-other-times-in-decades-history-says-how-the-next-12-months-tend-to-go/?.tsrc=rss",
+      "summary": "Even in years that turned out well for stocks, investors often had to endure some pretty brutal sell-offs.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-26T06:22:02Z"
+    },
+    {
+      "title": "« Ma retraite Carsat va être augmentée pour 2027 ? »",
+      "link": "https://www.moneyvox.fr/retraite/actualites/111891/ma-retraite-carsat-va-etre-augmentee-pour-2027",
+      "summary": "Gel ? Désindexation ? Indexation ? Et sur quelle inflation ? Difficile de s'y retrouver pour les retraités du régime général, à l'image de Claudine,...",
+      "source": "MoneyVox",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T06:01:00Z"
+    },
+    {
+      "title": "Souveraineté économique : reprendre la main dans un monde de dépendances",
+      "link": "https://www.rfi.fr/fr/podcasts/%C3%A9co-d-ici-%C3%A9co-d-ailleurs/20261226-souverainet%C3%A9-%C3%A9conomique-reprendre-la-main-dans-un-monde-de-d%C3%A9pendances",
+      "summary": "Monnaie, technologie, industrie, finance : en 2026, la souveraineté économique s’est imposée comme une priorité pour les États et les entreprises. Face aux rivalités entre grandes puissances, aux dépendances technologiques et aux incertitudes financières, chacun cherche à reprendre le contrôle de ses choix. De Kinshasa à Phnom Penh, de Paris à Bruxelles, cette dernière émission de l’année revient sur les analyses…",
+      "source": "RFI Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T06:00:06Z"
+    },
+    {
+      "title": "Assurance retraite, Agirc-Arrco, Ircantec... Le calendrier 2027 des versements de vos pensions",
+      "link": "https://www.moneyvox.fr/retraite/actualites/111821/assurance-retraite-agirc-arrco-ircantec-le-calendrier-2027-des-versements-de-vos-pensions",
+      "summary": "Quand recevrez-vous votre pension de retraite l'année prochaine ? Les principaux régimes ont des jours différents. Retrouvez le...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-26T05:31:00Z"
+    },
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some…",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-26T05:10:47Z"
+    },
+    {
+      "title": "PEA ou compte-titres : ce qu'il faut savoir avant d'investir votre premier euro",
+      "link": "https://www.moneyvox.fr/bourse/actualites/111826/pea-ou-compte-titres-ce-quil-faut-savoir-avant-investir-votre-premier-euro",
+      "summary": "Les investisseurs particuliers sont de plus en plus nombreux en France sur les marchés boursiers. Mais quand on démarre, est-il plus intéressant...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-26T05:00:59Z"
+    },
+    {
+      "title": "La Corée du Sud lance la conception d’un sous-marin nucléaire",
+      "link": "https://fr.investing.com/news/economy-news/la-coree-du-sud-lance-la-conception-dun-sousmarin-nucleaire-3746244",
+      "summary": "",
+      "source": "Investing.com FR Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T04:36:53Z"
+    },
+    {
+      "title": "Un navire de guerre américain repéré au large de Cuba",
+      "link": "https://fr.investing.com/news/economy-news/un-navire-de-guerre-americain-repere-au-large-de-cuba-3746242",
+      "summary": "",
+      "source": "Investing.com FR Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T04:29:24Z"
+    },
+    {
+      "title": "La Chine accélère ses règles sur les données pour l’IA et crée un marché national",
+      "link": "https://fr.investing.com/news/economy-news/la-chine-accelere-ses-regles-sur-les-donnees-pour-lia-et-cree-un-marche-national-3746240",
+      "summary": "",
+      "source": "Investing.com FR Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T04:09:58Z"
+    },
+    {
+      "title": "Crédit Agricole, SG, BoursoBank, Banque Postale... Quand vos intérêts 2026 seront versés sur vos livrets ?",
+      "link": "https://www.moneyvox.fr/livret/actualites/111831/credit-agricole-sg-boursobank-banque-postale-quand-vos-interets-2026-seront-verses-sur-vos-livrets",
+      "summary": "C'est une petite bizarrerie à l'époque où l'information instantanée est devenue la norme. Vos intérêts annuels ne sont pas toujours visibles dès le...",
+      "source": "MoneyVox",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T04:01:00Z"
+    },
+    {
+      "title": "Viking Therapeutics (VKTX) Shares Moved, What Is Driving Attention Now?",
+      "link": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-vktx-shares-moved-030854845.html?.tsrc=rss",
+      "summary": "Viking Therapeutics (VKTX) drew attention after its shares gained 2.28% in the latest session, outpacing the S&P 500, as investors looked ahead to an earnings report projected to show a smaller loss. That move comes after a sharp pullback, with the 7-day share price return down 25.81% and the 90-day share price return down 19.09%, even though the 5-year total shareholder return is very large at about 6x. For…",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-26T03:08:54Z"
+    },
+    {
+      "title": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
+      "link": "https://www.fool.com/investing/2026/12/25/if-a-crash-hits-the-stock-market-history-says-what-panic-selling-usually-costs/?.tsrc=rss",
+      "summary": "Investors who sold on some of the market's worst days almost always had an opportunity to buy back in at a lower price.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-26T03:03:01Z"
     },
     {
       "title": "La Grande-Bretagne interdira les parrainages de jeux de hasard non agréés dès août 2027",
@@ -90,33 +234,6 @@
       "category": "Bourse & ETF",
       "lang": "EN",
       "published_at": "2026-12-25T21:00:20Z"
-    },
-    {
-      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
-      "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
-      "summary": "Wall Street's fear gauge has collapsed at a pace not seen on weekly closes in 36 years, and history says stocks usually rally afterward. A few overlooked cases tell a darker story, and a January test looms.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T20:32:44Z"
-    },
-    {
-      "title": "A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone",
-      "link": "https://247wallst.com/investing/2026/12/25/a-74-year-old-widow-in-fresno-california-put-250000-in-an-sp-500-index-fund-moved-across-town-and-never-touched-it-the-state-sold-her-shares-and-the-146000-they-have-gained-since-is-gone/?.tsrc=rss",
-      "summary": "California must sell unclaimed shares 18 to 20 months after a company reports them. A Fresno widow's untouched index fund shows what that costs.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T20:17:00Z"
-    },
-    {
-      "title": "Nobody Brags About Owning a Trash Company, but Waste Management Turned $1,000 Into More Than $3,500 in a Decade",
-      "link": "https://247wallst.com/investing/2026/12/25/nobody-brags-about-owning-a-trash-company-but-waste-management-turned-1000-into-more-than-3500-in-a-decade/?.tsrc=rss",
-      "summary": "Waste Management raised prices on a service nobody can skip, and a decade of dividends followed. But how much did that edge actually beat the S&P 500, and can shrinking volumes and a CEO exit threaten it?",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T20:05:30Z"
     },
     {
       "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
@@ -335,15 +452,6 @@
       "published_at": "2026-12-25T09:17:57Z"
     },
     {
-      "title": "Lyon instaure une taxe jusqu’à 60% pour remettre les logements vacants sur le marché",
-      "link": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Un gros changement se profile pour les propriétaires d'ici quelques jours en France avec l'entrée en vigueur de la nouvelle taxe unique sur les logements vacants au 1er janvier.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-25T08:59:11Z"
-    },
-    {
       "title": "La Chine menace de \"contre-mesures résolues\" face aux nouvelles règles américaines sur les puces",
       "link": "https://fr.investing.com/news/economy-news/la-chine-menace-de-contremesures-resolues-face-aux-nouvelles-regles-americaines-sur-les-puces-3746208",
       "summary": "",
@@ -353,15 +461,6 @@
       "published_at": "2026-12-25T08:49:48Z"
     },
     {
-      "title": "Disney, Astérix, le Puy du Fou... Les parcs d'attractions attirent toujours autant",
-      "link": "https://www.franceinfo.fr/replay-radio/le-brief-eco/disney-asterix-le-puy-du-fou-les-parcs-d-attractions-attirent-toujours-autant_8314416.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Certains auront peut-être trouvé au pied du sapin des billets d'entrée pour aller voir Mickey ou Astérix. L'attractivité des parcs d'attractions ne faiblit pas. Au contraire.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-25T07:26:29Z"
-    },
-    {
       "title": "La Chine prévoit d’augmenter ses dépenses budgétaires en 2027",
       "link": "https://fr.investing.com/news/stock-market-news/la-chine-prevoit-daugmenter-ses-depenses-budgetaires-en-2027-93CH-3746201",
       "summary": "",
@@ -369,15 +468,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-25T06:19:15Z"
-    },
-    {
-      "title": "Revente de cadeaux de Noël : \"Plus d'un million de nouvelles annonces\" sur Leboncoin \"chaque année au moment des fêtes\", selon une étude",
-      "link": "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Plus d'un Français sur dix a déjà revendu ou mis en vente un cadeau de Noël, selon une étude Ifop pour Leboncoin. La plateforme s'attend à un afflux de nouvelles annonces pendant les fêtes, notamment pour les jouets et les produits électroniques.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-25T06:08:38Z"
     },
     {
       "title": "SNCF : cet avantage méconnu réduit de 25% le prix d'un billet de train en 2027",
@@ -414,15 +504,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-25T05:31:52Z"
-    },
-    {
-      "title": "Achat en ligne ou en magasin, produits spécifiques… Pouvez-vous toujours faire rembourser un cadeau ?",
-      "link": "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Entre les jouets défectueux ou les vêtements pas à la bonne taille, le Père Noël ne fait pas toujours des heureux. Il existe plusieurs cas de figure où le remboursement d'un cadeau peut s'avérer utile, à l'image de leurs modalités en fonction du lieu de vente.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-25T05:25:06Z"
     },
     {
       "title": "Les actions chinoises des terres rares s’envolent après les restrictions américaines sur les puces",
@@ -686,15 +767,6 @@
       "published_at": "2026-12-24T14:03:27Z"
     },
     {
-      "title": "Malgré un cadeau de Noël, le CAC 40 est toujours à la traîne",
-      "link": "https://www.moneyvox.fr/bourse/actualites/111893/malgre-un-cadeau-de-noel-le-cac-40-est-toujours-a-la-traine",
-      "summary": "La Bourse de Paris a terminé en légère hausse jeudi une demi-séance de réveillon, soutenue par la prolongation de la trêve commerciale entre...",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-24T13:52:36Z"
-    },
-    {
       "title": "Face aux cyberattaques IA, Cloudflare enregistre une hausse de 3 000 % des demandes d’assistance en décembre",
       "link": "https://siecledigital.fr/2026/12/24/face-aux-cyberattaques-ia-cloudflare-enregistre-une-hausse-de-3-000-des-demandes-dassistance-en-decembre/",
       "summary": "Dans sa dernière publication, Cloudflare dévoile une hausse spectaculaire de 3 000 % des demandes d’intervention liées à des incidents de sécurité depuis le début de décembre, dans un contexte de multiplication des cyberattaques reposant sur l’IA. Une explosion des demandes d’intervention chez Cloudflare Alors que les vols de cryptomonnaies ont bondi en 2026 avec […]",
@@ -749,15 +821,6 @@
       "published_at": "2026-12-24T12:30:00Z"
     },
     {
-      "title": "Impôts 2027 : les indemnités de licenciement taxées rétroactivement, ce que change le texte du Sénat",
-      "link": "https://www.moneyvox.fr/votre-argent/actualites/111890/impots-2027-les-indemnites-de-licenciement-taxees-retroactivement-ce-que-change-le-texte-du-senat",
-      "summary": "Licenciement, rupture conventionnelle... Le budget 2027 prévoit un plafond unique d'exonération pour les indemnités de rupture, avec une possibile...",
-      "source": "MoneyVox",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T11:47:13Z"
-    },
-    {
       "title": "Économie française: pourquoi l'année 2026 a été si difficile",
       "link": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261224-economie-francaise-pourquoi-annee-2026-difficile",
       "summary": "Croissance en berne, flambée des prix de l'énergie, retour de l'inflation et tensions sur la dette publique : l'année 2026 aura été particulièrement éprouvante pour l'économie française. Alors que le gouvernement espérait une croissance proche de 1 %, le pays termine l'année avec une activité quasiment à l'arrêt et des finances publiques toujours plus fragilisées. Un héritage économique lourd pour le prochain…",
@@ -767,24 +830,6 @@
       "published_at": "2026-12-24T11:38:03Z"
     },
     {
-      "title": "RSA, APL, AAH... Le calendrier officiel des dates pour les versements CAF en 2027",
-      "link": "https://www.moneyvox.fr/votre-argent/actualites/111539/rsa-apl-aah-le-calendrier-officiel-des-dates-pour-les-versements-caf-en-2027",
-      "summary": "La CAF a publié le calendrier de versements des prestations sociales en 2027. Les versements auront lieu à neuf reprises le 5 du mois et seront...",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-24T11:37:53Z"
-    },
-    {
-      "title": "Pas de virement instantané, ni de Wero pendant les fêtes : la liste des banques concernées",
-      "link": "https://www.moneyvox.fr/banque/actualites/111869/pas-de-virement-instantane-ni-de-wero-pendant-les-fetes-la-liste-des-banques-concernees",
-      "summary": "Au moment où les virements bancaires classiques seront suspendus pendant plusieurs jours à l'occasion des fêtes de fin d'année, le CIC et le Crédit...",
-      "source": "MoneyVox",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T11:30:20Z"
-    },
-    {
       "title": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
       "link": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
       "summary": "Mistral AI annonce le lancement d’une nouvelle équipe, inspirée des célèbres Bell Labs, dont l’objectif sera de faire progresser la recherche scientifique « grâce à des modèles d’IA ouverts, souverains et de pointe », et des partenariats internationaux. Mistral Discovery vise à « repousser les limites de ce qui est possible sur le plan informatique […]",
@@ -792,15 +837,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-24T11:26:10Z"
-    },
-    {
-      "title": "La BCE devrait très probablement suspendre ses hausses de taux lors de sa prochaine réunion",
-      "link": "https://fr.investing.com/news/economy-news/la-bce-devrait-tres-probablement-suspendre-ses-hausses-de-taux-lors-de-sa-prochaine-reunion-3745926",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T10:37:21Z"
     },
     {
       "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
@@ -828,15 +864,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-24T09:26:05Z"
-    },
-    {
-      "title": "L’inflation américaine reste élevée, la trêve commerciale Washington-Pékin prolongée",
-      "link": "https://fr.investing.com/news/economy-news/linflation-americaine-reste-elevee-la-treve-commerciale-washingtonpekin-prolongee-3745907",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T09:02:51Z"
     },
     {
       "title": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
@@ -873,33 +900,6 @@
       "category": "Finance & Macro",
       "lang": "EN",
       "published_at": "2026-12-24T07:00:00Z"
-    },
-    {
-      "title": "☕️ #LIDD : la meilleure manière de jouer à GTA VI",
-      "link": "https://next.ink/brief-article/lidd-la-meilleure-maniere-de-jouer-a-gta-vi/",
-      "summary": "Morph, youtubeur-bricoleur-codeur de son état, a trouvé comment profiter pleinement du souci maladif du détail des développeurs de Rockstar : en jouant à GTA VI sur un écran minuscule, placé dans un test de grossesse. Le test en question, de marque Clearblue, manque (étonnamment !) un peu de puissance pour faire tourner le jeu. C’est […]",
-      "source": "Next.ink",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-24T06:50:22Z"
-    },
-    {
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-      "source": "BBC Business",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-24T03:20:17Z"
-    },
-    {
-      "title": "Le Japon va plus que doubler ses émissions d’obligations pour les particuliers en 2027",
-      "link": "https://fr.investing.com/news/economy-news/le-japon-va-plus-que-doubler-ses-emissions-dobligations-pour-les-particuliers-en-2027-3745813",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T01:26:57Z"
     }
   ],
   "media": [
