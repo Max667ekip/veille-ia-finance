@@ -1,6 +1,114 @@
 {
-  "last_updated": "2026-12-26T14:34:58Z",
+  "last_updated": "2026-12-26T19:11:54Z",
   "articles": [
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "TechCrunch AI",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-26T18:25:12Z"
+    },
+    {
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "source": "BBC Business",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-26T18:08:04Z"
+    },
+    {
+      "title": "Prediction: A Bear Market Is Coming. Here's What 100 Years of Market History Says Every Investor Should Do Now.",
+      "link": "https://www.fool.com/investing/2026/12/26/prediction-a-bear-market-is-coming-heres-what-100-years-of-market-history-says-every-investor-should-do-now/?.tsrc=rss",
+      "summary": "There’s a case for welcoming the next bear market.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-26T18:05:02Z"
+    },
+    {
+      "title": "Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/26/donald-trump-is-about-to-face-a-divided-washington-here-s-what-history-says-could-happen-to-the-s-and-p-500-in-2027/?.tsrc=rss",
+      "summary": "There's more to this political shake-up than meets the eye.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-26T17:50:02Z"
+    },
+    {
+      "title": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Year History",
+      "link": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/?.tsrc=rss",
+      "summary": "Bank profits are climbing and loans are growing at the fastest pace in years, yet regional bank shares keep sinking against the market. A flat yield curve, a record losing streak and a failed Indiana lender all play a part in the puzzle.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-26T17:43:36Z"
+    },
+    {
+      "title": "Is Wall Street too bullish for 2027?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-too-bullish-2027-162121059.html?.tsrc=rss",
+      "summary": "Investing.com - Wall Street’s seemingly aggressive call for a 24% rally in the S&P 500 next year is less stretched than it appears and remains backed by a recent valuation reset and resilient U.S. economic growth, Truist Wealth said in a research note.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-26T16:21:21Z"
+    },
+    {
+      "title": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
+      "link": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Si les effets de l'IA se font déjà sentir, on ne peut pas dire que tous les métiers numériques vont disparaître dans les années à venir.",
+      "source": "Franceinfo Éco",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-26T16:00:04Z"
+    },
+    {
+      "title": "Immobilier : Quel bilan pour l’année 2026 et quelles perspectives ?",
+      "link": "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-quel-bilan-pour-l-annee-2026-et-quelles-perspectives_8340188.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Evolution des transactions, des prix, des conditions de crédit… Coup de projecteur sur l'activité immobilière et les projections pour 2027.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T16:00:03Z"
+    },
+    {
+      "title": "Chine: vers une collecte d'impôt sur le revenu record en ciblant les contribuables les plus fortunés",
+      "link": "https://www.rfi.fr/fr/%C3%A9conomie/20261226-chine-vers-une-collecte-d-imp%C3%B4t-sur-le-revenu-record-en-ciblant-les-contribuables-les-plus-fortun%C3%A9s",
+      "summary": "La Chine est en passe de collecter une somme record d'impôt sur le revenu en 2026 : + 22 %, selon les chiffres de l'année, rapportés par le Financial Times qui n'incluent pas encore le mois de décembre. La Chine a ciblé les plus fortunés de ses contribuables.",
+      "source": "RFI Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T15:55:33Z"
+    },
+    {
+      "title": "Wall Street est-elle trop optimiste pour 2027 ?",
+      "link": "https://fr.investing.com/news/economy-news/wall-street-estelle-trop-optimiste-pour-2027--3746262",
+      "summary": "",
+      "source": "Investing.com FR Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T15:51:21Z"
+    },
+    {
+      "title": "Renault alerte les propriétaires d’Alpine A390 sur un risque d’incendie",
+      "link": "https://fr.investing.com/news/stock-market-news/renault-alerte-les-proprietaires-dalpine-a390-sur-un-risque-dincendie-3746259",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-26T15:46:22Z"
+    },
+    {
+      "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
+      "link": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-26T15:46:22Z"
+    },
     {
       "title": "Quand le père Noël se trompe, les déçus rapportent leurs cadeaux en magasin",
       "link": "https://www.franceinfo.fr/decouverte/noel/quand-le-pere-noel-se-trompe-les-decus-rapportent-leurs-cadeaux-en-magasin_8345219.html#xtor=RSS-3-%5Beconomie%5D",
@@ -8,16 +116,34 @@
       "source": "Franceinfo Éco",
       "category": "Finance & Macro",
       "lang": "FR",
-      "published_at": "2026-12-26T13:46:42Z"
+      "published_at": "2026-12-26T15:30:40Z"
     },
     {
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-      "source": "BBC Business",
+      "title": "\"C'est la plus belle récompense\" : avant d'animer la soirée du 31 décembre, Stéphane Bern dévoile son réveillon du Nouvel An idéal",
+      "link": "https://www.franceinfo.fr/economie/medias/france-televisions/c-est-la-plus-belle-recompense-avant-d-animer-la-soiree-du-31-decembre-stephane-bern-devoile-son-reveillon-du-nouvel-an-ideal_8345258.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Ne manquez pas \"La Grande Soirée du 31 de Paris\", jeudi 31 décembre sur France 2, la soirée exceptionnelle pour le nouvel an organisée par France Télévisions. À la baguette : Stéphane Bern. Mais à quoi ressemblerait son réveillon parfait ? L'animateur s'est prêté au jeu du Tac au Tac.",
+      "source": "Franceinfo Éco",
       "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-26T15:09:15Z"
+    },
+    {
+      "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+      "link": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
+      "summary": "A fund holding nothing but three-month government bills quietly embarrassed a huge slice of the market this year, including some of the most celebrated AI and software names. Which famous stocks lost to cash, and can the index still win by Dec. 31?",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-26T13:45:48Z"
+      "published_at": "2026-12-26T15:08:29Z"
+    },
+    {
+      "title": "KPMG approves funding package for Australian business amid audit scandal",
+      "link": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-26T14:18:19Z"
     },
     {
       "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
@@ -200,15 +326,6 @@
       "published_at": "2026-12-26T06:52:51Z"
     },
     {
-      "title": "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go.",
-      "link": "https://www.fool.com/investing/2026/12/26/the-stock-market-has-staged-a-comeback-seen-only-4-other-times-in-decades-history-says-how-the-next-12-months-tend-to-go/?.tsrc=rss",
-      "summary": "Even in years that turned out well for stocks, investors often had to endure some pretty brutal sell-offs.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-26T06:22:02Z"
-    },
-    {
       "title": "« Ma retraite Carsat va être augmentée pour 2027 ? »",
       "link": "https://www.moneyvox.fr/retraite/actualites/111891/ma-retraite-carsat-va-etre-augmentee-pour-2027",
       "summary": "Gel ? Désindexation ? Indexation ? Et sur quelle inflation ? Difficile de s'y retrouver pour les retraités du régime général, à l'image de Claudine,...",
@@ -290,15 +407,6 @@
       "published_at": "2026-12-26T04:01:00Z"
     },
     {
-      "title": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
-      "link": "https://www.fool.com/investing/2026/12/25/if-a-crash-hits-the-stock-market-history-says-what-panic-selling-usually-costs/?.tsrc=rss",
-      "summary": "Investors who sold on some of the market's worst days almost always had an opportunity to buy back in at a lower price.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-26T03:03:01Z"
-    },
-    {
       "title": "La Grande-Bretagne interdira les parrainages de jeux de hasard non agréés dès août 2027",
       "link": "https://fr.investing.com/news/economy-news/la-grandebretagne-interdira-les-parrainages-de-jeux-de-hasard-non-agrees-des-aout-2027-3746237",
       "summary": "",
@@ -306,15 +414,6 @@
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2026-12-26T00:26:02Z"
-    },
-    {
-      "title": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027?",
-      "link": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss",
-      "summary": "What’s the point of buying an S&P 500 ETF that might not beat the S&P 500?",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T23:50:01Z"
     },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -353,15 +452,6 @@
       "published_at": "2026-12-25T21:20:03Z"
     },
     {
-      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
-      "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
-      "summary": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T21:02:45Z"
-    },
-    {
       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "summary": "",
@@ -369,15 +459,6 @@
       "category": "Bourse & ETF",
       "lang": "EN",
       "published_at": "2026-12-25T21:00:20Z"
-    },
-    {
-      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
-      "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
-      "summary": "Wall Street's fear gauge has collapsed at a pace not seen on weekly closes in 36 years, and history says stocks usually rally afterward. A few overlooked cases tell a darker story, and a January test looms.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T20:32:44Z"
     },
     {
       "title": "Goods trade balance and retail inventories among key data due Monday",
@@ -416,15 +497,6 @@
       "published_at": "2026-12-25T16:18:32Z"
     },
     {
-      "title": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
-      "link": "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Le Congrès américain a adopté à une écrasante majorité une loi qui limite encore davantage l'accès de la Chine aux puces américaines, mais aussi à certaines technologies stratégiques venues d'autres pays.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-25T16:15:38Z"
-    },
-    {
       "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
       "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
       "summary": "",
@@ -452,24 +524,6 @@
       "published_at": "2026-12-25T15:30:03Z"
     },
     {
-      "title": "Dans le Cantal, le village de Murat décroche un prestigieux label touristique de l'ONU",
-      "link": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/cantal/dans-le-cantal-le-village-de-murat-decroche-un-prestigieux-label-touristique-de-l-onu_8344412.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Murat fait partie des trois villages français distingués cette année par ONU Tourisme. La commune du Cantal espère profiter de cette reconnaissance internationale pour attirer davantage de visiteurs étrangers.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-25T15:26:41Z"
-    },
-    {
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T15:10:03Z"
-    },
-    {
       "title": "China warns of global economic chaos over US chip law",
       "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
@@ -479,15 +533,6 @@
       "published_at": "2026-12-25T14:01:20Z"
     },
     {
-      "title": "\"Le père Noël ne connaît pas la crise\", assure Franck Mathais, porte-parole de JouéClub",
-      "link": "https://www.franceinfo.fr/decouverte/noel/le-pere-noel-ne-connait-pas-la-crise-assure-franck-mathais-porte-parole-de-joueclub_8344274.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Franck Mathais, le porte-parole de JouéClub est l'invité de la Matinale de franceinfo ce vendredi 25 décembre. Il dresse le bilan des achats des Français en ce jour de Noël et est venu présenter les jouets qui ont rencontré le plus de succès.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-25T12:07:17Z"
-    },
-    {
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite .…",
@@ -495,24 +540,6 @@
       "category": "IA",
       "lang": "EN",
       "published_at": "2026-12-25T11:31:54Z"
-    },
-    {
-      "title": "Uzbek president promises banking privatisations and IPOs in 2027",
-      "link": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T11:12:39Z"
-    },
-    {
-      "title": "La douane de Corée du Sud victime d’un piratage présumé par IA",
-      "link": "https://fr.investing.com/news/economy-news/la-douane-de-coree-du-sud-victime-dun-piratage-presume-par-ia-3746214",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-25T10:49:52Z"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -684,15 +711,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-24T19:01:00Z"
-    },
-    {
-      "title": "Le S&P 500 et les valeurs des semi-conducteurs reculent après l’annonce de Trump",
-      "link": "https://fr.investing.com/news/stock-market-news/le-sp-500-et-les-valeurs-des-semiconducteurs-reculent-apres-lannonce-de-trump-3746163",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-24T18:05:13Z"
     },
     {
       "title": "Rallye de Noël pour le CAC 40 : le Journal de la bourse du jeudi 24 décembre 2026",
@@ -882,24 +900,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-24T12:30:00Z"
-    },
-    {
-      "title": "Économie française: pourquoi l'année 2026 a été si difficile",
-      "link": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261224-economie-francaise-pourquoi-annee-2026-difficile",
-      "summary": "Croissance en berne, flambée des prix de l'énergie, retour de l'inflation et tensions sur la dette publique : l'année 2026 aura été particulièrement éprouvante pour l'économie française. Alors que le gouvernement espérait une croissance proche de 1 %, le pays termine l'année avec une activité quasiment à l'arrêt et des finances publiques toujours plus fragilisées. Un héritage économique lourd pour le prochain…",
-      "source": "RFI Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T11:38:03Z"
-    },
-    {
-      "title": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
-      "link": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
-      "summary": "Mistral AI annonce le lancement d’une nouvelle équipe, inspirée des célèbres Bell Labs, dont l’objectif sera de faire progresser la recherche scientifique « grâce à des modèles d’IA ouverts, souverains et de pointe », et des partenariats internationaux. Mistral Discovery vise à « repousser les limites de ce qui est possible sur le plan informatique […]",
-      "source": "Next.ink",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-24T11:26:10Z"
     }
   ],
   "media": [
