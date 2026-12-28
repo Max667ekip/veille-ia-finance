@@ -1,140 +1,401 @@
 {
-  "last_updated": "2026-12-28T01:47:53Z",
+  "last_updated": "2026-12-28T08:58:18Z",
   "articles": [
     {
-      "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-      "link": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
+      "title": "☕️ Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
+      "link": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
+      "summary": "L’entreprise d’Arthur Mensch a subi un piratage en novembre dernier. Mistral a envoyé un mail ce 24 décembre à une partie de ses utilisateurs qui se servait de ses services Vibe Code et Vibe Work, comme l’a signalé l’un des sites automatisés de relevés de fuites de données. Elle y indique qu’ « un incident […]",
+      "source": "Next.ink",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-28T08:48:59Z"
+    },
+    {
+      "title": "European shares muted as energy gains offset tech losses",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-muted-as-energy-gains-offset-tech-losses-5104287",
       "summary": "",
       "source": "Investing.com EN Stocks",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-28T01:30:53Z"
+      "published_at": "2026-12-28T08:30:33Z"
     },
     {
-      "title": "Japanese education minister resigns over fundraising scandal",
-      "link": "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229",
+      "title": "Trump calls Taiwan part of China in social media post",
+      "link": "https://www.investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249",
       "summary": "",
       "source": "Investing.com EN Stocks",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-28T01:30:37Z"
+      "published_at": "2026-12-28T08:30:21Z"
     },
     {
-      "title": "Maybank Singapour : un incident cybernétique entraîne des virements non autorisés",
-      "link": "https://fr.investing.com/news/stock-market-news/maybank-singapour--un-incident-cybernetique-entraine-des-virements-non-autorises-3746313",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "source": "BBC Business",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-28T08:29:23Z"
+    },
+    {
+      "title": "Bourse de Paris : le CAC 40 attendu sans élan à l'ouverture",
+      "link": "https://www.moneyvox.fr/bourse/actualites/111899/bourse-de-paris-le-cac-40-attendu-sans-elan-a-ouverture",
+      "summary": "La Bourse de Paris est attendue sans élan à l'ouverture lundi, dans un marché peu animé pour l'ultime semaine de l'année, les investisseurs restant...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T08:27:08Z"
+    },
+    {
+      "title": "Une cellule de régularisation ouverte sur le site des impôts dès le 1er janvier pour les repentis fiscaux",
+      "link": "https://www.franceinfo.fr/economie/impots/une-cellule-de-regularisation-ouverte-sur-le-site-des-impots-des-le-1er-janvier-pour-les-repentis-fiscaux_8346797.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Cette cellule s'adresse à ceux qui de bonne foi ou non se sont trompés dans leurs déclarations d'impôts et voudraient la corriger. Les pénalités à acquitter seront un peu adoucies pour inciter les contribuables fraudeurs à se présenter.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-28T08:23:15Z"
+    },
+    {
+      "title": "European shares edge up toward 1-month highs, bucking global tech slide",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-edge-up-toward-1month-highs-bucking-global-tech-slide-5104273",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T08:15:55Z"
+    },
+    {
+      "title": "Les actions européennes progressent vers des sommets d’un mois malgré la baisse mondiale de la tech",
+      "link": "https://fr.investing.com/news/stock-market-news/les-actions-europeennes-progressent-vers-des-sommets-dun-mois-malgre-la-baisse-mondiale-de-la-tech-3746372",
       "summary": "",
       "source": "Investing.com FR Bourse",
       "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-28T01:18:15Z"
+      "published_at": "2026-12-28T08:08:50Z"
     },
     {
-      "title": "Maybank Singapore cyber incident leads to unauthorised transfers",
-      "link": "https://www.investing.com/news/stock-market-news/maybank-singapore-cyber-incident-leads-to-unauthorised-transfers-5104227",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
+      "title": "Odysseus - Retrouvez les colonnes du Finder sous Linux",
+      "link": "https://korben.info/odysseus-gestionnaire-fichiers-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Odysseus combine l'allure de Nautilus, la vue en colonnes du Finder et un double panneau. Le projet est tout jeune : commencez par des copies.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-28T08:08:30Z"
+    },
+    {
+      "title": "Starshield : SpaceX reconnaît avoir imposé des restrictions à l’armée ukrainienne",
+      "link": "https://next.ink/275663/starshield-spacex-reconnait-avoir-impose-des-restrictions-a-larmee-ukrainienne/",
+      "summary": "Les drones ukrainiens allaient trop vite au goût de SpaceX. L’entreprise reconnaît avoir imposé une limite de vitesse à Starlink en Ukraine, au motif que le contrat souscrit par l’armée américaine pour le compte de Kiev excluait les usages aériens. SpaceX admet avoir restreint l’accès des forces militaires ukrainiennes à son réseau internet au mois […]",
+      "source": "Next.ink",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-28T08:08:23Z"
+    },
+    {
+      "title": "Wells Fargo Experts: S&P 500 Could Gain 12%-14% in 2027",
+      "link": "https://www.fool.com/investing/2026/12/28/wells-fargo-experts-s-and-p-500-could-gain-12-14-in-2027/?.tsrc=rss",
+      "summary": "A major bank’s analysts are predicting a better-than-average year for U.S. large-cap stocks in 2027. See what the latest research suggests.",
+      "source": "Yahoo Finance S&P 500",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-28T01:18:15Z"
+      "published_at": "2026-12-28T08:00:02Z"
     },
     {
-      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
-      "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
+      "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
+      "link": "https://www.fool.com/investing/2026/12/28/not-micron-not-amd-the-hottest-stock-in-the-s-and-p-500-is-a-covid-19-darling-now-up-roughly-750-this-year/?.tsrc=rss",
+      "summary": "Artificial intelligence dominated the headlines this year. But the best performer in the S&P 500 wasn't a pure-play AI stock.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "IA",
       "lang": "EN",
-      "published_at": "2026-12-28T00:54:35Z"
+      "published_at": "2026-12-28T07:48:02Z"
     },
     {
-      "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
-      "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-28T00:54:23Z"
+      "title": "Dope OS - Doom dans un GIF, et comment y mettre votre jeu",
+      "link": "https://korben.info/dope-os-linux-doom-gif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "summary": "Renommez le GIF de Dope OS en .html et un Linux avec Doom démarre dans votre navigateur. Voici comment mettre votre programme dans un GIF, mini-jeu Korben à l'appui.",
+      "source": "Korben",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-28T07:44:27Z"
     },
     {
-      "title": "Coinbase says hackers exploited bug to steal corporate cash",
-      "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-28T00:37:13Z"
-    },
-    {
-      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-28T00:36:38Z"
-    },
-    {
-      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "link": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-28T00:36:25Z"
-    },
-    {
-      "title": "Le japonais SMFG va acquérir Yes Bank pour 1.300 milliards de yens",
-      "link": "https://fr.investing.com/news/stock-market-news/le-japonais-smfg-va-acquerir-yes-bank-pour-1300-milliards-de-yens-3746307",
+      "title": "Pourquoi l’action Dolphin Drilling progresse-t-elle aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-dolphin-drilling-progressetelle-aujourdhui--93CH-3746368",
       "summary": "",
       "source": "Investing.com FR Bourse",
       "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-28T00:18:16Z"
+      "published_at": "2026-12-28T07:34:50Z"
     },
     {
-      "title": "Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
-      "link": "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-28T00:18:16Z"
-    },
-    {
-      "title": "U.S. stock futures dip as Trump lets China AI chip bill become law",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-trump-001202155.html?.tsrc=rss",
-      "summary": "Investing.com-- U.S. stock futures edged lower on Sunday evening as investors reassessed prospects for a year-end rally after President Donald Trump said he would allow legislation tightening restrictions on exports of advanced AI chips to China to become law without his signature.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-28T00:12:02Z"
-    },
-    {
-      "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/27/taiwan-semiconductor-stock-has-done-the-same-thing-every-january-since-2021-history-says-what-to-expect-in-2027/?.tsrc=rss",
-      "summary": "Some of the chipmaker's best Januaries have been followed by a rough 11 months for shareholders.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-27T23:54:02Z"
-    },
-    {
-      "title": "Les futures américains reculent après la loi sur les puces IA en Chine",
-      "link": "https://fr.investing.com/news/stock-market-news/les-futures-americains-reculent-apres-la-loi-sur-les-puces-ia-en-chine-3746304",
+      "title": "Pourquoi l’action Asaka Riken s’envole-t-elle aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-asaka-riken-senvoletelle-aujourdhui--93CH-3746367",
       "summary": "",
       "source": "Investing.com FR Bourse",
       "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-27T23:42:02Z"
+      "published_at": "2026-12-28T07:34:40Z"
     },
     {
-      "title": "What Would Happen to Bitcoin if the U.S. Entered a Recession?",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/what-would-happen-to-bitcoin-if-the-u-s-entered-a-recession/?.tsrc=rss",
-      "summary": "Bitcoin has lived through exactly one official U.S. recession, and it behaved in ways few holders expected. With the coin sitting near $50,000 and bond markets flashing caution, that single episode may hold clues to the next downturn.",
+      "title": "Les opposants à l'autoroute A154, en Eure-et-Loir, promettent d'intensifier leurs actions après la signature du contrat avec Vinci",
+      "link": "https://www.franceinfo.fr/economie/transports/les-opposants-a-l-autoroute-a154-en-eure-et-loir-promettent-d-intensifier-leurs-actions-apres-la-signature-du-contrat-avec-vinci_8346740.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Un contrat de concession a confié à Vinci la future liaison autoroutière A154-A120 contournant l'Île-de-France par l'Eure-et-Loir. Les opposants dénoncent la perte de 600 hectares de terres agricoles.",
+      "source": "Franceinfo Éco",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T07:34:37Z"
+    },
+    {
+      "title": "Pourquoi l’action Sam Chun Dang Pharm est-elle en hausse aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-sam-chun-dang-pharm-estelle-en-hausse-aujourdhui--93CH-3746366",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T07:34:30Z"
+    },
+    {
+      "title": "Pourquoi l’action Cyient DLM s’effondre-t-elle aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-cyient-dlm-seffondretelle-aujourdhui--93CH-3746365",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T07:34:05Z"
+    },
+    {
+      "title": "Why is Dolphin Drilling stock climbing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-dolphin-drilling-stock-climbing-today-93CH-5104282",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T07:33:56Z"
+    },
+    {
+      "title": "Pourquoi l’action Olectra Greentech est-elle en hausse aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-olectra-greentech-estelle-en-hausse-aujourdhui--93CH-3746364",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T07:33:54Z"
+    },
+    {
+      "title": "Pourquoi l’action Samsung Electronics chute-t-elle aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-samsung-electronics-chutetelle-aujourdhui--93CH-3746363",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T07:33:47Z"
+    },
+    {
+      "title": "Why is Sam Chun Dang Pharm stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-sam-chun-dang-pharm-stock-rallying-today-93CH-5104281",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T07:33:35Z"
+    },
+    {
+      "title": "Why is Asaka Riken stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-asaka-riken-stock-surging-today-93CH-5104280",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T07:33:25Z"
+    },
+    {
+      "title": "Why is Cyient DLM stock crashing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-cyient-dlm-stock-crashing-today-93CH-5104279",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T07:33:03Z"
+    },
+    {
+      "title": "Why is Olectra Greentech stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-olectra-greentech-stock-rallying-today-93CH-5104278",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T07:32:50Z"
+    },
+    {
+      "title": "Why is Samsung Electronics stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5104277",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T07:32:38Z"
+    },
+    {
+      "title": "Le ministre japonais de l’Éducation démissionne après un scandale de financement politique",
+      "link": "https://fr.investing.com/news/stock-market-news/le-ministre-japonais-de-leducation-demissionne-apres-un-scandale-de-financement-politique-93CH-3746361",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T07:25:57Z"
+    },
+    {
+      "title": "Japan’s education minister resigns amid fundraising scandal",
+      "link": "https://www.investing.com/news/stock-market-news/japans-education-minister-resigns-amid-fundraising-scandal-93CH-5104275",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T07:25:03Z"
+    },
+    {
+      "title": "Face à la concurrence chinoise, Toyota et Nissan envisagent un rapprochement, selon la presse japonaise",
+      "link": "https://www.franceinfo.fr/replay-radio/le-brief-eco/face-a-la-concurrence-chinoise-toyota-et-nissan-envisagent-un-rapprochement-selon-la-presse-japonaise_8318040.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Les deux constructeurs automobiles étudient visiblement la possibilité d'un partenariat industriel pour renforcer leur compétitivité face à la Chine. Encore non confirmé par les deux groupes, ce projet suscite déjà l'intérêt des investisseurs.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-28T07:17:26Z"
+    },
+    {
+      "title": "INFO FRANCEINFO. D'ici à 2028, 80% du paracétamol vendu en France contiendra un principe actif français",
+      "link": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "À l'issue de négociations menées sous l'autorité du gouvernement, les laboratoires UPSA et Opella se sont engagés à acheter pendant cinq ans le principe actif fabriqué en France, afin de garantir des débouchés à la production nationale. La production sera faite à Roussillon, en Isère, par le fabricant français Seqens.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-28T07:10:18Z"
+    },
+    {
+      "title": "Banque pro : « Aujourd'hui, un commerçant peut gérer 95% de son activité avec La Nef »",
+      "link": "https://www.moneyvox.fr/banque-pro/actualites/111871/aujourdhui-un-commercant-peut-gerer-95-de-son-activite-avec-la-nef",
+      "summary": "Compte pro avec carte bancaire disponible depuis octobre. Nouveau livret d'épargne en partenariat avec Enercoop. Nouvelle levée de fonds. Les projets...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T07:01:00Z"
+    },
+    {
+      "title": "Stock Market News for Dec 28, 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-28-065500909.html?.tsrc=rss",
+      "summary": "Wall Street ended higher on Thursday, as investors weighed President Donald Trump's plan to sign the AI chip export restrictions bill against China's warning of retaliatory measures, keeping U.S.-China trade tensions in focus.",
       "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T06:55:00Z"
+    },
+    {
+      "title": "MATCH Act : Donald Trump dit non à une loi qu’il va laisser passer",
+      "link": "https://next.ink/275665/match-act-donald-trump-dit-non-a-une-loi-quil-va-laisser-passer/",
+      "summary": "Donald Trump ne signera finalement pas la loi durcissant les restrictions à l’exportation vers la Chine des équipements de fabrication de puces. Mais le président américain ne s’opposera pas non plus à son entrée en vigueur, au grand dam des industriels européens. Donald Trump souvent varie, mais en ce qui concerne la loi S. 6088 adoptée […]",
+      "source": "Next.ink",
+      "category": "IA",
+      "lang": "FR",
+      "published_at": "2026-12-28T06:53:27Z"
+    },
+    {
+      "title": "La Chine soumet un projet de loi sur l’IA à son parlement pour examen",
+      "link": "https://fr.investing.com/news/stock-market-news/la-chine-soumet-un-projet-de-loi-sur-lia-a-son-parlement-pour-examen-3746354",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T06:50:08Z"
+    },
+    {
+      "title": "\"Si on ne peut donner que 5 euros…\" : la tradition des étrennes est-elle en train de se perdre ?",
+      "link": "https://www.franceinfo.fr/societe/si-on-ne-peut-donner-que-5-euros-la-tradition-des-etrennes-est-elle-en-train-de-se-perdre_8346068.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Face à la baisse du pouvoir d'achat, les enveloppes se font de plus en plus petites. Parfois, l'argent remplacé par des cadeaux. À Sèvres, dans les Hauts-de-Seine, David, concierge dans une résidence, fait le bilan.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-28T06:14:46Z"
+    },
+    {
+      "title": "The Stock Market Could Start 2027 With Something It Hasn't Faced in 25 Years. History Says How Stocks Tend to Do.",
+      "link": "https://www.fool.com/investing/2026/12/28/the-stock-market-could-start-2027-with-something-it-hasn-t-faced-in-25-years-history-says-how-stocks-tend-to-do/?.tsrc=rss",
+      "summary": "Stocks have generally fared well in years that began with high Treasury yields, but there's a good reason to temper expectations for 2027.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T05:28:01Z"
+    },
+    {
+      "title": "La croissance des revenus d’OpenAI ralentit et les résultats du T4 déçoivent",
+      "link": "https://fr.investing.com/news/stock-market-news/la-croissance-des-revenus-dopenai-ralentit-et-les-resultats-du-t4-decoivent-3746331",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T05:18:30Z"
+    },
+    {
+      "title": "Taux du LEP : voici ce qui vous attend en 2027",
+      "link": "https://www.moneyvox.fr/livret/actualites/111849/taux-du-lep-voici-ce-qui-vous-attend-en-2027",
+      "summary": "Après plusieurs années de baisse, le rendement du Livret d'épargne populaire (LEP) va rebondir en février 2027. Reste à savoir dans quelles...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-28T05:01:00Z"
+    },
+    {
+      "title": "Prêt immobilier : ce qui va changer pour les taux de votre crédit en 2027",
+      "link": "https://www.moneyvox.fr/credit/actualites/111853/pret-immobilier-ce-qui-va-changer-pour-les-taux-de-votre-credit-en-2027",
+      "summary": "Les taux immobiliers devraient poursuivre leur hausse au premier semestre 2027 au-delà des 4%. Les banques continueront d'accorder des prêts à taux...",
+      "source": "MoneyVox",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-28T04:01:00Z"
+    },
+    {
+      "title": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
+      "link": "https://www.fool.com/investing/2026/12/27/if-a-stock-market-crash-hits-in-2027-these-healthcare-stocks-have-history-on-their-side/?.tsrc=rss",
+      "summary": "The healthcare sector tends to be resilient throughout the business cycle, making it a safe-haven option during a market crash.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T03:50:02Z"
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "source": "BBC Business",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-28T03:37:58Z"
+    },
+    {
+      "title": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
+      "link": "https://www.fool.com/investing/2026/12/27/an-equal-weight-etf-could-hedge-mega-cap-risk-when-investing-in-the-s-and-p-500-index-gspc-here-s-the-catch/?.tsrc=rss",
+      "summary": "Typical S&P 500 index funds will spread your dollars across 500 companies -- but far from evenly, which is problematic.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-28T03:14:02Z"
+    },
+    {
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "source": "CNBC Finance",
       "category": "Finance & Macro",
       "lang": "EN",
-      "published_at": "2026-12-27T23:37:26Z"
+      "published_at": "2026-12-28T02:29:02Z"
+    },
+    {
+      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "source": "BBC Business",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-28T00:45:30Z"
     },
     {
       "title": "Produits africains et fêtes de fin d'année: le vin sud-africain, la recette d'un succès mondial [1/5]",
@@ -162,33 +423,6 @@
       "category": "Bourse & ETF",
       "lang": "EN",
       "published_at": "2026-12-27T23:00:00Z"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "source": "BBC Business",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-27T22:57:46Z"
-    },
-    {
-      "title": "Google déploie des protections pour Gemini face aux craintes sur le chiffrement",
-      "link": "https://fr.investing.com/news/stock-market-news/google-deploie-des-protections-pour-gemini-face-aux-craintes-sur-le-chiffrement-3746301",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-27T22:30:09Z"
-    },
-    {
-      "title": "Trump refuse de signer la loi sur les puces chinoises mais la laissera entrer en vigueur",
-      "link": "https://fr.investing.com/news/stock-market-news/trump-refuse-de-signer-le-projet-de-loi-sur-les-puces-chinoises-3746299",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-27T22:16:04Z"
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -254,42 +488,6 @@
       "published_at": "2026-12-27T19:16:09Z"
     },
     {
-      "title": "Fed Minutes, Santa Rally and Other Key Things to Watch this Week",
-      "link": "https://www.barchart.com/story/news/9447521/fed-minutes-santa-rally-and-other-key-things-to-watch-this-week?.tsrc=rss",
-      "summary": "The final week of 2026 brings thin holiday trading and only a handful of catalysts. The S&P 500 closed at 7,430.93 on December 24, up roughly 8.3% for the year. Back-to-back winning weeks have lifted the index from November's sharp tech-led pullback.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-27T18:00:03Z"
-    },
-    {
-      "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
-      "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
-      "summary": "Greg Abel inherited a legend's empire, then lost the legend himself. Buybacks returned, cash got deployed, and a $10 billion Alphabet bet landed, but one warning sign in insurance could still test whether Berkshire's cheap valuation holds up.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-27T17:34:58Z"
-    },
-    {
-      "title": "BofA identifie 5 opportunités de marché face aux mutations démographiques américaines",
-      "link": "https://fr.investing.com/news/stock-market-news/bofa-identifie-5-opportunites-de-marche-face-aux-mutations-demographiques-americaines-3746295",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-27T17:34:52Z"
-    },
-    {
-      "title": "Will the Stock Market Crash in 2027? What History Says.",
-      "link": "https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/?.tsrc=rss",
-      "summary": "While some investors are expecting a market crash, I would not bet on it.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-27T17:05:01Z"
-    },
-    {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
@@ -299,15 +497,6 @@
       "published_at": "2026-12-27T17:00:00Z"
     },
     {
-      "title": "Piper Sandler anticipe un rebond surprise du marché immobilier en 2027",
-      "link": "https://fr.investing.com/news/stock-market-news/piper-sandler-anticipe-un-rebond-surprise-du-marche-immobilier-en-2027-3746294",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-27T16:35:15Z"
-    },
-    {
       "title": "Caviar - Censurez vos PDF sans laisser le texte dessous",
       "link": "https://korben.info/caviar-caviardage-pdf-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "summary": "Un rectangle noir dessiné sur un PDF peut laisser le texte copiable. Caviar refait chaque page en image sur Mac, mais la relecture vous revient.",
@@ -315,15 +504,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-27T16:34:26Z"
-    },
-    {
-      "title": "Bank of America sélectionne ses meilleures valeurs de consommation de base américaines pour 2027",
-      "link": "https://fr.investing.com/news/stock-market-news/bank-of-america-selectionne-ses-meilleures-valeurs-de-consommation-de-base-americaines-pour-2027-3746292",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-27T16:26:26Z"
     },
     {
       "title": "Historic Paris BHV department store closes after 170 years",
@@ -479,15 +659,6 @@
       "published_at": "2026-12-27T08:05:09Z"
     },
     {
-      "title": "UBS dévoile ses 13 valeurs biotechs small et mid-cap favorites pour 2027",
-      "link": "https://fr.investing.com/news/stock-market-news/ubs-devoile-ses-13-valeurs-biotechs-small-et-midcap-favorites-pour-2027-3746284",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-27T08:04:11Z"
-    },
-    {
       "title": "Record rush to court before no-fault evictions ended",
       "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
       "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
@@ -504,24 +675,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-27T08:00:59Z"
-    },
-    {
-      "title": "Quelles sont les opportunités pour les cadres du privé dans le secteur de la Défense ?",
-      "link": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/quelles-sont-les-opportunites-pour-les-cadres-du-prive-dans-le-secteur-de-la-defense_8305245.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "L'association pour l'emploi des cadres, l'Apec, s'est livrée à un petit jeu. Elle a analysé les offres d'emploi publiées sur son site internet entre 2022 et 2025. Uniquement celles liées aux métiers de la Défense et de l'Armement à destination des cadres du secteur privé. Quels sont les résultats ?",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-27T08:00:04Z"
-    },
-    {
-      "title": "L’association chinoise des valeurs mobilières appelle à soutenir les marchés",
-      "link": "https://fr.investing.com/news/stock-market-news/lassociation-chinoise-des-valeurs-mobilieres-appelle-a-soutenir-les-marches-3746282",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-27T06:41:51Z"
     },
     {
       "title": "Congé, prime à la naissance... Ces 5 aides à ne pas oublier avant et après la naissance d'un enfant",
@@ -569,33 +722,6 @@
       "published_at": "2026-12-27T01:09:00Z"
     },
     {
-      "title": "125 hectares de bâtiments en glace : en Chine, le festival de Harbin dresse un village enchanté aux airs de conte de fées",
-      "link": "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Imaginez des toboggans géants, des palais ou encore des sculptures entièrement composés de glace… En Chine, le festival de sculptures sur glace et de neige de Harbin vient d'ouvrir ses portes. Découvrez le chantier titanesque derrière ce décor féerique.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-26T22:48:02Z"
-    },
-    {
-      "title": "Champagne, foie gras, chocolat… Les commerçants renforcent la surveillance face aux vols durant les fêtes",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/champagne-foie-gras-chocolat-les-commercants-renforcent-la-surveillance-face-aux-vols-durant-les-fetes_8345468.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Avec les fêtes de fin d'année, les commerçants font face à une recrudescence des vols. Les produits onéreux, comme le champagne et le foie gras, sont particulièrement convoités. Pour renforcer la sécurité, certains commerçants utilisent l'intelligence artificielle.",
-      "source": "Franceinfo Éco",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-26T22:37:51Z"
-    },
-    {
-      "title": "\"Ils n'auront jamais le goût qu'on a ici\" : les fromages américains porteront-ils bientôt les appellations françaises ?",
-      "link": "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "La nouvelle offensive commerciale de l'administration Trump vise directement l'un des trésors de la gastronomie française : le fromage. Les fermiers américains vont-ils bientôt exporter du brie ou du camembert made in USA ? Une nouvelle législation américaine suscite l'inquiétude des fromagers français.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-26T22:34:24Z"
-    },
-    {
       "title": "États-Unis: la cryptomonnaie s'effondre, mais le clan Trump en profite quand même",
       "link": "https://www.rfi.fr/fr/%C3%A9conomie/20261226-%C3%A9tats-unis-la-cryptomonnaie-s-effondre-mais-le-clan-trump-en-profite-quand-m%C3%AAme",
       "summary": "L'année se termine avec un net recul des cryptomonnaies après deux années fastes. Mais cela n'est pas une mauvaise nouvelle pour Donald Trump et son entreprise de crypto World Liberty. Le président américain s'arrange toujours pour gagner, même quand ses entreprises se portent mal, ainsi que le révèle une enquête du média Propublica.",
@@ -630,15 +756,6 @@
       "category": "Finance & Macro",
       "lang": "EN",
       "published_at": "2026-12-26T18:08:04Z"
-    },
-    {
-      "title": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
-      "link": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Si les effets de l'IA se font déjà sentir, on ne peut pas dire que tous les métiers numériques vont disparaître dans les années à venir.",
-      "source": "Franceinfo Éco",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-26T16:00:04Z"
     },
     {
       "title": "Chine: vers une collecte d'impôt sur le revenu record en ciblant les contribuables les plus fortunés",
@@ -695,15 +812,6 @@
       "published_at": "2026-12-26T08:40:03Z"
     },
     {
-      "title": "Distrobox - Toutes les distros Linux dans votre terminal",
-      "link": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Distrobox 2.0, réécrit en Go, lance Fedora, Alpine, openSUSE ou Rocky Linux dans un conteneur Podman ou Docker, directement depuis votre terminal Linux.",
-      "source": "Korben",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-26T08:25:18Z"
-    },
-    {
       "title": "L’Éthiopie rejette les accusations d’attaques des RSF depuis son territoire",
       "link": "https://fr.investing.com/news/economy-news/lethiopie-rejette-les-accusations-dattaques-des-rsf-depuis-son-territoire-3746248",
       "summary": "",
@@ -711,24 +819,6 @@
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2026-12-26T08:05:38Z"
-    },
-    {
-      "title": "Pour ne plus manquer les jeux gratuits d'Epic Games, Steam, GOG et itch.io",
-      "link": "https://korben.info/page-jeux-gratuits-epic-steam-gog.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "Epic Games, Steam, GOG, itch.io : la page Jeux gratuits de korben.info classe les jeux offerts par heure de fin et se filtre selon votre machine.",
-      "source": "Korben",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-26T07:43:25Z"
-    },
-    {
-      "title": "« Ma retraite Carsat va être augmentée pour 2027 ? »",
-      "link": "https://www.moneyvox.fr/retraite/actualites/111891/ma-retraite-carsat-va-etre-augmentee-pour-2027",
-      "summary": "Gel ? Désindexation ? Indexation ? Et sur quelle inflation ? Difficile de s'y retrouver pour les retraités du régime général, à l'image de Claudine,...",
-      "source": "MoneyVox",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-26T06:01:00Z"
     },
     {
       "title": "2026, année de la défense des souverainetés économiques",
@@ -740,15 +830,6 @@
       "published_at": "2026-12-26T06:00:06Z"
     },
     {
-      "title": "Assurance retraite, Agirc-Arrco, Ircantec... Le calendrier 2027 des versements de vos pensions",
-      "link": "https://www.moneyvox.fr/retraite/actualites/111821/assurance-retraite-agirc-arrco-ircantec-le-calendrier-2027-des-versements-de-vos-pensions",
-      "summary": "Quand recevrez-vous votre pension de retraite l'année prochaine ? Les principaux régimes ont des jours différents. Retrouvez le...",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-26T05:31:00Z"
-    },
-    {
       "title": "Quoting Sholto Douglas, Anthropic",
       "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some…",
@@ -756,15 +837,6 @@
       "category": "IA",
       "lang": "EN",
       "published_at": "2026-12-26T05:10:47Z"
-    },
-    {
-      "title": "PEA ou compte-titres : ce qu'il faut savoir avant d'investir votre premier euro",
-      "link": "https://www.moneyvox.fr/bourse/actualites/111826/pea-ou-compte-titres-ce-quil-faut-savoir-avant-investir-votre-premier-euro",
-      "summary": "Les investisseurs particuliers sont de plus en plus nombreux en France sur les marchés boursiers. Mais quand on démarre, est-il plus intéressant...",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-26T05:00:59Z"
     },
     {
       "title": "La Corée du Sud lance la conception d’un sous-marin nucléaire",
@@ -792,15 +864,6 @@
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2026-12-26T04:09:58Z"
-    },
-    {
-      "title": "Crédit Agricole, SG, BoursoBank, Banque Postale... Quand vos intérêts 2026 seront versés sur vos livrets ?",
-      "link": "https://www.moneyvox.fr/livret/actualites/111831/credit-agricole-sg-boursobank-banque-postale-quand-vos-interets-2026-seront-verses-sur-vos-livrets",
-      "summary": "C'est une petite bizarrerie à l'époque où l'information instantanée est devenue la norme. Vos intérêts annuels ne sont pas toujours visibles dès le...",
-      "source": "MoneyVox",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-26T04:01:00Z"
     },
     {
       "title": "La Grande-Bretagne interdira les parrainages de jeux de hasard non agréés dès août 2027",
@@ -837,69 +900,6 @@
       "category": "IA",
       "lang": "EN",
       "published_at": "2026-12-25T15:45:33Z"
-    },
-    {
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite .…",
-      "source": "Simon Willison",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-25T11:31:54Z"
-    },
-    {
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
-      "source": "MIT Tech Review",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-25T10:00:00Z"
-    },
-    {
-      "title": "datasette-sparklines 0.1",
-      "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
-      "source": "Simon Willison",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-25T08:57:27Z"
-    },
-    {
-      "title": "En Israël, le marché de la datte perturbé",
-      "link": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261225-en-isra%C3%ABl-le-march%C3%A9-de-la-datte-perturb%C3%A9",
-      "summary": "En Israël, le marché de la datte a été bousculé ces dernières années et évolue rapidement. Si la récolte a été bonne en 2026, le secteur reste dépendant des exportations. Et la guerre à Gaza et le boycott de produits issus de la colonisation a des conséquences sur la vente. Sans oublier les autres pays producteurs concurrents qui pourraient bien perturber encore plus la filière.",
-      "source": "RFI Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-25T00:23:43Z"
-    },
-    {
-      "title": "Tunisie: des femmes diplômées en grève de la faim pour obtenir un emploi",
-      "link": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261224-tunisie-des-femmes-dipl%C3%B4m%C3%A9es-en-gr%C3%A8ve-de-la-faim-pour-obtenir-un-emploi",
-      "summary": "À El Hamma, dans le sud de la Tunisie, une soixantaine de femmes diplômées sont en grève de la faim depuis le début du mois. Elles réclament l'application d'une loi de 2025 sur le recrutement des chômeurs de longue durée. Alors que les femmes sont majoritaires à l'université, 33,2% des diplômées sont sans emploi, contre 13,5% des hommes.",
-      "source": "RFI Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-24T23:00:41Z"
-    },
-    {
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the…",
-      "source": "Simon Willison",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-24T22:58:15Z"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "source": "TechCrunch AI",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-24T22:32:42Z"
     }
   ],
   "media": [
@@ -1138,7 +1138,7 @@
       "thumbnail": "https://i.ytimg.com/vi/FDORZBQDR-w/hqdefault.jpg"
     },
     {
-      "title": "La France tient encore, mais plus pour longtemps",
+      "title": "Pourquoi la France est la seule à reculer",
       "link": "https://www.youtube.com/watch?v=PqppYDVjCVA",
       "channel": "Finary",
       "category": "Bourse & ETF",
