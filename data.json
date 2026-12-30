@@ -1,41 +1,212 @@
 {
-  "last_updated": "2026-12-29T18:24:28Z",
+  "last_updated": "2026-12-29T23:59:44Z",
   "articles": [
     {
-      "title": "STOXX 600 closes flat but marks longest winning streak in 19 months",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-climb-as-cuba-does-not-retaliate-to-us-strikes-5105795",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T18:13:26Z"
-    },
-    {
-      "title": "Factbox-Airlines suspend flights to Cuba following US military strikes",
-      "link": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5105872",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T18:13:15Z"
-    },
-    {
-      "title": "US CDC reports 23rd measles-related death in 2026",
-      "link": "https://www.investing.com/news/stock-market-news/us-cdc-reports-23rd-measlesrelated-death-in-2026-5106357",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T18:12:58Z"
-    },
-    {
-      "title": "Quantum Computing Stocks Are Rising After a Brutal 2026. Is the Sell-Off Finally Over?",
-      "link": "https://www.fool.com/investing/2026/12/29/quantum-computing-stocks-are-rising-after-a-brutal-2026-is-the-sell-off-finally-over/?.tsrc=rss",
-      "summary": "IonQ is joining a major stock index, and Rigetti just delivered India's largest quantum computer, but the group is still losing far more money than it brings in.",
+      "title": "If You Invest $1,000 in VOO Today, Here's What History Says It Could Be Worth in 10 Years",
+      "link": "https://www.fool.com/investing/2026/12/29/if-you-invest-usd1-000-in-voo-today-here-s-what-history-says-it-could-be-worth-in-10-years/?.tsrc=rss",
+      "summary": "The Vanguard S&P 500 ETF is still a rock-solid long-term investment.",
       "source": "Yahoo Finance S&P 500",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-29T18:09:07Z"
+      "published_at": "2026-12-29T23:25:02Z"
+    },
+    {
+      "title": "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport",
+      "link": "https://www.investing.com/news/stock-market-news/bomb-threat-prompts-evacuation-of-frontier-airlines-plane-at-new-york-airport-5106812",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T23:24:04Z"
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "source": "TechCrunch AI",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-29T23:23:56Z"
+    },
+    {
+      "title": "Five REIT ETFs worth tracking: yields, returns, and costs compared",
+      "link": "https://finance.yahoo.com/real-estate/articles/five-reit-etfs-worth-tracking-230905873.html?.tsrc=rss",
+      "summary": "Investing.com -- A screen of REIT and real estate ETFs returned a clear pattern. Four of the five picks below are US-focused, and one adds global reach. Prices and returns are index snapshots and may lag live quotes. Figures are as of the Dec 29, 2026 screen.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T23:09:05Z"
+    },
+    {
+      "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+      "link": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:54:45Z"
+    },
+    {
+      "title": "L'économiste Paul Jorion, qui avait anticipé la crise de 2008, est mort",
+      "link": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Paul Jorion avait prévu dans un livre la crise des subprimes aux Etats-Unis. \"Il s'est éteint mardi à Vannes des suites d'un cancer\", a annoncé son fils Sylvestre Sbille.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-29T22:41:07Z"
+    },
+    {
+      "title": "Small-cap financials screen: Pathward leads on value and buybacks",
+      "link": "https://www.investing.com/news/stock-market-news/smallcap-financials-screen-pathward-leads-on-value-and-buybacks-93CH-5106809",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:39:35Z"
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "link": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:18:51Z"
+    },
+    {
+      "title": "Lula nomme Rossano Maranhão PDG de Banco do Brasil en pleine crise agricole",
+      "link": "https://fr.investing.com/news/stock-market-news/lula-nomme-rossano-maranhao-pdg-de-banco-do-brasil-en-pleine-crise-agricole-93CH-3747497",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-29T22:16:29Z"
+    },
+    {
+      "title": "Lula names Rossano Maranhão as Banco do Brasil CEO amid farm loan crisis",
+      "link": "https://www.investing.com/news/stock-market-news/lula-names-rossano-maranhao-as-banco-do-brasil-ceo-amid-farm-loan-crisis-93CH-5106746",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:15:40Z"
+    },
+    {
+      "title": "NXP Semiconductors (NXPI) Registers a Bigger Fall Than the Market: Important Facts to Note",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-registers-bigger-221504504.html?.tsrc=rss",
+      "summary": "NXP Semiconductors (NXPI) closed at $269.14 in the latest trading session, marking a -1.03% move from the prior day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:15:04Z"
+    },
+    {
+      "title": "Pan American Silver (PAAS) Declines More Than Market: Some Information for Investors",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pan-american-silver-paas-declines-221504433.html?.tsrc=rss",
+      "summary": "The latest trading day saw Pan American Silver (PAAS) settling at $32.69, representing a -2.74% change from its previous close.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:15:04Z"
+    },
+    {
+      "title": "Here's Why AngloGold Ashanti (AU) Fell More Than Broader Market",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-anglogold-ashanti-au-221503827.html?.tsrc=rss",
+      "summary": "AngloGold Ashanti (AU) reached $74.23 at the closing of the latest trading day, reflecting a -1.54% change compared to its last close.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:15:03Z"
+    },
+    {
+      "title": "Nucor (NUE) Increases Despite Market Slip: Here's What You Need to Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-increases-despite-market-221503217.html?.tsrc=rss",
+      "summary": "In the latest trading session, Nucor (NUE) closed at $283.85, marking a +1.86% move from the previous day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:15:03Z"
+    },
+    {
+      "title": "Lyft (LYFT) Dips More Than Broader Market: What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lyft-lyft-dips-more-broader-221503105.html?.tsrc=rss",
+      "summary": "In the closing of the recent trading day, Lyft (LYFT) stood at $15.65, denoting a -2.13% move from the preceding trading day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:15:03Z"
+    },
+    {
+      "title": "Astera Labs, Inc. (ALAB) Suffers a Larger Drop Than the General Market: Key Insights",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-inc-alab-suffers-221503932.html?.tsrc=rss",
+      "summary": "Astera Labs, Inc. (ALAB) concluded the recent trading session at $197.75, signifying a -5.31% move from its prior day's close.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:15:03Z"
+    },
+    {
+      "title": "Why HudBay Minerals (HBM) Dipped More Than Broader Market Today",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-hudbay-minerals-hbm-dipped-221503903.html?.tsrc=rss",
+      "summary": "HudBay Minerals (HBM) concluded the recent trading session at $18.31, signifying a -1.56% move from its prior day's close.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:15:03Z"
+    },
+    {
+      "title": "Why Western Union (WU) Dipped More Than Broader Market Today",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-western-union-wu-dipped-221502233.html?.tsrc=rss",
+      "summary": "Western Union (WU) closed at $5.91 in the latest trading session, marking a -1.83% move from the prior day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:15:02Z"
+    },
+    {
+      "title": "\"C'est la période la plus critique pour nous\" : après Noël, le difficile tri des 20 000 tonnes de papier cadeau",
+      "link": "https://www.franceinfo.fr/economie/c-est-la-periode-la-plus-critique-pour-nous-apres-noel-le-difficile-tri-des-20-000-tonnes-de-papier-cadeau_8349080.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Attention aux erreurs de tri quand vous jetez vos papiers cadeaux de Noël, car pas moins de 20 000 tonnes partent à la poubelle, mais tout ne se recycle pas. Du déballage au recyclage, nous retraçons l'itinéraire de votre emballage.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-29T22:09:58Z"
+    },
+    {
+      "title": "Moyens de paiement : les Français utilisent-ils encore les chèques ?",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Votre chéquier vit-il ses dernières heures ? L’État supprime petit à petit ce moyen de paiement. Il faut dire que chaque titre encaissé lui coûte 2,50 euros. Plusieurs communes ont pris les devants et interdisent certains paiements par chèque. Ce geste qu'on connaît presque tous va peut-être bientôt tomber aux oubliettes.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-29T22:09:14Z"
+    },
+    {
+      "title": "VIDEO. \"On commençait à avoir très chaud\" : le témoignage des passagers du TGV Paris-Toulon retardé de 8 heures",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-commencait-a-avoir-tres-chaud-le-temoignage-des-passagers-du-tgv-paris-toulon-retarde-de-heures_8348984.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Les 450 passagers d'un TGV Paris-Toulon ont mis 12 heures pour arriver à destination au lieu des quatre heures normalement prévues. Ils se sont retrouvés bloqués toute la nuit à cause d'une panne alors que le trafic est resté très fortement perturbé mardi 29 décembre entre la capitale et le Sud-Est.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-29T22:07:11Z"
+    },
+    {
+      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+      "link": "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:01:01Z"
+    },
+    {
+      "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+      "link": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-29T22:00:43Z"
     },
     {
       "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case",
@@ -44,7 +215,7 @@
       "source": "Investing.com EN Stocks",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-29T18:06:22Z"
+      "published_at": "2026-12-29T21:54:16Z"
     },
     {
       "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
@@ -53,43 +224,151 @@
       "source": "Investing.com EN Stocks",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-29T18:04:14Z"
+      "published_at": "2026-12-29T21:41:15Z"
     },
     {
-      "title": "Les actions SpaceX grimpent après une demande FCC pour Lunarlink",
-      "link": "https://fr.investing.com/news/stock-market-news/les-actions-spacex-grimpent-apres-une-demande-fcc-pour-lunarlink-3747388",
+      "title": "Deauville vote en faveur d'une taxe sur les résidences secondaires vides",
+      "link": "https://www.franceinfo.fr/economie/immobilier/deauville-vote-en-faveur-d-une-taxe-sur-les-residences-secondaires-vides_8349098.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Pour lutter contre les logements vacants, le conseil municipal de Deauville (Calvados) a voté l'instauration d'une taxe sur les logements secondaires inoccupés, révèle mardi ICI Normandie. Il y en a près de 200 dans une année, dans la commune de 3 500 habitants.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-29T21:31:11Z"
+    },
+    {
+      "title": "Le directeur de l’IA de Meta prédit que l’IA surpassera les humains",
+      "link": "https://fr.investing.com/news/stock-market-news/le-directeur-de-lia-de-meta-predit-que-lia-surpassera-les-humains-3747447",
       "summary": "",
       "source": "Investing.com FR Bourse",
       "category": "Bourse & ETF",
       "lang": "FR",
-      "published_at": "2026-12-29T18:00:57Z"
+      "published_at": "2026-12-29T21:08:42Z"
     },
     {
-      "title": "SpaceX shares climb after filing FCC bid for 605-satellite Lunarlink network",
-      "link": "https://www.investing.com/news/stock-market-news/spacex-shares-climb-after-filing-fcc-bid-for-605satellite-lunarlink-network-5106353",
+      "title": "Nvidia face une concurrence croissante alors que ses clients évaluent Google et AMD",
+      "link": "https://fr.investing.com/news/stock-market-news/nvidia-face-une-concurrence-croissante-alors-que-ses-clients-evaluent-google-et-amd-3747440",
       "summary": "",
-      "source": "Investing.com EN Stocks",
+      "source": "Investing.com FR Bourse",
       "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T18:00:57Z"
+      "lang": "FR",
+      "published_at": "2026-12-29T21:00:03Z"
     },
     {
-      "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
-      "link": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T18:00:50Z"
-    },
-    {
-      "title": "AI CapEx, Corporate Earnings Help US Benchmark Equity Indexes Post Single-Digit Gains in 2026",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-capex-corporate-earnings-help-175904711.html?.tsrc=rss",
-      "summary": "The US equity indexes rose this year as artificial intelligence capital expenditure and corporate ea",
-      "source": "Yahoo Finance S&P 500",
+      "title": "Datasette video advent calendar retrospective",
+      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents…",
+      "source": "Simon Willison",
       "category": "IA",
       "lang": "EN",
-      "published_at": "2026-12-29T17:59:04Z"
+      "published_at": "2026-12-29T20:24:35Z"
+    },
+    {
+      "title": "Sébastien Lecornu souhaite que la question du logement soit au cœur de la campagne présidentielle",
+      "link": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "Après avoir échoué à avoir trouvé un compromis sur un texte pour lutter contre la crise du logement, le Premier ministre souhaite que la loi soit votée \"avant la fin de l'hiver\".",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-29T20:23:30Z"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "source": "TechCrunch AI",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-29T20:15:00Z"
+    },
+    {
+      "title": "Le rendement des obligations canadiennes à 10 ans monte sous la pression mondiale",
+      "link": "https://fr.investing.com/news/economy-news/le-rendement-des-obligations-canadiennes-a-10-ans-monte-sous-la-pression-mondiale-3747424",
+      "summary": "",
+      "source": "Investing.com FR Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-29T19:50:10Z"
+    },
+    {
+      "title": "Actions sur les marchés canadiens : le pétrole monte, l’or et le cannabis reculent",
+      "link": "https://fr.investing.com/news/stock-market-news/actions-sur-les-marches-canadiens--le-petrole-monte-lor-et-le-cannabis-reculent-3747426",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-29T19:50:09Z"
+    },
+    {
+      "title": "L’Italie inflige une amende de 218 millions € à des fabricants de câbles",
+      "link": "https://fr.investing.com/news/stock-market-news/litalie-inflige-une-amende-de-218-millions--a-des-fabricants-de-cables-93CH-3747413",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-29T19:16:59Z"
+    },
+    {
+      "title": "Pourquoi l’action Cisco Systems s’envole-t-elle vers un record historique ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-cisco-systems-senvoletelle-vers-un-record-historique--93CH-3747408",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-29T19:01:41Z"
+    },
+    {
+      "title": "Ce qui change en 2027 pour votre argent, nouveaux prix des TGV... Les 3 infos du jour",
+      "link": "https://www.moneyvox.fr/votre-argent/actualites/111923/ce-qui-change-en-2027-pour-votre-argent-nouveaux-prix-des-tgv-les-3-infos-du-jour",
+      "summary": "Ce qui va changer pour votre portefeuille en 2027 ; des démarches simplifiées pour déposer un dossier de surendettement ; une hausse du prix des...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-29T19:00:59Z"
+    },
+    {
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "source": "Federal Reserve",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-29T19:00:00Z"
+    },
+    {
+      "title": "Pourquoi l’action Uber chute-t-elle aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-uber-chutetelle-aujourdhui--93CH-3747407",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-29T18:53:00Z"
+    },
+    {
+      "title": "Pourquoi l’action Under Armour progresse-t-elle aujourd’hui ?",
+      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-under-armour-progressetelle-aujourdhui--93CH-3747406",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-29T18:49:11Z"
+    },
+    {
+      "title": "Les données Nielsen de Goldman Sachs montrent des résultats mitigés pour les sodas en Europe",
+      "link": "https://fr.investing.com/news/stock-market-news/les-donnees-nielsen-de-goldman-sachs-montrent-des-resultats-mitiges-pour-les-sodas-en-europe-93CH-3747401",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-29T18:38:21Z"
+    },
+    {
+      "title": "Citi voit des risques baissiers sur les marges des carburants au Brésil",
+      "link": "https://fr.investing.com/news/stock-market-news/citi-voit-des-risques-baissiers-sur-les-marges-des-carburants-au-bresil-93CH-3747399",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-29T18:36:05Z"
     },
     {
       "title": "Après la fermeture définitive du BHV, son président sera jugé en 2027 pour travail dissimulé",
@@ -101,60 +380,6 @@
       "published_at": "2026-12-29T17:57:06Z"
     },
     {
-      "title": "US FDA issues third warning to Medline over manufacturing quality violations",
-      "link": "https://www.investing.com/news/stock-market-news/us-fda-issues-third-warning-to-medline-over-manufacturing-quality-violations-5106349",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T17:54:40Z"
-    },
-    {
-      "title": "Moderna Is Having the Best Year of Any S&P 500 Stock This Century",
-      "link": "https://app.moby.co/home/news/news-moderna-is-having-the-best-year-of-any-sp-500-stock-this-century?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-      "summary": "Moderna shares surged more than 6% Tuesday after a federal appeals court handed the company a major legal win, putting its 750% annual rally back on record pace.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T17:51:14Z"
-    },
-    {
-      "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
-      "link": "https://www.investing.com/news/stock-market-news/spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon-5106346",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T17:48:27Z"
-    },
-    {
-      "title": "Inflation Pressures Impair Regal Rexnord (RRX) Share Price Despite Intact Thesis",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/inflation-pressures-impair-regal-rexnord-173536907.html?.tsrc=rss",
-      "summary": "Nomura Asset Management, an investment management firm, released its Q3 2026 investor letter for “Nomura Small Cap Value Fund.” The letter can be downloaded here. In the quarter, US small-cap equities underperformed their larger counterparts, with the Russell 2000® Value Index declining 4.91%. Small-cap growth stocks fell 9.39%, while the S&P 500® Index rose 2.30%. […]",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T17:35:36Z"
-    },
-    {
-      "title": "Valuation Consolidation Pulled Back Allegro MicroSystems (ALGM) Following H1 Rerating",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/valuation-consolidation-pulled-back-allegro-173351686.html?.tsrc=rss",
-      "summary": "Nomura Asset Management, an investment management firm, released its Q3 2026 investor letter for “Nomura Small Cap Value Fund.” The letter can be downloaded here. In the quarter, US small-cap equities underperformed their larger counterparts, with the Russell 2000® Value Index declining 4.91%. Small-cap growth stocks fell 9.39%, while the S&P 500® Index rose 2.30%. […]",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T17:33:51Z"
-    },
-    {
-      "title": "TTM Technologies (TTMI) Retained After Record Quarterly Execution",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ttm-technologies-ttmi-retained-record-173219243.html?.tsrc=rss",
-      "summary": "Nomura Asset Management, an investment management firm, released its Q3 2026 investor letter for “Nomura Small Cap Value Fund.” The letter can be downloaded here. In the quarter, US small-cap equities underperformed their larger counterparts, with the Russell 2000® Value Index declining 4.91%. Small-cap growth stocks fell 9.39%, while the S&P 500® Index rose 2.30%. […]",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T17:32:19Z"
-    },
-    {
       "title": "Société Générale poursuit son ascension : le journal de la bourse du mardi 29 décembre 2026",
       "link": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026",
       "summary": "L'analyse de la séance bourse du mardi 29 décembre avec les experts de Meilleurtaux Placement....",
@@ -162,15 +387,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-29T17:28:39Z"
-    },
-    {
-      "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
-      "link": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T17:18:44Z"
     },
     {
       "title": "APL : 150 000 étudiants concernés par le durcissement des règles",
@@ -182,42 +398,6 @@
       "published_at": "2026-12-29T17:15:03Z"
     },
     {
-      "title": "Pourquoi l’action Arbutus Biopharma s’effondre-t-elle aujourd’hui ?",
-      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-arbutus-biopharma-seffondretelle-aujourdhui--93CH-3747377",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-29T17:14:28Z"
-    },
-    {
-      "title": "International Seaways (INSW): Spot Rate Surge Drives Highest Quarterly Earnings in 10 Years",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/international-seaways-insw-spot-rate-171325098.html?.tsrc=rss",
-      "summary": "Nomura Asset Management, an investment management firm, released its Q3 2026 investor letter for “Nomura Small Cap Value Fund.” The letter can be downloaded here. In the quarter, US small-cap equities underperformed their larger counterparts, with the Russell 2000® Value Index declining 4.91%. Small-cap growth stocks fell 9.39%, while the S&P 500® Index rose 2.30%. […]",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T17:13:25Z"
-    },
-    {
-      "title": "En direct : 2027, l’année des actions minières ? Quelles opportunités ?",
-      "link": "https://fr.investing.com/news/stock-market-news/2027-lannee-des-actions-minieres--or-argent-et-cuivre-au-revelateur-3746380",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-29T17:03:12Z"
-    },
-    {
-      "title": "Microsoft Stock Is Approaching a Potential Turning Point. Here’s What Comes Next.",
-      "link": "https://247wallst.com/investing/2026/12/29/microsoft-stock-is-approaching-a-potential-turning-point-heres-what-comes-next/?.tsrc=rss",
-      "summary": "Azure just crossed $100 billion and Copilot has 30 million paid seats, yet Microsoft shares are slightly negative for the year. Wall Street sees a big rebound ahead, but a rich valuation and a $170 billion spending bill stand in the way.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T17:03:12Z"
-    },
-    {
       "title": "Épargne : découvrez sans attendre le montant de vos intérêts LDDS 2026",
       "link": "https://www.moneyvox.fr/livret/actualites/111925/epargne-decouvrez-sans-attendre-le-montant-de-vos-interets-ldds-2026",
       "summary": "Les intérêts 2026 de vos livrets d'épargne seront versés à l'occasion du passage à la nouvelle année. Combien va vous rapporter votre Livret de...",
@@ -225,87 +405,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-29T17:02:27Z"
-    },
-    {
-      "title": "Update: US Equity Indexes Fall Amid Thin Trading Volumes, Higher Treasury Yields",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-170038085.html?.tsrc=rss",
-      "summary": "(Updates with index/price moves and company news from the first paragraph.) US equity indexes sli",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Finance & Macro",
-      "lang": "EN",
-      "published_at": "2026-12-29T17:00:38Z"
-    },
-    {
-      "title": "L’action Moderna bondit de 7% après une décision judiciaire évitant 1,3 milliard $",
-      "link": "https://fr.investing.com/news/stock-market-news/laction-moderna-bondit-de-7-apres-une-decision-judiciaire-evitant-13-milliard--3747362",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-29T16:57:25Z"
-    },
-    {
-      "title": "Buying the dip could be a dangerous stock market habit in 2027",
-      "link": "https://finance.yahoo.com/markets/article/buying-the-dip-could-be-a-dangerous-stock-market-habit-in-2027-165614039.html?.tsrc=rss",
-      "summary": "To buy the dip next year or not. That is the big question.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-29T16:56:14Z"
-    },
-    {
-      "title": "J&J avance vers un accord de 5,5 milliards $ pour le talc",
-      "link": "https://fr.investing.com/news/stock-market-news/jj-avance-vers-un-accord-de-55-milliards--pour-le-talc-3747358",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-29T16:46:54Z"
-    },
-    {
-      "title": "Pourquoi l’action Alphabet chute-t-elle aujourd’hui ?",
-      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-alphabet-chutetelle-aujourdhui--93CH-3747353",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-29T16:36:36Z"
-    },
-    {
-      "title": "Pourquoi l’action SES AI s’envole-t-elle aujourd’hui ?",
-      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-ses-ai-senvoletelle-aujourdhui--93CH-3747352",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-29T16:36:13Z"
-    },
-    {
-      "title": "Musk, Amodei, Zuckerberg et d’autres témoigneront sur la sécurité de l’IA",
-      "link": "https://fr.investing.com/news/stock-market-news/musk-amodei-zuckerberg-et-dautres-temoigneront-sur-la-securite-de-lia-3747349",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-29T16:31:48Z"
-    },
-    {
-      "title": "L’action SES AI bondit de 10% grâce à un accord de batteries pour drones",
-      "link": "https://fr.investing.com/news/stock-market-news/laction-ses-ai-bondit-de-10-grace-a-un-accord-de-batteries-pour-drones-3747345",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-29T16:30:19Z"
-    },
-    {
-      "title": "L’action Royalty Management grimpe après un rachat d’actions de 2M$",
-      "link": "https://fr.investing.com/news/stock-market-news/laction-royalty-management-grimpe-apres-un-rachat-dactions-de-2m-3747343",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-29T16:27:37Z"
     },
     {
       "title": "Les douanes saisissent près de 300 000 produits dangereux au port de Marseille",
@@ -470,15 +569,6 @@
       "published_at": "2026-12-29T15:11:15Z"
     },
     {
-      "title": "Maisons fissurées : la liste des communes reconnues en état de catastrophe naturelle s'allonge",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/maisons-fissurees-la-liste-des-communes-reconnues-en-etat-de-catastrophe-naturelle-s-allonge_8348666.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "En raison de la sécheresse de l'été dernier, des fissures sur les murs de nombreuses maisons sont apparues. En conséquence, une nouvelle liste figurant dans un arrêté reconnaît l'état de catastrophe naturelle dans plus de 2 000 communes en France, ce qui pourrait permettre aux propriétaires d'être indemnisés.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-29T14:59:16Z"
-    },
-    {
       "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
       "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
       "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
@@ -495,15 +585,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-29T14:15:46Z"
-    },
-    {
-      "title": "Jusqu'à 1 300 euros de régularisation : près d'Orléans, des habitants réclament des explications sur leurs factures d'eau",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/jusqu-a-1-300-euros-de-regularisation-pres-d-orleans-des-habitants-reclament-des-explications-sur-leurs-factures-d-eau_8348645.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "C'est un coup de massue pour des centaines de foyers près d'Orléans. Certains vont devoir payer jusqu'à 1 300 euros de facture d'eau à cause d'une régularisation, après un bug des compteurs et des relevés automatiques en panne depuis 2024.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-29T14:12:36Z"
     },
     {
       "title": "Dès le 1er janvier, les ordonnances des médecins non-conventionnés ne seront plus remboursées",
@@ -540,15 +621,6 @@
       "category": "IA",
       "lang": "FR",
       "published_at": "2026-12-29T13:39:41Z"
-    },
-    {
-      "title": "Les prix de certains paquets de cigarettes vont augmenter au 1er janvier, jusqu'à 1,40 euro de hausse à prévoir",
-      "link": "https://www.franceinfo.fr/economie/les-prix-de-certains-paquets-de-cigarettes-vont-augmenter-au-1er-janvier-jusqu-a-1-40-euro-de-hausse-a-prevoir_8348585.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Le programme national de lutte contre le tabagisme 2023-2027 prévoit un prix du paquet de cigarettes de minimum 13 euros pour la nouvelle année.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-29T13:38:49Z"
     },
     {
       "title": "Tailscale - Limitez votre agent IA à une seule machine",
@@ -596,15 +668,6 @@
       "published_at": "2026-12-29T13:00:27Z"
     },
     {
-      "title": "\"Des heures et des heures sans la clim, sans les toilettes\" : des passagers bloqués toute la nuit dans un TGV",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/des-heures-et-des-heures-sans-la-clim-sans-les-toilettes-des-passagers-bloques-toute-la-nuit-dans-un-tgv_8348561.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Ce mardi 29 décembre, les trains vers le sud-est affichent jusqu'à trois heures de retard. Des passagers ont passé la nuit entière dans un TGV sans chauffage ni toilettes. Parti lundi à 18 heures de Paris, le train est arrivé à Toulon à 6 heures du matin.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-29T12:46:22Z"
-    },
-    {
       "title": "Combien coûte un robot ?",
       "link": "https://korben.info/combien-coute-un-robot.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
       "summary": "Aspirateur, tondeuse, chien robot, humanoïde, da Vinci : les prix à connaître fin 2026, et ce que devient l'étiquette d'un robot chinois avec le port et la TVA.",
@@ -623,15 +686,6 @@
       "published_at": "2026-12-29T10:58:51Z"
     },
     {
-      "title": "Le gouvernement annonce un gel des tarifs en 2027 pour les usagers des lignes POLT et Paris-Clermont-Ferrand",
-      "link": "https://www.franceinfo.fr/economie/transports/sncf/le-gouvernement-annonce-un-gel-des-tarifs-en-2027-pour-les-usagers-des-lignes-polt-et-paris-clermont-ferrand_8348444.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "La SNCF ne répercutera donc pas la hausse de l'inflation, estimée à 1,9%, sur les tarifs en 2027. Une décision prise pour la deuxième année consécutive.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-29T10:46:08Z"
-    },
-    {
       "title": "How will we know when we’ve found life beyond Earth?",
       "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
@@ -648,24 +702,6 @@
       "category": "IA",
       "lang": "EN",
       "published_at": "2026-12-29T10:00:00Z"
-    },
-    {
-      "title": "Bourse de Paris : le CAC 40 en prudente hausse",
-      "link": "https://www.moneyvox.fr/bourse/actualites/111916/bourse-de-paris-le-cac-40-en-prudente-hausse",
-      "summary": "La Bourse de Paris évolue en petite hausse mardi, sur un marché peu animé pour l'ultime semaine de l'année, les investisseurs jaugeant l'impact des...",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-29T09:29:07Z"
-    },
-    {
-      "title": "\"Très heureux et très fier du travail accompli\", se félicite le dirigeant du fabricant français du principe actif après un accord signé sur le paracétamol",
-      "link": "https://www.franceinfo.fr/sante/medicament/tres-heureux-et-tres-fier-du-travail-accompli-se-felicite-le-dirigeant-du-fabricant-francais-du-principe-actif-apres-un-accord-signe-sur-le-paracetamol_8348357.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "Invité mardi sur franceinfo, Pascal Villemagne salue un \"long projet commencé en 2021\". Le PDG de Seqens annonce que cela va permettre localement de \"créer de l'emploi directement\", avec une trentaine de nouveaux salariés sur le site de Roussillon (Isère).",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-29T09:23:32Z"
     },
     {
       "title": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
@@ -864,42 +900,6 @@
       "category": "Finance & Macro",
       "lang": "EN",
       "published_at": "2026-12-28T14:33:25Z"
-    },
-    {
-      "title": "Et si l'industrie française apprenait de l'armée à se protéger des pénuries ?",
-      "link": "https://theconversation.com/et-si-lindustrie-francaise-apprenait-de-larmee-a-se-proteger-des-penuries-293731",
-      "summary": "Comment protéger une usine des pénuries sans tout stocker ? Une recherche croise le cas d’une PME iséroise et l’expérience d’un officier de l’Armée de terre.",
-      "source": "The Conversation Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-28T12:27:57Z"
-    },
-    {
-      "title": "Grenade 2.0 : un stratège voit des échos de 1983 dans les frappes sur Cuba",
-      "link": "https://fr.investing.com/news/economy-news/grenade-20--un-stratege-voit-des-echos-de-1983-dans-les-frappes-sur-cuba-3746506",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-28T11:56:29Z"
-    },
-    {
-      "title": "Frappes américaines sur Cuba : enjeux, scénarios et impacts pour les marchés",
-      "link": "https://fr.investing.com/news/economy-news/frappes-americaines-sur-cuba--enjeux-scenarios-et-impacts-pour-les-marches-3746463",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-28T11:52:03Z"
-    },
-    {
-      "title": "Cinq points à surveiller sur les marchés la semaine prochaine",
-      "link": "https://fr.investing.com/news/economy-news/cinq-points-a-surveiller-sur-les-marches-la-semaine-prochaine-3746418",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-28T10:48:42Z"
     }
   ],
   "media": [
@@ -913,7 +913,7 @@
       "thumbnail": "https://i.ytimg.com/vi/Y9DnKnBIcvQ/hqdefault.jpg"
     },
     {
-      "title": "SpaceX, Anthropic, Nvidia, Buffett : ce qu'il faut comprendre pour bien investir en 2027",
+      "title": "Vous n'êtes pas prêts pour 2027 (votre portefeuille non plus)",
       "link": "https://www.youtube.com/watch?v=aRqwBsrUjgo",
       "channel": "La Martingale",
       "category": "Finance & Macro",
