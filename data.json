@@ -1,32 +1,221 @@
 {
-  "last_updated": "2026-12-31T22:24:00Z",
+  "last_updated": "2027-01-01T03:23:27Z",
   "articles": [
     {
-      "title": "Update: Equities Fall on Last Day of 2026 as Oil Jumps",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-last-day-2026-215643824.html?.tsrc=rss",
-      "summary": "(Updates with market moves and other changes, if any.) US stocks fell Thursday, capping a volatil",
+      "title": "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There.",
+      "link": "https://www.fool.com/investing/2026/12/31/the-stock-market-is-showing-something-it-has-shown-only-4-other-times-in-almost-a-century-history-says-how-stocks-fared-from-there/?.tsrc=rss",
+      "summary": "What happened to the economy after the two averages crossed made a big difference in how stocks performed.",
       "source": "Yahoo Finance S&P 500",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-31T21:56:43Z"
+      "published_at": "2027-01-01T02:57:02Z"
     },
     {
-      "title": "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years",
-      "link": "https://nypost.com/2026/12/31/business/stocks-slide-to-end-a-bumpy-2026-as-sp-500-marks-worst-return-in-three-years/?.tsrc=rss",
-      "summary": "The S&P 500 fell 0.9%, closing the year at 7,265.61. It marked a 6.1% increase over the year – far below estimates it would match the roughly 16% gain seen over 2025.",
-      "source": "Yahoo Finance S&P 500",
+      "title": "China court declares Evergrande’s main property unit bankrupt",
+      "link": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-31T21:54:06Z"
+      "published_at": "2027-01-01T02:18:25Z"
     },
     {
-      "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/?.tsrc=rss",
-      "summary": "A sharp rise in oil prices and renewed geopolitical uncertainty rattled markets, complicating the outlook for stocks heading into the new year.",
+      "title": "Quoting Ben Collins",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty…",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2027-01-01T01:39:12Z"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "source": "BBC Business",
+      "category": "Finance & Macro",
+      "lang": "EN",
+      "published_at": "2026-12-31T23:49:15Z"
+    },
+    {
+      "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
+      "link": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T23:48:22Z"
+    },
+    {
+      "title": "unkernel",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly…",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-31T23:47:39Z"
+    },
+    {
+      "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T23:39:26Z"
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.…",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2026-12-31T23:33:36Z"
+    },
+    {
+      "title": "En Afrique, les investisseurs chinois à l'offensive de la filière avicole",
+      "link": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261231-en-afrique-les-investisseurs-chinois-%C3%A0-l-offensive-de-la-fili%C3%A8re-avicole",
+      "summary": "Au Gabon, les importations de poulets de chair doivent être interdites à partir du 1ᵉʳ janvier. Un défi pour un pays qui importe encore l'essentiel de sa consommation, et une aubaine pour les investisseurs chinois, qui multiplient les projets dans le secteur avicole au Gabon comme ailleurs sur le continent. Quelle place les investisseurs chinois comptent-ils prendre sur le marché gabonais ? À terme, ils pourraient…",
+      "source": "RFI Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-31T23:18:52Z"
+    },
+    {
+      "title": "Trump impose des droits de douane de 35% sur les voitures canadiennes",
+      "link": "https://fr.investing.com/news/economy-news/trump-impose-des-droits-de-douane-de-35-sur-les-voitures-canadiennes-3748818",
+      "summary": "",
+      "source": "Investing.com FR Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2026-12-31T23:08:24Z"
+    },
+    {
+      "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+      "link": "https://www.fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000/?.tsrc=rss",
+      "summary": "Investors in Vanguard's popular index fund have missed out on surprisingly little so far.",
       "source": "Yahoo Finance S&P 500",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2026-12-31T21:49:41Z"
+      "published_at": "2026-12-31T22:53:01Z"
+    },
+    {
+      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+      "link": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:42:21Z"
+    },
+    {
+      "title": "New York sued over children’s online safety law",
+      "link": "https://www.investing.com/news/stock-market-news/new-york-sued-over-childrens-online-safety-law-5109445",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:36:21Z"
+    },
+    {
+      "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+      "link": "https://www.investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:30:34Z"
+    },
+    {
+      "title": "Les rendements canadiens bondissent, le taux à 2 ans grimpe de 70 pb en 2026",
+      "link": "https://fr.investing.com/news/stock-market-news/les-rendements-canadiens-bondissent-le-taux-a-2-ans-grimpe-de-70-pb-en-2026-3748794",
+      "summary": "",
+      "source": "Investing.com FR Bourse",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2026-12-31T22:29:33Z"
+    },
+    {
+      "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
+      "link": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
+      "summary": "",
+      "source": "Investing.com EN Stocks",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:29:33Z"
+    },
+    {
+      "title": "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-vici-properties-inc-vici-221505580.html?.tsrc=rss",
+      "summary": "In the most recent trading session, VICI Properties Inc. (VICI) closed at $23.23, indicating a -1.36% shift from the previous trading day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:15:05Z"
+    },
+    {
+      "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
+      "summary": "Rithm (RITM) closed at $8.28 in the latest trading session, marking a -2.24% move from the prior day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:15:04Z"
+    },
+    {
+      "title": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
+      "summary": "In the closing of the recent trading day, Teladoc (TDOC) stood at $7.72, denoting a -1.91% move from the preceding trading day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:15:04Z"
+    },
+    {
+      "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
+      "summary": "In the closing of the recent trading day, SolarEdge Technologies (SEDG) stood at $19.69, denoting a -1.25% move from the preceding trading day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:15:04Z"
+    },
+    {
+      "title": "Why Clearway Energy (CWEN) Dipped More Than Broader Market Today",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-clearway-energy-cwen-dipped-221504655.html?.tsrc=rss",
+      "summary": "Clearway Energy (CWEN) concluded the recent trading session at $32.05, signifying a -1.29% move from its prior day's close.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:15:04Z"
+    },
+    {
+      "title": "Oneok Inc. (OKE) Dips More Than Broader Market: What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oneok-inc-oke-dips-more-221504869.html?.tsrc=rss",
+      "summary": "Oneok Inc. (OKE) closed at $92.98 in the latest trading session, marking a -2.02% move from the prior day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:15:04Z"
+    },
+    {
+      "title": "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-pacific-biosciences-california-pacb-221504044.html?.tsrc=rss",
+      "summary": "Pacific Biosciences of California (PACB) reached $1.63 at the closing of the latest trading day, reflecting a -2.4% change compared to its last close.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:15:04Z"
+    },
+    {
+      "title": "Annaly Capital Management (NLY) Dips More Than Broader Market: What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-dips-221503536.html?.tsrc=rss",
+      "summary": "Annaly Capital Management (NLY) closed at $17.1 in the latest trading session, marking a -3.77% move from the prior day.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2026-12-31T22:15:03Z"
     },
     {
       "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
@@ -36,15 +225,6 @@
       "category": "Bourse & ETF",
       "lang": "EN",
       "published_at": "2026-12-31T21:47:49Z"
-    },
-    {
-      "title": "S&P 500 Ends 2026 With Weekly, Monthly Drops; Finishes Year Higher",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-ends-2026-weekly-214503595.html?.tsrc=rss",
-      "summary": "The Standard & Poor's 500 index slipped 2.2% in its final week of 2026, resulting in a December loss",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:45:03Z"
     },
     {
       "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
@@ -65,60 +245,6 @@
       "published_at": "2026-12-31T21:30:59Z"
     },
     {
-      "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%",
-      "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5109214",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:30:31Z"
-    },
-    {
-      "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.41%",
-      "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-041-5109191",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:30:04Z"
-    },
-    {
-      "title": "The stock market was supposed to soar in 2026. What went wrong?",
-      "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/31/stock-market-performance-2026-sp500-nasdaq-nvidia/93440020007/?.tsrc=rss",
-      "summary": "The stock market ended 2026 on a whimper after strong years in 2023, 2024 and 2025. What went wrong?",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:29:49Z"
-    },
-    {
-      "title": "Colombia stocks lower at close of trade; COLCAP unchanged",
-      "link": "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-unchanged-5109186",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:25:05Z"
-    },
-    {
-      "title": "US Equity Indexes End Lower This Week as Geopolitical Risks, Rate Concerns Mount",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212454435.html?.tsrc=rss",
-      "summary": "US equity indexes ended the holiday-shortened trading week lower as tensions involving Cuba and Iran",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:24:54Z"
-    },
-    {
-      "title": "Factbox-Airlines suspend flights to Cuba following US military strikes",
-      "link": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:24:19Z"
-    },
-    {
       "title": "Le robot Optimus Gen 3 de Tesla joue au foot, mais peut-il travailler ?",
       "link": "https://fr.investing.com/news/stock-market-news/le-robot-optimus-gen-3-de-tesla-joue-au-foot-mais-peutil-travailler--3748736",
       "summary": "",
@@ -126,24 +252,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-31T21:16:08Z"
-    },
-    {
-      "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
-      "link": "https://www.investing.com/news/stock-market-news/teslas-new-gen-3-optimus-robot-can-play-soccer-can-it-work-a-full-shift-5109146",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:16:08Z"
-    },
-    {
-      "title": "S&P 500 up 6% for 2026 after two straight years of double-digit percentage gains",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:12:32Z"
     },
     {
       "title": "Nvidia clôture 2026 en baisse de 28%, effaçant 1.300 milliards $ de valeur",
@@ -155,33 +263,6 @@
       "published_at": "2026-12-31T21:08:14Z"
     },
     {
-      "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100",
-      "summary": "",
-      "source": "Investing.com EN Stocks",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:08:14Z"
-    },
-    {
-      "title": "A Sobering New Year’s Toast: $1,000 in the Maker of Jack Daniel’s Five Years Ago Is Worth Less Than $500",
-      "link": "https://247wallst.com/investing/2026/12/31/a-sobering-new-years-toast-1000-in-the-maker-of-jack-daniels-five-years-ago-is-worth-less-than-500/?.tsrc=rss",
-      "summary": "Brown-Forman has raised its dividend for 43 straight years, yet shareholders keep losing ground. Tariffs, GLP-1 drugs and a hangover from the pandemic whiskey boom explain part of it, but one question decides whether the stock deserves a place in your portfolio.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:03:31Z"
-    },
-    {
-      "title": "He Moves His $1.1 Million 401(k) to Cash at 62 After the S&P 500 Flashes a “Death Cross.” That Same Move Last Time Meant Walking Away From $333,000 in a Single Year",
-      "link": "https://247wallst.com/personal-finance/2026/12/31/he-moves-his-1-1-million-401k-to-cash-at-62-after-the-sp-500-flashes-a-death-cross-that-same-move-last-time-meant-walking-away-from-333000-in-a-single-year/?.tsrc=rss",
-      "summary": "Moving a 401(k) to cash costs nothing at tax time, which is exactly why it feels so safe. The real price of dodging a scary market signal shows up somewhere else, and most retirees never see the bill.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T21:02:07Z"
-    },
-    {
       "title": "Que valent les vêtements chauffants ?",
       "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/que-valent-les-vetements-chauffants_8351846.html#xtor=RSS-3-%5Beconomie%5D",
       "summary": "Après un début d’hiver très doux, le froid est de retour. Pour se réchauffer, il y a ceux qui superposent les couches de vêtements et ceux qui optent pour le textile intelligent. Que vaut vraiment cette technologie ?",
@@ -191,15 +272,6 @@
       "published_at": "2026-12-31T21:00:41Z"
     },
     {
-      "title": "Is Dell Stock A Real Bargain After Its Drop?",
-      "link": "https://www.trefis.com/stock/dell/articles/640643/is-dell-stock-a-real-bargain-after-its-drop/2026-12-31?.tsrc=rss",
-      "summary": "Dell Technologies stock has lost about a third of its value since the end of September, while the S&P 500 slipped about 4%. The shares now trade at about 15 times Dell's earnings over the past year, against about 22 times for the typical S&P 500 company. Is that a growing business on sale, or a fair price for profits that may not hold.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T20:25:07Z"
-    },
-    {
       "title": "La FAA signe un accord technologique avec Air Space Intelligence",
       "link": "https://fr.investing.com/news/stock-market-news/la-faa-signe-un-accord-technologique-avec-air-space-intelligence-3748708",
       "summary": "",
@@ -207,15 +279,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-31T20:07:26Z"
-    },
-    {
-      "title": "How the Mag 7 became the Lag 7 in 2026",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html?.tsrc=rss",
-      "summary": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year’s final trading day with a $31 loss.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2026-12-31T20:00:52Z"
     },
     {
       "title": "Au-delà de Nvidia et Anthropic : 6 actions à surveiller en 2027",
@@ -279,15 +342,6 @@
       "category": "Bourse & ETF",
       "lang": "FR",
       "published_at": "2026-12-31T19:16:17Z"
-    },
-    {
-      "title": "Pourquoi le titre Carnival Corporation chute-t-il aujourd’hui ?",
-      "link": "https://fr.investing.com/news/stock-market-news/pourquoi-le-titre-carnival-corporation-chutetil-aujourdhui--93CH-3748691",
-      "summary": "",
-      "source": "Investing.com FR Bourse",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-31T19:13:33Z"
     },
     {
       "title": "Performance des banques du CAC 40, site des impôts inaccessible... Les 3 infos argent du jour",
@@ -830,15 +884,6 @@
       "published_at": "2026-12-30T16:15:31Z"
     },
     {
-      "title": "EIA : les stocks de pétrole brut américains augmentent, les réserves d’essence reculent",
-      "link": "https://fr.investing.com/news/economy-news/eia--les-stocks-de-petrole-brut-americains-augmentent-les-reserves-dessence-reculent-3747976",
-      "summary": "",
-      "source": "Investing.com FR Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-30T15:58:19Z"
-    },
-    {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
       "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
@@ -855,51 +900,6 @@
       "category": "IA",
       "lang": "EN",
       "published_at": "2026-12-30T15:27:00Z"
-    },
-    {
-      "title": "Suit-on plus volontiers les conseils des personnes plus riches ?",
-      "link": "https://theconversation.com/suit-on-plus-volontiers-les-conseils-des-personnes-plus-riches-293999",
-      "summary": "Selon une expérience, quand quelqu’un dispose de plus d’argent que nous, son conseil peut peser davantage dans nos décisions, même si cet écart n’a rien à voir avec sa compétence.",
-      "source": "The Conversation Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-30T15:16:02Z"
-    },
-    {
-      "title": "Quand l’État durcit les règles climatiques, les ONG intensifient leur pression sur les entreprises",
-      "link": "https://theconversation.com/quand-letat-durcit-les-regles-climatiques-les-ong-intensifient-leur-pression-sur-les-entreprises-298900",
-      "summary": "La montée en puissance de la régulation publique rend-elle la vigilance des ONG moins nécessaire ? Ou chaque nouvelle politique climatique s’accompagne-t-elle d’une hausse des campagnes d’ONG ?",
-      "source": "The Conversation Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-30T15:13:51Z"
-    },
-    {
-      "title": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
-      "link": "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-      "summary": "ASUS liste 239 modèles de vieux portables concernés par une faille du pilote de touchpad, selon la version installée. Voici comment vérifier le vôtre.",
-      "source": "Korben",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-30T14:09:05Z"
-    },
-    {
-      "title": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
-      "summary": "Dans une conversation privée révélée par le New York Times, Alexandr Wang dénigrait les capacités intellectuelles humaines et évoquait le remplacement des travailleurs par l'IA. Il a présenté ses excuses sur X pour le langage employé. Ses déclarations contrastent avec le discours public de Mark Zuckerberg, qui mise sur l'intelligence artificielle pour stimuler la création d'entreprises et d'emplois.",
-      "source": "Le Monde Informatique IA",
-      "category": "IA",
-      "lang": "FR",
-      "published_at": "2026-12-30T13:00:00Z"
-    },
-    {
-      "title": "Quoting Helen Toner",
-      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google…",
-      "source": "Simon Willison",
-      "category": "IA",
-      "lang": "EN",
-      "published_at": "2026-12-30T12:44:22Z"
     }
   ],
   "media": [
