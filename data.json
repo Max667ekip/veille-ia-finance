@@ -1,6 +1,15 @@
 {
-  "last_updated": "2027-01-02T00:58:14Z",
+  "last_updated": "2027-01-02T07:28:48Z",
   "articles": [
+    {
+      "title": "Visualisez les nouveaux tarifs des TGV qui entrent en vigueur en 2027",
+      "link": "https://www.franceinfo.fr/economie/transports/sncf/visualisez-les-nouveaux-tarifs-des-tgv-qui-entrent-en-vigueur-en-2027_8349848.html#xtor=RSS-3-%5Beconomie%5D",
+      "summary": "La SNCF a annoncé une augmentation de 1,5% en moyenne des prix de ses trains Inoui. Ces tarifs entrent en vigueur dès le 2 janvier.",
+      "source": "Franceinfo Éco",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2027-01-02T05:49:51Z"
+    },
     {
       "title": "JetBlue flight lands in Florida with nose gear up",
       "link": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
@@ -8,7 +17,43 @@
       "source": "Investing.com EN Stocks",
       "category": "Bourse & ETF",
       "lang": "EN",
-      "published_at": "2027-01-01T23:54:05Z"
+      "published_at": "2027-01-02T05:24:17Z"
+    },
+    {
+      "title": "Achat immobilier : méfiez-vous du règlement de la copropriété",
+      "link": "https://www.moneyvox.fr/immobilier/actualites/111829/achat-immobilier-mefiez-vous-du-reglement-de-la-copropriete",
+      "summary": "Vous êtes sur le point d'acheter un bien en copropriété ? Prenez bien le temps de consulter le règlement pour éviter des déconvenues....",
+      "source": "MoneyVox",
+      "category": "Finance & Macro",
+      "lang": "FR",
+      "published_at": "2027-01-02T05:00:59Z"
+    },
+    {
+      "title": "MAAF, MMA, GMF, Macif, MGEN... Quelles hausses de tarifs en 2027 pour vos assurances auto, habitation ou santé ?",
+      "link": "https://www.moneyvox.fr/assurance/actualites/111830/maaf-mma-gmf-macif-mgen-quelles-hausses-de-tarifs-en-2027-pour-vos-assurances-auto-habitation-ou-sante",
+      "summary": "Cela devient une habitude : les primes moyennes des assurances auto, habitation et des complémentaires santé vont à nouveau grimper en 2027. À quelle...",
+      "source": "MoneyVox",
+      "category": "Bourse & ETF",
+      "lang": "FR",
+      "published_at": "2027-01-02T04:00:59Z"
+    },
+    {
+      "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
+      "link": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest/?.tsrc=rss",
+      "summary": "The market is already swinging back up after falling in October.",
+      "source": "Yahoo Finance S&P 500",
+      "category": "Bourse & ETF",
+      "lang": "EN",
+      "published_at": "2027-01-02T00:50:02Z"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first…",
+      "source": "Simon Willison",
+      "category": "IA",
+      "lang": "EN",
+      "published_at": "2027-01-01T23:58:18Z"
     },
     {
       "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
@@ -153,15 +198,6 @@
       "category": "Bourse & ETF",
       "lang": "EN",
       "published_at": "2027-01-01T17:06:14Z"
-    },
-    {
-      "title": "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake",
-      "link": "https://www.fool.com/investing/2027/01/01/if-a-bear-market-strikes-in-2027-avoid-making-this-costly-mistake/?.tsrc=rss",
-      "summary": "If we find ourselves in a bear market in 2027, there's one move every investor can avoid making.",
-      "source": "Yahoo Finance S&P 500",
-      "category": "Bourse & ETF",
-      "lang": "EN",
-      "published_at": "2027-01-01T17:05:01Z"
     },
     {
       "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
@@ -324,15 +360,6 @@
       "category": "Finance & Macro",
       "lang": "FR",
       "published_at": "2027-01-01T06:25:55Z"
-    },
-    {
-      "title": "Chez Airbus, il ne fait pas bon parler de réchauffement climatique",
-      "link": "https://www.franceinfo.fr/enquetes-franceinfo/chez-airbus-il-ne-fait-pas-bon-parler-de-rechauffement-climatique_8351597.html#xtor=RSS-3-%5Beconomie%5D",
-      "summary": "À l'été 2025, Airbus propose à ses salariés de partager leurs photos de vacances à bord d'un Airbus. L'opération s'appelle \"nos avions, nos vacances\". Mais sur l'intranet de l'entreprise, des dizaines de commentaires critiquent cette campagne. Certains salariés expliquent qu'ils ne prennent plus l'avion pour des raisons écologiques. Ce qui vaut à plusieurs d’entre eux d’être convoqués par leur hiérarchie. Enquête.",
-      "source": "Franceinfo Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2027-01-01T05:00:05Z"
     },
     {
       "title": "Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel avec les États-Unis",
@@ -686,24 +713,6 @@
       "published_at": "2026-12-31T09:55:55Z"
     },
     {
-      "title": "CAC 40 : la Bourse de Paris en baisse pour la dernière séance de 2026",
-      "link": "https://www.moneyvox.fr/bourse/actualites/111944/cac-40-la-bourse-de-paris-en-baisse-pour-la-derniere-seance-de-2026",
-      "summary": "La Bourse de Paris évolue dans le rouge ce jeudi, pour sa dernière séance de l'année, qui sera écourtée pour le réveillon du Nouvel An....",
-      "source": "MoneyVox",
-      "category": "Bourse & ETF",
-      "lang": "FR",
-      "published_at": "2026-12-31T09:42:58Z"
-    },
-    {
-      "title": "Crédit immobilier : voici les nouveaux taux d'usure à partir du 1er janvier 2027",
-      "link": "https://www.moneyvox.fr/credit/actualites/111942/credit-immobilier-voici-les-nouveaux-taux-usure-a-partir-du-1er-janvier-2027",
-      "summary": "Les taux d'usure des crédits immobiliers, des prêts relais et des prêts à taux variable augmentent le 1er janvier 2027. Si vous préparez un achat ou...",
-      "source": "MoneyVox",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-31T09:35:28Z"
-    },
-    {
       "title": "[Màj] Impôts, PayFiP, Ensap… « par précaution » la DGFiP coupe plusieurs services en ligne",
       "link": "https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/",
       "summary": "Trois de plus pour la Direction générale des Finances publiques (DGFiP) : le site des impôts (particulier et professionnel), PayFiP et Ensap sont désormais inaccessibles, en plus du Cadastre qui n’est toujours pas de retour après sa cyberattaque. Ce ne sont pas les seuls, d’autres sites sont également aux abonnés absents. Mise à jour du […]",
@@ -891,15 +900,6 @@
       "category": "Finance & Macro",
       "lang": "EN",
       "published_at": "2026-12-30T19:00:00Z"
-    },
-    {
-      "title": "En Russie, le caviar rouge, un classique de moins en moins accessible",
-      "link": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261230-en-russie-le-caviar-rouge-un-classique-de-moins-en-moins-accessible",
-      "summary": "C’est un incontournable de la table du Nouvel An : le caviar rouge, à base d’œufs de saumon, est un produit national de fête en Russie. En principe beaucoup plus abordable que son « cousin », le caviar noir, il est pourtant en train de basculer dans la catégorie des produits de luxe. Les prix en rayon ont pratiquement doublé par rapport à l'année passée. La raison : une pêche très en deçà des attentes et des…",
-      "source": "RFI Éco",
-      "category": "Finance & Macro",
-      "lang": "FR",
-      "published_at": "2026-12-30T16:15:31Z"
     }
   ],
   "media": [
